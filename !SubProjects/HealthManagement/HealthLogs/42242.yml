@@ -6654,7 +6654,7 @@ Month of Nov:
            Hot Shower: yes
            ReadingBook:
            BedTime:
-    42242_2026112_Complete:
+    42242_20261125_Complete:
       Morning:
         - <SystemState>:
             Time: 08:00
@@ -6795,15 +6795,10 @@ Month of Nov:
            Hot Shower: no
            ReadingBook: no
            BedTime: after midnight
-    42242_20261126_Incomplete:
+    42242_20261126_Complete:
       Morning:
-        - Notes:
-          - No defecation today
-          - Bad mood in the morning 
-          - Calmed down with Robi
-          - Sense of responsibility was observed ( didnt have it for a lonf time)
         - <SystemState>:
-            Time: 11:00
+            Time: 05:30
             ThinkingQuality: 0 
             Motivation: 0
             PhysicalEnergy: 0 
@@ -6820,7 +6815,7 @@ Month of Nov:
             SleepTime: 00:48
             WakeTime: 11:00
             Duration: 9h 58m
-            SleepScore:
+            SleepScore: 82
             BodyBatteryGained:
             Summary:
             Notes:
@@ -6882,11 +6877,235 @@ Month of Nov:
            HydrationSymptoms:
            Notes:
         - <SleepHygiene>:
-           Preparing Next Day Task:
-           Drugs: na
+           Preparing Next day task: Yes
+           Drugs: W 2 puff
            Hot Shower: yes
            ReadingBook: yes
            BedTime: 
+    42242_20261127_Complete:
+      Morning:
+        - <SystemState>:
+            Time: 05:30
+            ThinkingQuality: 2
+            Motivation: 2
+            PhysicalEnergy: 
+            BodyBattery: 
+            Rumination: 1
+            Summary: 
+            Notes: was able to get up from bed at 05:30. fufillment feeling and \Robi was in my mind.
+        - <MenstrualCycle>:
+            Cycle:
+              Day:  27
+              Phase: Luteal
+        - <Sleep>:
+            BedTime: 23:00
+            SleepTime: 00:00
+            WakeTime: 05:30
+            Duration: 5h 36m
+            SleepScore: 58
+            BodyBatteryGained: +33
+            Summary:
+            Notes: current battery 77. I wasn't able to sleep back.
+        - <Work>:
+          Time: 05:50
+          ActivityDesc: Language
+          Duration: 1 h
+          Focus: 2
+          MindPower: 2
+          Summary:
+          Notes: 
+        - <Food>:
+            Time: 06:00
+            MealDescription: Rice, oats, salmon small amount, coffee with milk
+            Quantity: moderate
+            Summary:
+            Notes: 
+        - <Movement>:
+            Time: 07:00
+            Activity: walk 
+            Duration: 1 h
+            Intensity: easy
+            Summary:
+            Notes: felt tired after
+        - <Work>:
+          Time: 0912$
+          ActivityDesc: helathlog
+          Duration: 
+          Focus: 
+          MindPower: 
+          Summary: 
+          Notes: 
+      Afternoon:
+        - <SystemState>:
+           Time: 12:00
+           ThinkingQuality: 1
+           Motivation: 2
+           PhysicalEnergy: 1
+           BodyBattery: 
+           Rumination: 
+           Summary: 
+           Notes: 
+        - <Work>:
+            Time: 12:00
+            ActivityDesc: Language
+            Duration: 3.5
+            Focus: 1
+            MindPower: 1
+            Summary:
+            Notes:
+        - <Food>:
+            Time: 16:00
+            MealDescription: tomato soup and chicken with rice and goat cheese
+            Quantity: moderate
+            Summary:
+            Notes:
+      Evening:
+        - <Drugs>:
+          Time: 18:00
+          Name: W
+          Dosage: 0.2
+          Unit: 
+          Summary: 
+          Notes: 
+        - <Sleep>:
+          BedTime: 00:00
+          WakeTime: 00:00
+          Duration: 
+          SleepScore: 
+          BodyBattery: 
+          Summary: 
+          Notes:      
+      End of day analysis:
+        - <Hydration>:
+           WaterIntakeMl:
+           ElectrolyteIntakeMl:
+           CaffeineIntakeMg:
+           UrineColor:
+           UrinationFrequency:
+           SweatLevel:
+           BloodPressure:
+           HydrationSymptoms:
+           Notes:
+        - <SleepHygiene>:
+           Preparing Next Day Task:
+           Drugs:
+           Hot Shower:
+           ReadingBook:
+           BedTime:
+    42242_20261128_Complete:
+      Notes: 
+        - Rumination is high
+        - Luteal phase
+        - No serious movt in a week. Some walks in some days but thats it
+        - 
+      Morning:
+        - <SystemState>:
+            Time: 08:00
+            ThinkingQuality: 1
+            Motivation: 1
+            PhysicalEnergy: 1 
+            BodyBattery: 
+            Rumination: 
+            Summary: 
+            Notes: 
+        - <MenstrualCycle>:
+            Cycle:
+              Day: 28
+              Phase: Luteal
+        - <Sleep>:
+            BedTime: 10:00
+            SleepTime: 10:50
+            WakeTime: 10
+            Duration: 11
+            SleepScore: 76
+            BodyBatteryGained: 
+            Summary:
+            Notes:
+        - <Food>:
+            Time: 11:30
+            MealDescription: Egg, Oats and rice
+            Quantity: low
+            Summary:
+            Notes:
+      Afternoon:
+        - <SystemState>:
+           Time: 12:00
+           ThinkingQuality: 1 
+           Motivation: 0 
+           PhysicalEnergy: 0 
+           BodyBattery: 
+           Rumination: 
+           Summary: 
+           Notes: 
+        - <Drugs>:
+            Time: 13:00
+            Name: Velo
+            Dosage: 1
+            Unit: 4 dots
+            Summary:
+            Notes: helped me pooping ( constipated and inflamed ( thin sausages))
+        - <Work>:
+          Time: 14:39
+          ActivityDesc: REplst
+          Duration: 36 m
+          Focus: 1
+          MindPower: 1
+          Summary:
+          Notes: talking about not so good events ( death, feeling bad, bad thoughts continuesly)
+        - <Food>:
+            Time: 16:00
+            MealDescription: Rice, fish paksiw, rice pudding and strawberry
+            Quantity: mod
+            Summary:
+            Notes:
+        - <Movement>:
+            Time: 15:30
+            Activity: Walk and gym( upper mobility)
+            Duration: 2.5 hours
+            Intensity: moderate
+            Summary:
+            Notes:
+      Evening:
+        - <SystemState>:
+            Time: 18:00
+            ThinkingQuality: 1
+            Motivation: 2
+            PhysicalEnergy: 2
+            BodyBattery: 
+            Rumination: 3
+            Summary: 
+            Notes: maybe felt a bit better going out from the gym
+        - <Work>:
+            Time: 20:00
+            ActivityDesc: health log and preparation of tasks tomorrow
+            Duration: 2 h
+            Focus:
+            MindPower:
+            Summary:
+            Notes:
+        - <Food>:
+          Time: 19:00
+          MealDescription: Anis candy/yogurt
+          Quantity: one cup of Yogurt. 1 stick of Anise ( 0.5g)
+          Summary:
+          Notes:
+      End of day analysis:
+        - <Hydration>:
+           WaterIntakeMl: 2.5 - 3 L
+           ElectrolyteIntakeMl: 
+           CaffeineIntakeMg: 1 cup
+           UrineColor:
+           UrinationFrequency:
+           SweatLevel:
+           BloodPressure:
+           HydrationSymptoms:
+           Notes:
+        - <SleepHygiene>:
+           Preparing Next Day Task: yes
+           Drugs: W
+           Hot Shower:
+           ReadingBook:
+           BedTime:
 
 Tasks:
   - Refine system state and define enum 

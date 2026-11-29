@@ -593,17 +593,17 @@ SR_20261128_Bobi:
     - -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks<: [ 120m, "Hopefully finishing it IF my brain power is right" ]
     - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<: []
     - -->Tasks\Management\.."General management".."Task Administration"<:
-    - -->!SubProjects\HealthManagement\Tasks\..MonthlyAnalysis.."Month of Dec - 20261202T12:00-13:00"<: [30m, "Go through the previous as well and cook some strategy"]
+    - -->!SubProjects\HealthManagement\Tasks\..MonthlyAnalysis.."Month of Dec - 20261202T12:00-13:00"<: [ 30m, "Go through the previous as well and cook some strategy" ]
 
   AOIB:
     - Health log recording did not happen during breakfast
     - Scheduling to be reconsidered:
-      - Hana waking up around 8am could be a target
-      - One of the biggest problems is that Hana does not dismiss the "bad thoughts due to bad physical condition"
-
+        - Hana waking up around 8am could be a target
+        - One of the biggest problems is that Hana does not dismiss the "bad thoughts due to bad physical condition"
 
 SR_NEXT_Bobi:
   Was:
     - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 36m, "", 20261128 T 143230 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Mark F2Links For Replace".."Go through all the files in the workspace and scan them for f2links"<: [ 120m, "", 20261128 T 154236 ]
   Next:
     - null

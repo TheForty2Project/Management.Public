@@ -2932,4 +2932,296 @@ Month of Nov:
     - Incomplete.
     - Cause undetermined.
     - Recovery and medical assessment prioritized over productivity.     
+42241_20261126_Complete:
+  Morning:
+    - <MorningState>:
+      Mood: 2
+      ThinkingQuality: 2 
+      Motivation: 2
+      PhysicalEnergy:
+      BodyBattery:
+      Rumination:
+      SleepScore:
+      Bristol: 4
+      SuspectedReasons:
+      Notes on last evening: 
+    - <Sleep>:
+      BedTime: 2:45
+      SleepTime: 2:45
+      WakeTime: 10:57 AM
+      Duration: 7h 17m
+      SleepScore: 75
+      BodyBatteryGained: +56
+      Summary:
+      Notes:
+    - <Food>:
+      Time: 11:15
+      MealDescription: rice pancake, pudding, sweets
+      Quantity: moderate
+      Summary:
+      Notes:
+    - <Digestion>:
+      Time:
+      Bristol:
+      Bloating:
+      AbdominalPain:
+      Flatulence:
+      Belching:
+      Summary:
+      Notes:
+  Afternoon:
+    - <SystemState>:
+       Time: 12:30
+       ThinkingQuality: 2
+       Motivation: 2
+       PhysicalEnergy: 
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: Good mood
+    - <Movement>:
+      Time: 12:30
+      Activity: walk
+      Duration: 30m
+      Intensity: easy
+      Summary:
+      Notes:
+    - <Drugs>:
+      Time: 13:40
+      Name: K
+      Dosage: 2
+      Unit: g
+      Summary:
+      Notes: portioned
+    - <Work>:
+      Time: 14:00
+      ActivityDesc: REplst
+      Duration: 1.5 h
+      Focus: 2
+      MindPower: 2
+      Summary:
+      Notes:
+    - <Food>:
+      Time: 16:00
+      MealDescription: Rice noodles, canned fish, rice cake and puddung
+      Quantity: moderate
+      Summary:
+      Notes: 
+    - <Movement>:
+      Time: 17:00
+      Activity: walk
+      Duration: 1
+      Intensity: easy
+      Summary:
+      Notes:
+  Evening:
+    - <SystemState>:
+        Time: 18:00
+        ThinkingQuality:  2
+        Motivation:  2
+        PhysicalEnergy:  
+        BodyBattery: 
+        Rumination: 
+        Summary: 
+        Notes:  Good mood
+    - <Work>:
+        Time: 19:30
+        ActivityDesc: standup
+        Duration: 1 h
+        Focus: 2
+        MindPower: 2
+        Summary:
+        Notes: 
+    - <Movement>:
+      Time: 21:00
+      Activity: walk
+      Duration: 1h
+      Intensity: easy
+      Summary: 
+      Notes: 
+42241_20261127_Incomplete:
+  Morning:
+    - <SystemState>:
+       Time: 0949
+       ThinkingQuality: 
+       Motivation: 
+       PhysicalEnergy: 
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+    - <Sleep>:
+       BedTime:
+       SleepTime:
+       WakeTime:
+       Duration:
+       SleepScore:
+       BodyBatteryGained:
+       Summary:
+       Notes:
+    - <Food>:
+      Time:
+      MealDescription:
+      Quantity:
+      Summary:
+      Notes:
+    - <Movement>:
+      Time:
+      Activity:
+      Duration:
+      Intensity:
+      Summary:
+      Notes:
+    - <Digestion>:
+      Time:
+      Bristol:
+      Bloating:
+      AbdominalPain:
+      Flatulence:
+      Belching:
+      Summary:
+      Notes:
+  Afternoon:
+    - <SystemState>:
+       Time: 0949
+       ThinkingQuality: 2
+       Motivation: 2
+       PhysicalEnergy: 2
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+    - <Work>:
+      Time: 12:00
+      ActivityDesc: check standup
+      Duration: 2.5 h
+      Focus: 2 
+      MindPower: 2
+      Summary:
+      Notes:
+    - <Food>:
+      Time: 16:00
+      MealDescription: tomato soup and chicken with rice and goat cheese
+      Quantity: moderate
+      Summary:
+      Notes:
+    - <Movement>:
+      Time:
+      Activity:
+      Duration:
+      Intensity:
+      Summary:
+      Notes:
+  Evening:
+   - <SystemState>:
+       Time: 0949
+       ThinkingQuality: 
+       Motivation: 
+       PhysicalEnergy: 
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+   - <Work>:
+      Time:
+      ActivityDesc:
+      Duration:
+      Focus:
+      MindPower:
+      Summary:
+      Notes:
+42241_20261128_Incomplete:
+  Morning:
+    - <SystemState>:
+       Time: 10:50
+       ThinkingQuality: 2
+       Motivation: 2
+       PhysicalEnergy: 2
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+    - <MorningState>:
+       Mood: good
+       ThinkingQuality: 2
+       Motivation: 2
+       PhysicalEnergy: high
+       BodyBattery: 
+       Rumination:
+       SleepScore:
+       Bristol: 4
+       SuspectedReasons:
+       Notes on last evening: 
+    - <Sleep>:
+      BedTime:  03:00
+      SleepTime: 03:00
+      WakeTime: 10:50
+      Duration: 7h 9m
+      SleepScore: 78
+      BodyBatteryGained:
+      Summary:
+      Notes:
+    - <Food>:
+      Time: 11:30
+      MealDescription: Rice Cake, pudding and strawberry
+      Quantity: moderate
+      Summary:
+      Notes:
+  Afternoon:
+    - <SystemState>:
+       Time: 12:00
+       ThinkingQuality: 2 
+       Motivation: 2
+       PhysicalEnergy: mid
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: mood was better than the previous days at the same time. Some holding on the neck
+    - <Drugs>:
+      Time: 13:00
+      Name: Kratom, velo
+      Dosage: 2.2
+      Unit: g
+      Summary:
+      Notes: 
+    - <Work>:
+      Time: 14:39
+      ActivityDesc: REplst
+      Duration: 36 m
+      Focus: 2
+      MindPower: 2
+      Summary:
+      Notes: hand observed on the neck
+    - <Food>:
+      Time: 
+      MealDescription:
+      Quantity:
+      Summary:
+      Notes:
+    - <Movement>:
+      Time:
+      Activity:
+      Duration:
+      Intensity:
+      Summary:
+      Notes:
+  Evening:
+   - <SystemState>:
+       Time: 1707
+       ThinkingQuality: 
+       Motivation: 
+       PhysicalEnergy: 
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+   - <Work>:
+      Time:
+      ActivityDesc:
+      Duration:
+      Focus:
+      MindPower:
+      Summary:
+      Notes:
+
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you have to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

@@ -3015,23 +3015,23 @@ Month of Nov:
       Summary:
       Notes:
   Evening:
-   - <SystemState>:
-       Time: 18:00
-       ThinkingQuality:  2
-       Motivation:  2
-       PhysicalEnergy:  
-       BodyBattery: 
-       Rumination: 
-       Summary: 
-       Notes:  Good mood
-   - <Work>:
-      Time: 19:30
-      ActivityDesc: standup
-      Duration: 1 h
-      Focus: 2
-      MindPower: 2
-      Summary:
-      Notes: 
+    - <SystemState>:
+        Time: 18:00
+        ThinkingQuality:  2
+        Motivation:  2
+        PhysicalEnergy:  
+        BodyBattery: 
+        Rumination: 
+        Summary: 
+        Notes:  Good mood
+    - <Work>:
+        Time: 19:30
+        ActivityDesc: standup
+        Duration: 1 h
+        Focus: 2
+        MindPower: 2
+        Summary:
+        Notes: 
     - <Movement>:
       Time: 21:00
       Activity: walk

@@ -38,7 +38,7 @@ OnGoing .General management:
           - Rename the SR entry to the current date (SRyyyymmddUsername)
           - Clean up tasks of the previous period (everything was recorded, correctly, etc); this is the "Was" part
           - Pick the tasks (ideally from the CSVs) one wants to work on; this is the "Next" part
-          - If there are any other important business - mention them; this is the "AOIB" part
+          - If there are Any Other Important Businesses - mention them; this is the "AOIB" part
           - Create the SR_NEXT_Username
           - Don't forget to start and stop timer on this task.
     OnGoing .Standup:

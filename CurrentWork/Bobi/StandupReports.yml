@@ -605,5 +605,9 @@ SR_NEXT_Bobi:
   Was:
     - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 36m, "", 20261128 T 143230 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Mark F2Links For Replace".."Go through all the files in the workspace and scan them for f2links"<: [ 120m, "", 20261128 T 154236 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Support for local f2links"<: [ 43m, "", 20261129 T 155203 ]
+    - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 20m, "", 20261129 T 2016 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Mark F2Links For Replace"<: [ 20m, "", 20261130 T 004456 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Replace Marked To Id Link"<: [ 0m, "", 20261130 T 010019 ]
   Next:
     - null

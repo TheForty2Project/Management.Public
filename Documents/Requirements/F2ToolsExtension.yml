@@ -921,12 +921,13 @@ InDev .Various F2Link related upgrades:
     Id: ReplaceLinks
     +: {CreatedBy: Bobi, CreatedAt: 20260519 T 012714, By: Bobi}
     Tasks: -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks<    
-    InDev .MarkF2LinksForReplace:
+    Implemented .MarkF2LinksForReplace:
       Id: MarkF2LinksForReplace
       Tasks: -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks..MarkF2LinksForReplace<
       Details:
       - Command is: "F2Tools.F2Links.MarkToRepl: Mark f2links pointing to this key to be replaced"
-      - Finds all the f2links pointing to it and then displays a message: "x f2links found; issue one of the F2Tools.F2Links.Replace* commands when done"
+      - Finds all the f2links in the yaml files pointing to it and then displays a message: "Found NUMBEROFLINKSFOUND F2Links.\nIssue one of the F2Tools.F2Links.Replace* commands when done."
+      - Lists the links found in the Output if the loglevel >= Info
     ReadyForDev .ReplaceMarkedTo:
       Id: ReplaceMarkedTo
       Tasks: -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks..ReplaceMarkedTo<

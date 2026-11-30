@@ -3039,7 +3039,7 @@ Month of Nov:
       Intensity: easy
       Summary: 
       Notes: 
-42241_20261127_Incomplete:
+42241_20261127_Complete:
   Morning:
     - <SystemState>:
        Time: 0949
@@ -3223,5 +3223,127 @@ Month of Nov:
       MindPower:
       Summary:
       Notes:
-
+  Notes: 
+    - 2 poop. One at night
+    - depressed mood, too many farts
+    - hard to fall a sleep
+    - mind is very clear while coding
+42241_20261129_Incomplete:
+  Morning:
+    - Notes:
+      - Had Paksiw for lunch 
+      - Drank 7 to 8 cups of coffee
+      - 1 energy drink 
+      - the anis candy
+      - also 1st time gym in 2 weeks
+      - noticed some bloating ( but not that big)
+    - <SystemState>:
+       Time: 10:57
+       ThinkingQuality: 1
+       Motivation: 1
+       PhysicalEnergy: 1 
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: Inability to walk going for a hike. 
+    - <MorningState>:
+       Mood: low
+       ThinkingQuality: 1
+       Motivation: 1
+       PhysicalEnergy: 1
+       BodyBattery: low
+       Rumination: 
+       SleepScore:
+       Bristol: 2
+       SuspectedReasons: amount of coffee and fish paksiw
+       Notes on last evening: 
+    - <Sleep>:
+      BedTime: 2:45
+      SleepTime: 2:45
+      WakeTime: 10:15
+      Duration: 6h 41m
+      SleepScore: 57
+      BodyBatteryGained: +55
+      Summary:
+      Notes:
+    - <Digestion>:
+      Time: 10:40
+      Bristol: 2
+      Bloating: 2
+      AbdominalPain:
+      Flatulence:
+      Belching:
+      Summary:
+      Notes: thin and inflamed 
+  Afternoon:
+    - <Food>:
+      Time: 11:30
+      MealDescription: Rice and wheat cake, strawberry and pudding
+      Quantity:
+      Summary:
+      Notes:
+    - <Movement>:
+      Time: 12:30
+      Activity: walk
+      Duration: 2 m
+      Intensity: very difficult
+      Summary:
+      Notes: Ataxia
+    - <SystemState>:
+       Time: 13:30
+       ThinkingQuality: 1
+       Motivation: 1
+       PhysicalEnergy: 1
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+    - <Digestion>:
+      Time: 1334$
+      Bristol: 2
+      Bloating: 
+      AbdominalPain: 
+      Flatulence: 
+      Belching: 
+      Summary: 
+      Notes: thin, goat like and inflamed
+    - <Work>:
+      Time:
+      ActivityDesc:
+      Duration:
+      Focus:
+      MindPower:
+      Summary:
+      Notes:
+    - <Food>:
+      Time:
+      MealDescription:
+      Quantity:
+      Summary:
+      Notes:
+    - <Movement>:
+      Time:
+      Activity:
+      Duration:
+      Intensity:
+      Summary:
+      Notes:
+  Evening:
+   - <SystemState>:
+       Time: 1057
+       ThinkingQuality: 
+       Motivation: 
+       PhysicalEnergy: 
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+   - <Work>:
+      Time:
+      ActivityDesc:
+      Duration:
+      Focus:
+      MindPower:
+      Summary:
+      Notes:
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you have to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

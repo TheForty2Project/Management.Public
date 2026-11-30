@@ -466,6 +466,7 @@ class .ProcessStep:
     Properties:    
       EventLogBase[] .Morning:
       EventLogBase[] .Afternoon:
+      EvetLogBase[] .Evening:
       ...:
 
   class .Food:
@@ -522,60 +523,60 @@ class .ProcessStep:
 
     
   enum .Bloating:
-    .0-Zero:
+    .NoBloating:
       Details: No Bloating
-    .1-One:
-      Details: 
-    .2-Two:
-      Details:
-    .3-Three:
-      Details:
-    .4-Four:
-      Details:
-    .5-Five:
-      Details:
+    .Barely:
+      Details: Barely noticeable abdominal fullness.
+    .Mild:
+      Details: Mild bloating with slight abdominal pressure.
+    .Moderate:
+      Details: Moderate bloating with noticeable abdominal discomfort.
+    .Severe:
+      Details: Severe bloating with significant abdominal pressure and discomfort with some pain.
+    .Extreme:
+      Details: Extreme bloating with intense abdominal pressure and discomfort with pain.
     
   enum .AbdominalPain:
-    .0-Zero:
-      Details: 
-    .1-One:
-      Details: 
-    .2-Two:
-      Details:
-    .3-Three:
-      Details:
-    .4-Four:
-      Details:
-    .5-Five:
-      Details:
+    .No Pain:
+      Details: No abdominal pain.
+    .Barely noticeable: 
+      Details: Barely noticeable abdominal pain with discomfort 
+    .Mild:
+      Details: Mild but clearly noticeable abdominal pain.
+    .Moderate:
+      Details: Moderate and difficult-to-ignore abdominal pain.
+    .Severe:
+      Details: Severe and difficult-to-tolerate abdominal pain.
+    .Extreme:
+      Details: Need hospital
     
   enum .Flatulence:
     .0-Zero:
-      Details: 
+      Details: No gas release within 60 minutes.
     .1-One:
-      Details: 
+      Details:  1-2 gas releases within 60 minutes.
     .2-Two:
-      Details:
+      Details: 3-4 gas releases within 60 minutes.
     .3-Three:
-      Details:
+      Details:  5-7 gas releases within 60 minutes.
     .4-Four:
-      Details:
+      Details: 8-10 gas releases within 60 minutes.
     .5-Five:
-      Details:
-    
+      Details: More than 10 gas releases within 60 minutes.
+
   enum .Belching: 
     .0-Zero:
-      Details: 
+      Details: No belching.
     .1-One:
-      Details: 
+      Details: 1-2 belches within 60 minutes.
     .2-Two:
-      Details:
+      Details: 3-4 belches within 60 minutes.
     .3-Three:
-      Details:
+      Details: 5-7 belches within 60 minutes.
     .4-Four:
-      Details:
+      Details: 8-10 belches within 60 minutes.
     .5-Five:
-      Details:
+      Details: More than 10 belches within 60 minutes.
 
   class .Movement:
     Inherits: EventLogBase                  
@@ -604,33 +605,34 @@ class .ProcessStep:
           1: simple bureaucracy (e.g. paying bills) is problematic
           5: give me the tough math problems
 
+
   enum .Focus:
     .0-Zero:
-      Details: Inability to work, in front of the computer but not able to grasp the task
+      Details: Inability to work in front of the computer but not able to grasp the task
     .1-One:
-      Details: like a puppy / like someone who's being poked constantly
+      Details: like a puppy / like someone who's being poked constantly. Extremely fragmented attention. Constantly distracted by internal or external stimuli. 
     .2-Two:
-      Details: 
+      Details: Limited attention. Frequently loses focus and requires conscious effort to return to the task.
     .3-Three:
-      Details:
+      Details: Functional attention. Able to sustain focus with occasional distractions.
     .4-Four:
-      Details:
+      Details: Strong and sustained attention. Easily ignores most distractions with minimal effort.
     .5-Five:
-      Details: super interested, people can talk around me; the "flow state"
+      Details: Deep, effortless concentration. Fully immersed in the task despite surrounding distractions.
 
   enum .MindPower:
     .0-Zero:
-      Details: 
+      Details: Unable to process even simple problems.
     .1-One:
-      Details: 
+      Details: Routine problems and simple administrative tasks require significant mental effort.
     .2-Two:
-      Details: 
+      Details: Able to solve simple problems but struggles with moderately complex tasks. 
     .3-Three:
-      Details:
+      Details: Normal reasoning and problem-solving ability. Able to handle moderately complex tasks.
     .4-Four:
-      Details:
+      Details: Strong reasoning ability. Complex problems are processed efficiently.
     .5-Five:
-      Details: super interested, pe
+      Details: Exceptional perceived mental clarity and reasoning ability. Highly complex problems are handled with ease.
 
   class .LifeEvent:
     Inherits: EventLogBase                  
@@ -639,16 +641,30 @@ class .ProcessStep:
         Records meaningful environmental, social,
         or psychological experiences that may influence
         the human state.
-      E.g.: fights, deep talks, SWAT team appearing downstairs
+      E.g.: fights, deep talks, SWAT team appearing downstairs, acheivements, failures, meanigful time with human, nature, animals, etc..
 
-    string .EventDescription: null
-    MinusFiveToFive .EmotionalImpact:
+    EventDescription .EventDescription: null
+    MinusThreeToThree .EmotionalImpact:
       Summary:
-        -5: very negative; remembering it makes you cry/assume fetal position; e.g. the hiding in the mortuary case
-        -1: slightly negative; e.g. lashing out, then 5 minutes staying apart and then it's fine
+        -3: very negative; remembering it makes you cry/assume fetal position; e.g. the hiding in the mortuary case
+        -2: slightly negative; e.g. lashing out, then 5 minutes staying apart and then it's fine
         1: slightly positive; e.g. good Serious Sam 3 session, good talk 
-        5: very positive; remembering it makes you smile for a long time
-    Notes: null
+        3: very positive; remembering it makes you smile for a long time
+  enum .EventDescription:
+    .Minus3:
+     Details: Extremely negative. Profound grief or emotional distress.
+    .Minus2:
+      Details: Significantly negative. Serious emotional disturbance.
+    .Minus1:
+      Details: Slightly negative. Minor emotional discomfort.
+    .0-Zero:
+      Details: Neutral. No noticeable emotional impact.
+    .1-One:
+      Details: Slightly positive. Pleasure or satisfaction.
+    .2-Two:
+      Details: Significantly positive. Strong happiness or emotional connection.
+    .3-Three:
+      D`etails: Extremely positive. Profound joy or emotional fulfillment.
   class .PhysicalSymptoms:
     Inherits: EventLogBase
     Summary:
@@ -672,24 +688,26 @@ class .ProcessStep:
       Summary: One - good; Two - dry; Three - very dry
     bool .Paleness:
     bool .Rash:
-
+  enum .Dryness:
+    .No Dryness:
+    .Dry:
+    .VeryDry:
   class .FaceCondition:
-    OnetoThree .Puffiness: 
-      Summary: One - Normal; Two - Slight Puffy; Three - Very Puffy
+    Puffiness .Puffiness: 
+      
     string .Location: 
       Summary:  Eyes / Cheeks / Whole face
+
+  enum .Puffiness:
+    .Normal:
+    .SLighltyPuffy:
+    .VeryPuffy:
 
   class .NailCondition:
     string .Color:
     string .Ridges:
     string .ShapeChange: 
 
-  class .AbdomenCondition:
-    OneToThree .Bloating: 
-      Summary: One - Normal; Two - Bloated; Three - Pregnant bloated
-    OneToFive .Pain:
-      Summary: One - No pain; Two - Slightly painful; Five - unbearable pain; 
-    string .Location: 
 
   class .GeneralCondition:
     OneToThree .Fatigue: 
@@ -702,6 +720,19 @@ class .ProcessStep:
       Summary: the location if so
     string .Swelling:
       Summary: the location if so
+  enum .Fatigue:
+    .Light:
+    .Medium:
+    .High:
+  enum .Dizziness:
+    .Light Dizzness:
+    .Medium Dizziness cant stand:
+    .High Dizziness with sense of vomiting:
+  enum .ColdSensitivity:
+    .Mild sensation of cold:
+    .Moderate cold discomfort:
+    .Sever cold sensation with shivering:
+
 
   class .MenstrualCycle:
     Summary: 
@@ -727,21 +758,27 @@ class .ProcessStep:
     .Luteal:
 
   class .BleedingInfo:
-    ZeroToFive .Flow: 
+    Flow .Flow: 
       Summary: Zero - None; One - Spotting; Two - Light; Three - Moderate; Four - Heavy; Five - Worryingly much
     string .Color:
     bool .Clots: 
-
+  enum .Flow:
+    .None:
+    .Spotting:
+    .Light:
+    .Heavy:
+    .Worryingly much:
   class .MenstruationSymptoms:
     ZeroToThree .Cramps: 
       Summary: Zero - no pain; One - some pain; Two - Uncomfortable pain; Three - Unbearable Pain
     bool .BreastTenderness:                      
-    ZeroToThree .Bloating: 
-      Summary: Zero - none; One - might a little; Two - Bloated; Three - Pregnant bloated
-    ZeroToFive .Headache: 
-      Summary: Zero - none; One - Light, coming/going; Two - Medium Headache Uncomfortable; Three - Painful (hard to concentrate); Four - migraine (I can't do anything meaningful); Five - I'm going to die
-    ZeroToThree .Fatigue: 
-      Summary: One - Light Fatigue; Two - Medium Fatigue; Three - High Fatigue 
+  enum .Cramps:
+    .no pain:
+    .some pain:
+    .Uncomfortable pain:
+    .Unbearable Pain:
+
+
 
   class .SleepHygiene:
     Inherits: EventLogBase

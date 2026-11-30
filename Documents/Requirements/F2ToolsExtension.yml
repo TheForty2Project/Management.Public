@@ -942,7 +942,7 @@ InDev .Various F2Link related upgrades:
               - keep the part from the original inside the Item
           - keeping the escaping (csv/yaml)
         - replaces the old link with the new one            
-    ReadyForDev .ReplaceMarkedToIdLink:
+    Implemented .ReplaceMarkedToIdLink:
       Id: ReplaceMarkedToIdLink
       Tasks: -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks..ReplaceMarkedToIdLink<
       Details:

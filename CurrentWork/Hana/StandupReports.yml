@@ -408,6 +408,7 @@ SR_20261125_Hana:
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed"<
     - -->CurrentWork\Hana\Personal\..Finances..""Check and pay the current utility bills 20261110""<
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 15m, "Changing the Health tags to HealthDone for Done tasks" ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Buy things"<: [15m, "Maca, NAC"]
   AOIB:
     - Healthlog please:
         - Hydration

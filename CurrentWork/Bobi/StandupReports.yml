@@ -601,7 +601,7 @@ SR_20261128_Bobi:
         - Hana waking up around 8am could be a target
         - One of the biggest problems is that Hana does not dismiss the "bad thoughts due to bad physical condition"
 
-SR_NEXT_Bobi:
+SR_20261130_Bobi:
   Was:
     - -->Tasks\Management\..General..RePlSt..Participate<: [ 36m, "", 20261128 T 143230 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Mark F2Links For Replace".."Go through all the files in the workspace and scan them for f2links"<: [ 120m, "", 20261128 T 154236 ]
@@ -609,5 +609,15 @@ SR_NEXT_Bobi:
     - -->Tasks\Management\..General..RePlSt..Participate<: [ 20m, "", 20261129 T 2016 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Mark F2Links For Replace"<: [ 20m, "", 20261130 T 004456 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Replace Marked To Id Link"<: [ 42m, "", 20261130 T 010019 ]
+    - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 20m, "", 20261130 T 151137 ]
+  Next:
+    - - -->!SubProjects\HanaBobiPersonal\Personal\.."Buy things"<: [ 15m, "Hydro Whey, ALA, dextrose" ]
+    - -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"..AddToAppJs<
+    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<:
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks<: [ 60m, "Testing - so bugfix + little fine tunings + admin" ]
+
+SR_NEXT_Bobi:
+  Was:
+    - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 8m, "", 20261130 T 151700 ]
   Next:
     - null

@@ -7106,7 +7106,258 @@ Month of Nov:
            Hot Shower:
            ReadingBook:
            BedTime:
-
+    42242_20261130ncomplete:
+      Morning:
+        - <SystemState>:
+            Time: 1106
+            ThinkingQuality: 2
+            Motivation: 2
+            PhysicalEnergy: 2
+            BodyBattery: 
+            Rumination: 
+            Summary: 
+            Notes: 
+        - <MenstrualCycle>:
+            Cycle:
+              Day: 29
+              Phase: luteal
+        - <Sleep>:
+            BedTime: 11:24
+            SleepTime: 11:24
+            WakeTime: 8:28
+            Duration: 8h 34m
+            SleepScore: 79
+            BodyBatteryGained: +45
+            Summary:
+            Notes: 
+        - <Food>:
+            Time:
+            MealDescription:
+            Quantity:
+            Summary:
+            Notes:
+        - <Movement>:
+            Time:
+            Activity:
+            Duration:
+            Intensity:
+            Summary:
+            Notes:
+        - <Digestion>:
+            Time:
+            Bristol:
+            Bloating:
+            AbdominalPain:
+            Flatulence:
+            Belching:
+            Summary:
+            Notes:
+      Afternoon:
+        - <SystemState>:
+           Time: 1106
+           ThinkingQuality: 
+           Motivation: 
+           PhysicalEnergy: 
+           BodyBattery: 
+           Rumination: 
+           Summary: 
+           Notes: 
+        - <Drugs>:
+            Time:
+            Name:
+            Dosage:
+            Unit:
+            Summary:
+            Notes:
+        - <Work>:
+            Time: 17:00
+            ActivityDesc: enum
+            Duration: 1h
+            Focus: 3
+            MindPower: 3
+            Summary:
+            Notes:
+        - <Food>:
+            Time: 
+            MealDescription:
+            Quantity:
+            Summary:
+            Notes:
+        - <Movement>:
+            Time:
+            Activity:
+            Duration:
+            Intensity:
+            Summary:
+            Notes:
+      Evening:
+        - <SystemState>:
+          Time: 1106
+          ThinkingQuality: 
+          Motivation: 
+          PhysicalEnergy: 
+          BodyBattery: 
+          Rumination: 
+          Summary: 
+          Notes: 
+        - <Food>:
+          Time: 20:00
+          MealDescription: Rice noodles, soup, boiled egg, fish paksiw
+          Quantity: moderate
+          Summary: 
+          Notes: felt very full
+        - <Movement>:
+          Time: 21:00
+          Activity: walk
+          Duration: 20 m
+          Intensity: easy
+          Summary: 
+          Notes: 
+        - <Work>:
+            Time: 21:30
+            ActivityDesc: finishing enum
+            Duration: 
+            Focus:
+            MindPower:
+            Summary:
+            Notes:
+      End of day analysis:
+        - <Hydration>:
+           WaterIntakeMl:
+           ElectrolyteIntakeMl:
+           CaffeineIntakeMg:
+           UrineColor:
+           UrinationFrequency:
+           SweatLevel:
+           BloodPressure:
+           HydrationSymptoms:
+           Notes:
+        - <SleepHygiene>:
+           Preparing Next Day Task:
+           Drugs:
+           Hot Shower:
+           ReadingBook:
+           BedTime:
+    42242_20261201_Incomplete:
+      Morning:
+        - <SystemState>:
+            Time: 08:00
+            ThinkingQuality: 1
+            Motivation: 2
+            PhysicalEnergy: 1
+            BodyBattery: 
+            Rumination: 
+            Summary: 
+            Notes: woke up a bit tired, instagram for 30 mins MyGOD
+        - <MenstrualCycle>:
+            Cycle:
+              Day: 31
+              Phase: Luteal
+        - <Sleep>:
+            BedTime: 12:30
+            SleepTime: 1:15
+            WakeTime: 9:01
+            Duration: 6h 37m
+            SleepScore: 67
+            BodyBatteryGained:
+            Summary:
+            Notes:
+        - <Food>:
+            Time: 10:00
+            MealDescription: Soinach, Egg, Oats, 1 toasted bread, rice cake and chocolae puding
+            Quantity:
+            Summary:
+            Notes:
+        - <Movement>:
+            Time:
+            Activity:
+            Duration:
+            Intensity:
+            Summary:
+            Notes:
+        - <Digestion>:
+            Time:
+            Bristol:
+            Bloating:
+            AbdominalPain:
+            Flatulence:
+            Belching:
+            Summary:
+            Notes:
+      Afternoon:
+        - <SystemState>:
+           Time: 1106
+           ThinkingQuality: 
+           Motivation: 
+           PhysicalEnergy: 
+           BodyBattery: 
+           Rumination: 
+           Summary: 
+           Notes: 
+        - <Drugs>:
+            Time:
+            Name:
+            Dosage:
+            Unit:
+            Summary:
+            Notes:
+        - <Work>:
+            Time:
+            ActivityDesc:
+            Duration:
+            Focus:
+            MindPower:
+            Summary:
+            Notes:
+        - <Food>:
+            Time:
+            MealDescription:
+            Quantity:
+            Summary:
+            Notes:
+        - <Movement>:
+            Time:
+            Activity:
+            Duration:
+            Intensity:
+            Summary:
+            Notes:
+      Evening:
+        - <SystemState>:
+            Time: 1106
+            ThinkingQuality: 
+            Motivation: 
+            PhysicalEnergy: 
+            BodyBattery: 
+            Rumination: 
+            Summary: 
+            Notes: 
+        - <Work>:
+            Time:
+            ActivityDesc:
+            Duration:
+            Focus:
+            MindPower:
+            Summary:
+            Notes:
+      End of day analysis:
+        - <Hydration>:
+           WaterIntakeMl:
+           ElectrolyteIntakeMl:
+           CaffeineIntakeMg:
+           UrineColor:
+           UrinationFrequency:
+           SweatLevel:
+           BloodPressure:
+           HydrationSymptoms:
+           Notes:
+        - <SleepHygiene>:
+           Preparing Next Day Task:
+           Drugs:
+           Hot Shower:
+           ReadingBook:
+           BedTime:
+  
 Tasks:
   - Refine system state and define enum 
   - Include hydration                                                                                               

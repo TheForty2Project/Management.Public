@@ -3041,28 +3041,41 @@ Month of Nov:
       Notes: 
 42241_20261127_Complete:
   Morning:
+    - Notes:
+      - Kratom: 
+        - 13:00
+        - 23:00
     - <SystemState>:
-       Time: 0949
-       ThinkingQuality: 
-       Motivation: 
+       Time: 10:22
+       ThinkingQuality: 3
+       Motivation: 3
        PhysicalEnergy: 
        BodyBattery: 
        Rumination: 
        Summary: 
        Notes: 
     - <Sleep>:
-       BedTime:
-       SleepTime:
-       WakeTime:
-       Duration:
-       SleepScore:
-       BodyBatteryGained:
+       BedTime: 3:30
+       SleepTime: 3:30
+       WakeTime: 10:22
+       Duration: 6h 26m
+       SleepScore: 74
+       BodyBatteryGained: +51
        Summary:
-       Notes:
+       Notes: body battery is low. farting much at night
+    - <Digestion>:
+       Time: 11:00
+       Bristol: 2
+       Bloating: 1
+       AbdominalPain: 0
+       Flatulence: 1
+       Belching:
+       Summary:
+       Notes: 
     - <Food>:
-      Time:
-      MealDescription:
-      Quantity:
+      Time: 11:49
+      MealDescription: rice cake, miced fruits, chocolate puddings
+      Quantity: moderate
       Summary:
       Notes:
     - <Movement>:
@@ -3072,15 +3085,7 @@ Month of Nov:
       Intensity:
       Summary:
       Notes:
-    - <Digestion>:
-      Time:
-      Bristol:
-      Bloating:
-      AbdominalPain:
-      Flatulence:
-      Belching:
-      Summary:
-      Notes:
+    
   Afternoon:
     - <SystemState>:
        Time: 0949

@@ -696,7 +696,7 @@ OnGoing .Item administration:
     +: {CreatedBy: Bobi, CreatedAt: 20260728 T 150959, By: Bobi, Tags: [Dev, F2Tools], Estimation: 60, RemTime: 60, Importance: 3-Average}
     Details:
       - Instead of the current method, use ItemManager to get the Item and point to it
-  EstTODO .Replacing F2Links:
+  InProgress .Replacing F2Links:
     Id: ReplaceLinks
     +: {CreatedBy: Bobi, CreatedAt: 20260521 T 022624, By: Bobi}
     Requirement: -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..ReplaceLinks<
@@ -715,12 +715,12 @@ OnGoing .Item administration:
             PAR: 
             Normal:
             Explanation: 
-    EstTODO .Register commands:
-      +: {CreatedBy: Bobi, CreatedAt: 20260522 T 000302, By: Bobi, Tags: [Dev, F2Tools], Estimation: 10, RemTime: 10}
+    Done .Register commands:
+      +: {CreatedBy: Bobi, CreatedAt: 20260522 T 000302, By: Bobi, Tags: [DevDone, F2Tools], Estimation: 10, RemTime: 0}
       Details: 3 at the moment
-    InProgress .Mark F2Links For Replace:
+    Done .Mark F2Links For Replace:
       Id: MarkF2LinksForReplace
-      +: {CreatedBy: Bobi, CreatedAt: 20260522 T 000421, By: Bobi, Tags: [Dev, F2Tools], Estimation: 60, RemTime: 60}
+      +: {CreatedBy: Bobi, CreatedAt: 20260522 T 000421, By: Bobi, Tags: [DevDone, F2Tools], Estimation: 60, RemTime: 0}
       Requirement: -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..ReplaceLinks..MarkF2LinksForReplace<
       MaintenanceTasks:
         Done .Create implementation plan:
@@ -737,29 +737,28 @@ OnGoing .Item administration:
         - and checks whether any points to the Item by analyzing the link - stores these links for replace
       Done .Create FindItemAtCursor method in ItemManager:
         +: {CreatedBy: Bobi, CreatedAt: 20261127 T 140624, By: Bobi}
-      InProgress .Go through all the files in the workspace and scan them for f2links:
+      Done .Go through all the files in the workspace and scan them for f2links:
         +: {CreatedBy: Bobi, CreatedAt: 20261127 T 153202, By: Bobi}        
         Details:
           - Go through all the files in the workspace and scan them for f2links:
             - if the f2link points to the item (or inside of it) in question:
-              - save the f2link text
-    EstTODO .Replace Marked To Id Link:
+              - save the f2link text      
+    Done .Replace Marked To Id Link:
       Id: ReplaceMarkedToIdLink
-      +: {CreatedBy: Bobi, CreatedAt: 20260522 T 002832, By: Bobi, Tags: [Dev, F2Tools], Estimation: 45, RemTime: 45}
+      +: {CreatedBy: Bobi, CreatedAt: 20260522 T 002832, By: Bobi, Tags: [DevDone, F2Tools], Estimation: 45, RemTime: 0}
       Requirement: -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..ReplaceLinks..ReplaceMarkedToIdLink<
       Details:
-        - simple id link generation + then replacing the old
-        - keeping the escaping (csv/yaml)
+        - simple id link generation + then replacing the old        
     EstTODO .Replace Marked To:
       Id: ReplaceMarkedTo
-      +: {CreatedBy: Bobi, CreatedAt: 20260522 T 002334, By: Bobi, Tags: [Dev, F2Tools], Estimation: 20, RemTime: 15}
+      +: {CreatedBy: Bobi, CreatedAt: 20260522 T 002334, By: Bobi, Tags: [Dev, F2Tools], Estimation: 20, RemTime: 20}
       Requirement: -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..ReplaceLinks..ReplaceMarkedTo<
       Details:
         On top of $@-->..ReplaceMarkedToIdLink<@$: 
         - to generate a new link for each link:
           - keep the part up until the 2 links (newly generated, old) match
           - the rest is the part from the generated (Id based)                  
-  InProgress .Make F2Links handle 2 or more property values preceding summary in headers:
+  Blocked .Make F2Links handle 2 or more property values preceding summary in headers:
     Id: MorePrefix
     +: {CreatedBy: Bobi, CreatedAt: 20260521 T 023150, By: Bobi, Estimation: 30, RemTime: 30}
     Requirement: -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..MorePrefix<
@@ -777,7 +776,7 @@ OnGoing .Item administration:
     Blocked .Placeholder for verifying that this is solved after F2Link rewrite:
       +: {CreatedBy: Bobi, CreatedAt: 20260728 T 203235, By: Bobi, Tags: [Dev, F2Tools], Estimation: 10, RemTime: 10, Importance: 3-Average}
       DependsOn: -->.."ItemManager based F2Link following"<          
-  InProgress .Support for local f2links:
+  Paused .Support for local f2links:
     Id: LocalLinks
     +: {CreatedBy: Bobi, CreatedAt: 20260521 T 023353, By: Bobi, Estimation: 90, RemTime: 90}
     Requirement: -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..LocalLink<
@@ -789,7 +788,14 @@ OnGoing .Item administration:
           Normal: 90m
           Explanation:
             - this is new logic, having to plug it into the existing mess
-            - yes, expecting trouble    
+            - yes, expecting trouble
+    Done .F2Link parser to recognize local links:
+      +: {CreatedBy: Bobi, CreatedAt: 20261130 T 004615, By: Bobi}
+      Result:
+        - added a bool property to it - "IsLocalLink"
+        - parser recognizes them
+    TODO .Create a method (based on the F2FileToHtmlConverter implementation) which follows the link:
+      +: {CreatedBy: Bobi, CreatedAt: 20261130 T 004713, By: Bobi, Tags: [TL], Estimation: , RemTime: , Importance: 3-Average}
   InProgress .Support for filepath-only F2Links:
     Id: FilePathLink
     +: {CreatedBy: Bobi, CreatedAt: 20260521 T 023512, By: Bobi, Estimation: 30, RemTime: 30}

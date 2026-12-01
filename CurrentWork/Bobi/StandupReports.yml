@@ -460,7 +460,7 @@ SR_20260826_Bobi:
 SR_20260903_Bobi:
   Was:
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."F2Link contains 'ERROR' if the top level key does not start with a dot"<: [ 50m, "Can't be fixed without type support" ]
-    - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 42m, "", 20260826 T 143604 ]
+    - -->Tasks\Management\..General..RePlSt..Participate<: [ 42m, "", 20260826 T 143604 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Publication to marketplace".."Package and add to repo V3.1.1"<: [ 20m ]
     - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Create Dev tasks report"<: [ 10m, "", 20260902 T 132336 ]
     - -->Tasks\Miscellaneous\..BusinessAnalysis..F2ToolsExtension.."QueryDescription based CSV report generation"<: [ 80m, "", 20260902 T 195317 ]
@@ -549,8 +549,8 @@ SR_20261112_Bobi:
 
 SR_20261117_Bobi:
   Was:
-    - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 36m, "", 20261112 T 130427 ]
-    - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 62m, "", 20261116 T 134627 ]
+    - -->Tasks\Management\..General..RePlSt..Participate<: [ 36m, "", 20261112 T 130427 ]
+    - -->Tasks\Management\..General..RePlSt..Participate<: [ 62m, "", 20261116 T 134627 ]
     - -->Tasks\Management\..General..TaskAdmin.."Fix links based on the converter report 20261110".."Do first round and see how it works"<: [ 120m, "", 20261112 T 140042 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include".."Review it with Bobi"<: [ 20m, "", 20261112 ]
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links".."Follow local links"<: [ 60m, "", 20261113 ]
@@ -574,7 +574,7 @@ SR_20261126_Bobi:
     - -->Tasks\Miscellaneous\..IT.."Environment configuration"<: [ 25m, "npm, node updates", 20261125 T 134036 ]
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 35m, "", 20261125 T 140442 ]
     - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<: [ 42m, "", 20261125 T 175135 ]
-    - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 100m, "", 20261126 T 150118 ]
+    - -->Tasks\Management\..General..RePlSt..Participate<: [ 100m, "", 20261126 T 150118 ]
   Next:
     - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<
     - -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"..AddToAppJs<
@@ -601,9 +601,23 @@ SR_20261128_Bobi:
         - Hana waking up around 8am could be a target
         - One of the biggest problems is that Hana does not dismiss the "bad thoughts due to bad physical condition"
 
+SR_20261130_Bobi:
+  Was:
+    - -->Tasks\Management\..General..RePlSt..Participate<: [ 36m, "", 20261128 T 143230 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Mark F2Links For Replace".."Go through all the files in the workspace and scan them for f2links"<: [ 120m, "", 20261128 T 154236 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Support for local f2links"<: [ 43m, "", 20261129 T 155203 ]
+    - -->Tasks\Management\..General..RePlSt..Participate<: [ 20m, "", 20261129 T 2016 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Mark F2Links For Replace"<: [ 20m, "", 20261130 T 004456 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Replace Marked To Id Link"<: [ 42m, "", 20261130 T 010019 ]
+    - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 20m, "", 20261130 T 151137 ]
+  Next:
+    - - -->!SubProjects\HanaBobiPersonal\Personal\.."Buy things"<: [ 15m, "Hydro Whey, ALA, dextrose" ]
+    - -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"..AddToAppJs<
+    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<:
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks<: [ 60m, "Testing - so bugfix + little fine tunings + admin" ]
+
 SR_NEXT_Bobi:
   Was:
-    - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 36m, "", 20261128 T 143230 ]
-    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Mark F2Links For Replace".."Go through all the files in the workspace and scan them for f2links"<: [ 120m, "", 20261128 T 154236 ]
+    - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 8m, "", 20261130 T 151700 ]
   Next:
     - null

@@ -404,11 +404,11 @@ SR_20261125_Hana:
     - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Do health log"<: [ 0m, "", 20261125 T 125633 ]
     - -->Tasks\Management\..General..RePlSt..Participate<: [ 86m, "", 20261126 T 150118 ]
   Next:
-    - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Update the hos vs code snippets".."Add a default value to each property-value where the values are from an enum, detailing the options"<
+
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed"<
     - -->CurrentWork\Hana\Personal\..Finances..""Check and pay the current utility bills 20261110""<
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 15m, "Changing the Health tags to HealthDone for Done tasks" ]
-    - -->!SubProjects\HanaBobiPersonal\Personal\.."Buy things"<: [ 15m, "Maca, NAC" ]
+
   AOIB:
     - Healthlog please:
         - Hydration

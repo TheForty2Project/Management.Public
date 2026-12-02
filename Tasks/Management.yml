@@ -354,6 +354,108 @@ Done .Replan work method and schedules 20261110:
       Hana: 3-5 hours of computer work / day
       Bobi: 4-6 hours of computer work / day
   
+Done .Collect what we want to do before we post:
+  +: {CreatedBy: Bobi, CreatedAt: 20260705, By: [Bobi, Hana], Tags: }
+  Workspace:
+    Points:
+    - Update the site? That converter-feature?
+    - Have the (development) Tasks worked out (on which I'm planning to work on)
+    - Have some history/future plans part:
+      - what is the reason we're posting, what do we want to reach with it:          
+      - what is the current stage - so e.g. finishing the dev of the F2Tools.MVP; the "product"        
+      - we need the F2FinanceHelper so that we can have some trust
+      - then we need the processes + the people for a real "self-improving hybrid electronic-human computer":
+        - set up in a way that the goal is to "produce the most value and share fairly"
+    Tasks:
+  Done .Go through the existing Tasks in the Milestones and tag them:
+    +: {CreatedBy: Bobi, CreatedAt: 20260706 T 152256, By: [Bobi, Hana]}
+  Done .Create Tasks for the new activities:
+    +: {CreatedBy: Bobi, CreatedAt: 20260706 T 152322, By: [Bobi, Hana]}
+    Details:
+      - Including moving any from here to their correct location
+      - Tag them with "Before1stPost"
+
+InProgress .Create a daily process now that we have queries:
+  +: {CreatedBy: Bobi, CreatedAt: 20260717 T 154444, By: [Bobi, Hana]}
+  Done .Create baseline:
+    +: {CreatedBy: Bobi, CreatedAt: 20260717 T 154444, By: [Bobi, Hana], Tags: [TLDone], Estimation: 20, RemTime: 20, Importance: 7-OMG!!!}
+    Result:        
+      Goals:            
+        - on top of the existing standup process, we want to see a prioritized task list from which we can select what tasks we're planning to work on next:
+          - including private ones              
+          - categorized in a way that we can see which one requires "clean mind" - e.g. creative ones - and which one does not - e.g. physical
+      Tags:
+        TL: (temporary) tag meaning it should be included in the Task List
+        Private: for private/personal tasks
+        Dev: development tasks
+        Creative: tasks requiring "creativity" mindset - e.g. marketing copies, visuals
+        Mindless: tasks which can be done in a "zombie" mindset
+        Physical: involving movement
+      Query:
+        See at -->Reports\Queries\..TaskListTasks<
+      Process:
+        Steps:
+          - During the (previous) day:
+            - record and tag tasks according to the above guideline in "Tags" into locations the report is working from (e.g. TaskToBeSorted)
+          - Before RePlSt:
+            - go through the report results and update the Tasks with any changes
+            - pick the ones which you're expecting to work on and fill in your standup report
+            - Pm to:
+              - create/update reports - ideally before the meeting:
+                - spent hours on non-dev and dev tasks
+                - scope creep for milestones - if there are milestones
+                - work hours from-to per person
+              - evaluate the performance of the team, have some recommendations about improving - or give some chocolate if everything is awesome
+          - RePlSt:
+              - normal standup
+              - based on the reports, how were we doing, do we need to improve? If so:
+                - improve the processes (or, create Tasks for it)
+          - update the site with the changes
+  OnGoing .Fine tune the process:
+    +: {CreatedBy: Bobi, CreatedAt: 20260722 T 163510, By: [Bobi, Hana]}
+  Scheduled .After a few days of doing and fine-tuning, move the process to the processes:
+    +: {CreatedBy: Bobi, CreatedAt: 20260718 T 201051, By: [Bobi, Hana], Tags: [TL], Estimation: 20, RemTime: 20, ScheduledAt: 20260829, Importance: 2-Low}
+
+Cancelled .Create a process about uploading things to the site:
+  +: {CreatedBy: Bobi, CreatedAt: 20260718 T 200746, By: [Bobi, Hana], Tags: [TLDone], Estimation: 20, RemTime: 0, Importance: 3-Average}
+  CancelReason: this includes the process creation as well:_ -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates"<
+
+InProgress .Have a value/effort rating system and apply it on the Requirements + Tasks:
+  +: {CreatedBy: Bobi, CreatedAt: 20260826 T 141253, By: Bobi, Tags: [Before1stPost, TL], Estimation: 90, RemTime: 90, Importance: 5-VeryHigh}
+  Details:
+    - \"Value" should be in a form of "what would it enable" and therefore how much time we'd save in the next periods
+  InProgress .Develop value calculation method:
+    +: {CreatedBy: Bobi, CreatedAt: 20260906 T 005825, By: Bobi}
+    Result:          
+      Baseline Value calculation:
+        - amount of time a worker would save per day (=6 hours of work)
+          + time saved due to less errors (therefore less time on fixing it)
+          + extra time worked due to "more enjoyable" work conditions             
+      Considerations:
+        - Only those features should be developed which are expected to return the value invested into them
+        - For the baseline:
+          - value == time saved per average worker:
+            - as there are e.g. no clients who would be directly paying for it (and even in this case, the amount of money they'd be paying for a feature should be based on "time saved" on their side)
+            - at the moment we treat the time of all workers having the same value - so it doesn't matter if it's a junior developer with low salary or a senior with high
+      Method:
+        - We add the value to the "EffortSaved" property of the Requirement or Task
+        - Due to csv report generation technical reasons, the same value should be copied to the Task implementing the Requirement    
+
+Done .Create Dev tasks report:
+  +: {CreatedBy: Bobi, CreatedAt: 20260826 T 140521, By: Bobi, Tags: [TLDone, Before1stPost], Estimation: 10, RemTime: 0, Importance: 5-VeryHigh}
+
+InProgress .Have the (development) Tasks worked out (on which I'm planning to work on):
+  +: {CreatedBy: Bobi, CreatedAt: 20260706 T 200754, By: Bobi}
+  Details:
+    - Cleanups of previous changes (Requirement sync, moving tasks from here to their correct places)
+    - Write Requirements for new features and estimate each
+  Done .Move the Tasks from the ToBeSorted to their correct place:
+    +: {CreatedBy: Bobi, CreatedAt: 20260826 T 141536, By: Bobi, Tags: [Before1stPost, TL], Estimation: 60, RemTime: 60, Importance: 4-High}
+  EstTODO .Requirement sync:
+    +: {CreatedBy: Bobi, CreatedAt: 20261202 T 193536, By: Bobi, Tags: [Before1stPost, TL], Estimation: 90, RemTime: 90, Importance: 3-Average}
+  TODO .Write new Requirements:
+    +: {CreatedBy: Bobi, CreatedAt: 20261202 T 193615, By: Bobi, Tags: [Before1stPost, TL], Estimation: , RemTime: , Importance: 2-Low}
+    
 #Website:
 Done .OCWSPhase1:
   Id: OCWSPhase1

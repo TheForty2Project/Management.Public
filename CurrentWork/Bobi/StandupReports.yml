@@ -234,31 +234,31 @@ SR_20260605_Bobi:
 SR_20260609_Bobi:
   Was:
     - -->Documents\Requirements\F2ToolsExtension\.."QueryDescription based CSV report generation"..ExecuteQuery.."Basic query execution"<: [ 91m, "", 20260605 T 190028 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Create Architectural todos from the architectural tasks"<: [ 60m, "", 20260609 T 020042 ]
+    - -->Tasks\Software\F2ToolsExtension\..TaskAdmin.."Create Architectural todos from the architectural tasks"<: [ 60m, "", 20260609 T 020042 ]
     - -->Tasks\Website\..Improvements.."Create content yamls".."The Abyss:_ Finish F2Yaml specification"<: [ 62m, "", 20260608 T 020042 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Create proper basic Item structures library"<: [ 91m, "", 20260607 T 010042 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Health planning W20260608"<: [ 42m, "", 20260608 T 190042 ]
     - Administration: 20m
   Next:
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Create Architectural todos from the architectural tasks"<:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Prepare for streaming today"<
+    - -->Tasks\Software\F2ToolsExtension\..TaskAdmin.."Create Architectural todos from the architectural tasks"<:
+    - -->Tasks\PublicRelations\..Streaming.."Prepare for streaming today (20260608)"<
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create health-log tracking requirements"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Estimate what's left from the CSV generation task"<
+    - -->Tasks\Software\F2ToolsExtension\..TaskAdmin.."Estimate what's left from the CSV generation task"<
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."QueryDescription based CSV report generation"..Execute.."Basic query execution"<
 
 SR_20260610_Bobi:
   Was:
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 10m, "", 20260609 T 144112 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Create Architectural todos from the architectural tasks"<: [ 20m, "", 20260609 T 01 ]
+    - -->Tasks\Software\F2ToolsExtension\..TaskAdmin.."Create Architectural todos from the architectural tasks"<: [ 20m, "", 20260609 T 01 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."Decide:_ how do we store information about F2Links (and their referenced Items)?"<: [ 10m, "", 20260609 T 010042 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings"..DoubleLinkedLists.."Decide:_ Should collection properties (the ones denoted by []) and their (Item) values reference each other?"<: [ 20m, "", 20260609 T 011042 ]
   Next:
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Create Architectural todos from the architectural tasks"<:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Prepare for streaming today"<
+    - -->Tasks\Software\F2ToolsExtension\..TaskAdmin.."Create Architectural todos from the architectural tasks"<:
+    - -->Tasks\PublicRelations\..Streaming.."Prepare for streaming today (20260608)"<
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create health-log tracking requirements"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Estimate what's left from the CSV generation task"<
+    - -->Tasks\Software\F2ToolsExtension\..TaskAdmin.."Estimate what's left from the CSV generation task"<
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."QueryDescription based CSV report generation"..Execute.."Basic query execution"<
 
 SR_20260614_Bobi:
@@ -318,7 +318,7 @@ SR_20260617_Bobi:
     - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 5m, "", 20260617 T 141952 ]
   Next:
     - -->Tasks\Documents\..Technical.."Specification".."Finish the F2Yaml.MVP specification".."F2Links spec"<: [ 30m, "Write a summary" ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Prepare for streaming today"<:
+    - -->Tasks\PublicRelations\..Streaming.."Prepare for streaming today (20260608)"<:
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."F2Link generation through F2YamlWorkspaceItem".MaintenanceTasks.."Create Implementation plan"<: [ 20m ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."F2Link generation through F2YamlWorkspaceItem"<: [ 20m, "Asking Codex to do it" ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."Store yaml representation information in F2YamlWorkspaceItem-s baseline"<: [ 20m, "Asking Codex to do it" ]
@@ -336,7 +336,7 @@ SR_20260618_Bobi:
         - Cook
         - Clean Cesar
         - Gym
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Prepare for streaming today"<:
+    - -->Tasks\PublicRelations\..Streaming.."Prepare for streaming today (20260608)"<:
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."F2Link generation through F2YamlWorkspaceItem".MaintenanceTasks.."Create Implementation plan"<: [ 30m ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."F2Link generation through F2YamlWorkspaceItem"<: [ 20m, "Asking Codex to do it" ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."Store yaml representation information in F2YamlWorkspaceItem-s baseline"<: [ 20m, "Asking Codex to do it" ]
@@ -379,7 +379,7 @@ SR_20260622_Bobi:
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."Store yaml representation information in F2YamlWorkspaceItem-s baseline".."Store further information"<: [ 20m, "", 20260622 T 214830 ]
     - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 8m, "", 20260622 T 214605 ]
   Next:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Prepare for streaming today"<:
+    - -->Tasks\PublicRelations\..Streaming.."Prepare for streaming today (20260608)"<:
     - Baseline Item yaml generation
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."QueryDescription based CSV report generation"..Execute.."Basic query execution"<: [ Debugging and fixing ]
     - Replst meeting
@@ -388,57 +388,57 @@ SR_20260720_Bobi:
   Was:
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 0m, "", 20260622 T 215303 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."QueryDescription based CSV report generation"..Execute.."Basic query execution"<: [ 1092m, "", 20260624 T 223916 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..Tasks20260608.."Prepare for streaming today"<: [ 30m, "", 20260624 T 223921 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."yml, yaml in F2Links"<: [ 14m, "", 20260703 T 015736 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."Where finish".."Engine"<: [ 10m, "", 20260703 T 135153 ]
+    - -->Tasks\PublicRelations\..Streaming.."Prepare for streaming today (20260608)"<: [ 30m, "", 20260624 T 223921 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."yml, yaml in F2Links"<: [ 14m, "", 20260703 T 015736 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."Where finish".."Engine"<: [ 10m, "", 20260703 T 135153 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."During F2Link generation the first part of the file path is missing"<: [ 63m, "", 20260703 T 135255 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."Where finish".."Tags"<: [ 12m, "", 20260703 T 220115 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."Where finish"<: [ 0m, "", 20260703 T 221321 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Items.."DefaultTypes support through Folder"<: [ 9m, "", 20260706 T 022353 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."OrderBy"<: [ 40m, "", 20260706 T 023405 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."Work on the marketing things".."Collect what we want to do before we post"<: [ 57m, "", 20260706 T 142849 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."Where finish".."Tags"<: [ 12m, "", 20260703 T 220115 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."Where finish"<: [ 0m, "", 20260703 T 221321 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..Refactorings.."DefaultTypes support through Folder"<: [ 9m, "", 20260706 T 022353 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings"..OrderBy<: [ 40m, "", 20260706 T 023405 ]
+    - -->Tasks\Management\.."Collect what we want to do before we post".."Collect what we want to do before we post"<: [ 57m, "", 20260706 T 142849 ]
     - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Finish the F2FinanceHelper draft requirement"<: [ 39m, "", 20260710 T 191951 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."CSV header".."Summary line"<: [ 25m, "", 20260713 T 141123 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Outreach.."Work out the DM comparison outreach idea".."Work out the script/screenplay"<: [ 92m, "", 20260714 T 134943 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."CSV header".."Summary line"<: [ 25m, "", 20260713 T 141123 ]
+    - -->Tasks\PublicRelations\.."Work out the DM comparison outreach idea".."Work out the script/screenplay"<: [ 92m, "", 20260714 T 134943 ]
   Next:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Check the registration around gas picture meter"<
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Check the registration around gas picture meter"<
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Admin.."Create a process about uploading things to the site"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Outreach.."Work out the DM comparison outreach idea"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)"<
+    - -->Tasks\Management\.."Create a process about uploading things to the site"<
+    - -->Tasks\PublicRelations\.."Work out the DM comparison outreach idea"<
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)"<
 
 SR_20260726_Bobi:
   Was:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Outreach.."Work out the DM comparison outreach idea"<: [ 30m, "", 20260720 T 190715 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Check the registration around gas picture meter"<: [ 13m, "", 20260722 T 152423 ]
+    - -->Tasks\PublicRelations\.."Work out the DM comparison outreach idea"<: [ 30m, "", 20260720 T 190715 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Check the registration around gas picture meter"<: [ 13m, "", 20260722 T 152423 ]
     - -->CurrentWork\Hana\Personal\..Finances.."Create the requirements"<: [ 26m, "", 20260722 T 155247 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Follow up on my question about protein"<: [ 4m, "", 20260722 T 160043 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Follow up on my question about protein"<: [ 4m, "", 20260722 T 160043 ]
     - -->CurrentWork\Hana\Personal\..Finances.."Create implementation plan"<: [ 15m, "", 20260722 T 162036 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates"<: [ 5m, "", 20260722 T 163137 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."After a command - e.g. start timer on task - the cursor goes to the output window"<: [ 10m, "", 20260723 T 020644 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Error:_ This command only works with YAML files"<: [ 15m, "", 20260723 T 020958 ]
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 12m, "", 20260725 T 144726 ]
   Next:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)"<:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Chores".."Pay the electricity bill"<
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)"<:
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Chores".."Pay the electricity bill"<
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates"<
 
 SR_20260825_Bobi:
   Was:
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 25m, "", 20260727 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Chores".."Pay the electricity bill"<: [ 15m, "Including other finances", 20260727 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)"<: [ 44m, "", 20260728 T 145042 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."Handling of overlapping froms"<: [ 31m, "", 20260729 T 024632 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."Where finish".."SkipUnder"<: [ 40m, "", 20260729 T 031820 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Schedule meetup event"<: [ 10m, "", 20260803 T 134134 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Book badminton court"<: [ 20m, "", 20260803 T 134141 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Chores".."Pay the electricity bill"<: [ 15m, "Including other finances", 20260727 ]
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)"<: [ 44m, "", 20260728 T 145042 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."Handling of overlapping froms"<: [ 31m, "", 20260729 T 024632 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."Where finish".."SkipUnder"<: [ 40m, "", 20260729 T 031820 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Schedule meetup event"<: [ 10m, "", 20260803 T 134134 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Book badminton court"<: [ 20m, "", 20260803 T 134141 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Caching does not work in ItemManager"<: [ 0m, "", 20260803 T 134735 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Report generation is messed up"<: [ 10m, "", 20260803 T 134740 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)"<: [ 120m, "", 20260807 ]
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)"<: [ 120m, "", 20260807 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Publication to marketplace".."V3.0.1".."Package and publish"<: [ 30m, "Including cleanups", 20260808 T 201133 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Unknown prefixes"<: [ 10m, "", 20260810 T 161052 ]
     - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Items.."F2Link as key"<: [ 30m, "", 20260810 T 161158 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)"<: [ 92m, "Requirement creation for new functionalities", 20260814 T 001235 ]
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)"<: [ 92m, "Requirement creation for new functionalities", 20260814 T 001235 ]
   Next:
 
 
@@ -454,22 +454,22 @@ SR_20260826_Bobi:
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."F2Link contains 'ERROR' if the top level key does not start with a dot"<: [ 20m, "Finishing what I started", 20260825 T 203008 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Publication to marketplace".."Package and add to repo V3.1.1"<
     - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Create Dev tasks report"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Have a value/effort rating system and apply it on the Requirements + Tasks"<
+    - -->Tasks\Management\.."Create Dev tasks report"<
+    - -->Tasks\Management\.."Have a value/effort rating system and apply it on the Requirements + Tasks"<
 
 SR_20260903_Bobi:
   Was:
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."F2Link contains 'ERROR' if the top level key does not start with a dot"<: [ 50m, "Can't be fixed without type support" ]
     - -->Tasks\Management\..General..RePlSt..Participate<: [ 42m, "", 20260826 T 143604 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Publication to marketplace".."Package and add to repo V3.1.1"<: [ 20m ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Create Dev tasks report"<: [ 10m, "", 20260902 T 132336 ]
+    - -->Tasks\Management\.."Create Dev tasks report"<: [ 10m, "", 20260902 T 132336 ]
     - -->Tasks\Miscellaneous\..BusinessAnalysis..F2ToolsExtension.."QueryDescription based CSV report generation"<: [ 80m, "", 20260902 T 195317 ]
   Next:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Have a value/effort rating system and apply it on the Requirements + Tasks"<
+    - -->Tasks\Management\.."Have a value/effort rating system and apply it on the Requirements + Tasks"<
 
 SR_20261020_Bobi:
   Was:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Have a value/effort rating system and apply it on the Requirements + Tasks"<: [ 20m, "", 20260905 T 231710 ]
+    - -->Tasks\Management\.."Have a value/effort rating system and apply it on the Requirements + Tasks"<: [ 20m, "", 20260905 T 231710 ]
     - -->Tasks\ToBeSorted\..Tasks20260922.."Reprioritize the Tasks".."Tag the Done ones with TLDone"<: [ 40m, "", 20260922 T 203419 ]
     - -->Tasks\ToBeSorted\..Tasks20260824.."Driving licence".."Prepare for GP".."Fill in the forms"<: [ 20m, "", 20260923 T 143029 ]
     - -->Tasks\ToBeSorted\..Tasks20260824.."Driving licence".."Prepare for GP".."Find lab results"<: [ 20m, "", 20260923 T 143049 ]
@@ -483,30 +483,30 @@ SR_20261020_Bobi:
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links"<: [ 30m, "", 20261016 T 011230 ]
 
   Next:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."QueryDescription parsing from CSV header"<
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."QueryDescription parsing from CSV header"<
     - buy: proteinco email, dextrose, straps
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links"<:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Items..OptimiseParsing.."Exclude folders starting with a dot as a temporary measure"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings"..CSVHeaderParsing<:
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..Architecture.."Introduce itemmanager and manage items through it"..OptimiseParsing.."Exclude folders starting with a dot as a temporary measure"<
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings"..CSVHeaderParsing<:
     - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV..ParseReport<
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."F2Link contains 'ERROR' if the top level key does not start with a dot"<
 
 SR_20261021_Bobi:
   Was:
     - -->Tasks\Software\F2ToolsExtension\.."Task administration"<: [ 14m, "", 20261021 T 135455 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings".."QueryDescription parsing from CSV header"<: [ 103m, "", 20261021 T 135900 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."QueryDescription parsing from CSV header"<: [ 103m, "", 20261021 T 135900 ]
     - buy: proteinco email, dextrose, straps
   Next:
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links"<:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Items..OptimiseParsing.."Exclude folders starting with a dot as a temporary measure"<:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."CSV Remainings"..CSVHeaderParsing<:
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..Architecture.."Introduce itemmanager and manage items through it"..OptimiseParsing.."Exclude folders starting with a dot as a temporary measure"<:
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings"..CSVHeaderParsing<:
     - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV..ParseReport<:
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."F2Link contains 'ERROR' if the top level key does not start with a dot"<:
 
 
 SR_20261023_Bobi:
   Was:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Items..OptimiseParsing<: [ 12m, "", 20261021 T 225525 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks..Architecture.."Introduce itemmanager and manage items through it"..OptimiseParsing<: [ 12m, "", 20261021 T 225525 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."F2Link contains 'ERROR' if the top level key does not start with a dot"<: [ 10m, "", 20261021 T 231746 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Publication to marketplace".."Package and add to repo V3.1.2"<: [ 15m, "", 20261021 T 232041 ]
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links"<: [ 60m, "", 20261023 T 110905 ]
@@ -544,7 +544,7 @@ SR_20261112_Bobi:
     - -->Tasks\Management\..General..TaskAdmin.."Fix links based on the converter report 20261110".."Do first round and see how it works"<
     - -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include".."Review it with Bobi"<
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links"<: [ "Any important ones coming out; reprioritization; admin" ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<
     - -->Tasks\Management\.."Scheduling meeting about general workflow analysis for week 46"<
 
 SR_20261117_Bobi:
@@ -573,10 +573,10 @@ SR_20261126_Bobi:
     - -->Documents\Requirements\F2ToolsExtension\..ReportEnhancements.."Automatic aligning of CSV columns"<: [ 50m, "", 20261125 T 004242 ]
     - -->Tasks\Miscellaneous\..IT.."Environment configuration"<: [ 25m, "npm, node updates", 20261125 T 134036 ]
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 35m, "", 20261125 T 140442 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<: [ 42m, "", 20261125 T 175135 ]
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<: [ 42m, "", 20261125 T 175135 ]
     - -->Tasks\Management\..General..RePlSt..Participate<: [ 100m, "", 20261126 T 150118 ]
   Next:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<
     - -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"..AddToAppJs<
     - -->Tasks\Management\.."General management".."Task Administration"<
     - -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks<
@@ -591,7 +591,7 @@ SR_20261128_Bobi:
   Next:
     - -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"..AddToAppJs<
     - -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks<: [ 120m, "Hopefully finishing it IF my brain power is right" ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<: []
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<: []
     - -->Tasks\Management\.."General management".."Task Administration"<:
     - -->!SubProjects\HealthManagement\Tasks\..MonthlyAnalysis.."Month of Dec - 20261202T12:00-13:00"<: [ 30m, "Go through the previous as well and cook some strategy" ]
 
@@ -611,13 +611,17 @@ SR_20261130_Bobi:
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Replacing F2Links".."Replace Marked To Id Link"<: [ 42m, "", 20261130 T 010019 ]
     - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 20m, "", 20261130 T 151137 ]
   Next:
-    - - -->!SubProjects\HanaBobiPersonal\Personal\.."Buy things"<: [ 15m, "Hydro Whey, ALA, dextrose" ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Buy things"<: [ 15m, "Hydro Whey, ALC, dextrose" ]
     - -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"..AddToAppJs<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<:
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<:
     - -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks<: [ 60m, "Testing - so bugfix + little fine tunings + admin" ]
 
 SR_NEXT_Bobi:
   Was:
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Buy things"<: [ 15m, "Hydro Whey, ALC, dextrose", 20261130 ]
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 8m, "", 20261130 T 151700 ]
+    - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<: [ 102m, "", 20261202 T 153932 ]
+    - -->Tasks\Software\F2ToolsExtension\..Bugs.."Can't replace IdLinks to the top level Item (the file itself)"<: [ 30m, "", 20261201 ]
+    - -->Tasks\Software\F2ToolsExtension\..Bugs.."Items are not processed from newly added files or removed from deleted ones"<: [ 60m, "", 20261201 ]    
   Next:
     - null

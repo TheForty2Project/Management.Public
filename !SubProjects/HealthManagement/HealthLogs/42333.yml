@@ -1339,7 +1339,21 @@ Week46Analysis:
       Digestion: Occasional discomfort
       MainConcern: Recovery relative to physical and cognitive workload
       MainGoal: Sustainable fat loss with muscle preservation
-
+<Work>:
+        Time: 10:00
+        ActivityDesc: mentoring program
+        Duration: 5 hours
+        Focus: high
+        MindPower: high
+        Summary:
+        Notes:
+<Food>:
+    Time: 13:15
+    MealDescription: 1,5 scone
+    Quantity: small
+    Summary:
+    Notes:
+GHJG:
 
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you have to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)    
 

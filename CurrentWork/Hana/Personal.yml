@@ -31,7 +31,7 @@
       - current assets (income) has its separate tab laong wiht the expenses
       - need to merge past expenses
       - Things to buy has a separate tab
-  InProgress .Implement it:
+  Done .Implement it:
     +: {CreatedBy: Bobi, CreatedAt: 20260718 T 151048}   
     Details:
       Location: https://docs.google.com/spreadsheets/d/1fj5P1hBfTbZudjPE_JYLQ1arp-aIuFRqAXV8oukriEA/edit?usp=sharing  
@@ -89,7 +89,7 @@
       +: {CreatedBy: Hana, CreatedAt: 20260622 T 214158, By: Hana, Tags: [CSVTODO], Estimation: 0m, RemTime: 0m}
     Done .Review Bobi Tax issue:
       +: {CreatedBy: Hana, CreatedAt: 20260620 T 213406, By: Hana, Tags: [CSVTODO], Estimation: 0m, RemTime: 0m}
-  OnGoing .Check and pay the current utility bills 20261110:
+  Done .Check and pay the current utility bills 20261110:
     +: {CreatedBy: Bobi, CreatedAt: 20261110 T 144421, By: [Hana, Bobi], Tags: [Private, TL], Estimation: 20, RemTime: 20, Importance: 6-Extreme}
     Details:
       - Including noting down the accesses and passwords
@@ -115,22 +115,22 @@ OnHold .Schedule Bobis Lab:
       - \"nagy rutin" (includes iron + cbc)
       - thyroid (TSH + usual + my special anti thyroid immune cells something)
     Result: High HDL and Bacteria in urine ( small infection)
-  EstTODO .Sperm lab:
+  Cancelled .Sperm lab:
     +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132838}
     Details:
       - DNA fragmentation
       - count
-    EstTODO .Research first:
+    Cancelled .Research first:
       +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132838, By: [Hana], Tags: [Private, TL], Estimation: 20, RemTime: 20, Importance: 2-Low}
       Details:
         - check what can be done if the results are bad
         - what are the options (price)
-    NEXT .Do it:
+    Cancelled .Do it:
       +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132838, By: [Hana], Tags: [Private, TL], Estimation: 20, RemTime: 20, Importance: 2-Low}
-  TODO .Genetics test:
+  Cancelled .Genetics test:
     +: {CreatedBy: Bobi, CreatedAt: 20260720 T 133156, By: [Hana]}
     Details:
-    EstTODO .Research genetics test:
+    Cancelled .Research genetics test:
       +: {CreatedBy: Bobi, CreatedAt: 20260720 T 133156, By: [Hana], Tags: [Private, TL], Estimation: 25, RemTime: 25, Importance: 2-Low}
       Details:
         - check what we need - so what genes we should include
@@ -140,6 +140,8 @@ OnHold .Schedule Bobis Lab:
     
 #Ds:
 OnGoing .Create a process to handle Salad:
+  +: {CreatedBy: Hana, CreatedAt: 20261201 T 143441, By: Hana, Tags: [TL, SuperPrivate], Estimation: , RemTime: , Importance: 3-Average}
+  
   Id: SaladPRocess
   Done .First iteration:    
     Result:
@@ -151,7 +153,7 @@ OnGoing .Create a process to handle Salad:
       Done .Salad locked with timer locked:
       Done .Verified by the 2 parties:
   Cancelled .Revise the salad process 20260922:
-    +: {CreatedBy: Bobi, CreatedAt: 20260922 T 205541, By: [Bobi, Hana], Tags: [Private, TL], Estimation: 20, RemTime: 20, Importance: 0-Dont}
+    +: {CreatedBy: Bobi, CreatedAt: 20260922 T 205541, By: [Bobi, Hana], Tags: [Private, TL, SuperPrivate], Estimation: 20, RemTime: 20, Importance: 0-Dont}
     Details:
       - immediate actions
       - lock period
@@ -165,7 +167,7 @@ OnGoing .Create a process to handle Salad:
     
 #Sudan:
 OnGoing .Family problem Solving:
-    +: {CreatedBy: Hana, CreatedAt: 20260609 T 142904, By: Hana, Tags: [CSVTODO], Estimation: 40m, RemTime: 40m}
+    +: {CreatedBy: Hana, CreatedAt: 20260609 T 142904, By: Hana, Tags: [CSVTODO, SuperPrivate], Estimation: 40m, RemTime: 40m}
     Details: 
       Write down the steps that are created by Tota and you
     WorkSpace:
@@ -230,13 +232,13 @@ Done .Create explanation to Agi about the nervous system:
 
 #Airbnb:
 Done .Buy Earplugs for the Airbnb guests:
-  +: {CreatedBy: Hana, CreatedAt: 20260621 T 003057, By: Hana, Tags: [Private, TLDone, Airbnb], Estimation: 15, RemTime: 15, Importance: 2-Low}
+  +: {CreatedBy: Hana, CreatedAt: 20260621 T 003057, By: Hana, Tags: [Private,SuperPrivate, TLDone, Airbnb], Estimation: 15, RemTime: 15, Importance: 2-Low}
   Details:
     - Decide what from where
     - If DM "normal" then put it on Bobi's OI shopping list
     - DO NOT SPEND MORE TIME ON THIS THAN THE ESTIMATED
 Done .Reply to Changli:
-  +: {CreatedBy: Bobi, CreatedAt: 20260729 T 141212, By: Hana, Tags: [Private, TLDone], Estimation: , RemTime: , Importance: 5-VeryHigh}
+  +: {CreatedBy: Bobi, CreatedAt: 20260729 T 141212, By: Hana, Tags: [Private, SuperPrivate, TLDone], Estimation: , RemTime: , Importance: 5-VeryHigh}
   
 
 
@@ -271,7 +273,7 @@ Done .Reply to Changli:
               - Robi is your family. treat him as Robi not as you. 
 
 .NegativeEventProtocol for Bobi and Hana:
-  +: {CreatedBy: Bobi, CreatedAt: 20260831 T 155244, By: Bobi, Tags: [TL], Estimation: 15, RemTime: 15, Importance: 3-Average}
+  +: {CreatedBy: Bobi, CreatedAt: 20260831 T 155244, By: Bobi, Tags: [TL, SuperPrivate], Estimation: 15, RemTime: 15, Importance: 3-Average}
   Details:    
     NegativeEventProtocol:
 

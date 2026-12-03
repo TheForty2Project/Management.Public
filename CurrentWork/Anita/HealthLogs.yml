@@ -3673,8 +3673,6 @@ AnitaHOSLog20261101 (Incomplete):
        ReadingBook:
        BedTime: 1:00
 
-HANA:
-HJHJ:
 Notes:
 - I had harhs cravings in the past week (11.22. - 29.)
 - felt more hungry than in the past 2 months
@@ -3914,6 +3912,408 @@ Notes:
        Hot Shower:
        ReadingBook:
        BedTime: 23:00
+42333_20261202_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 6:15
+       ThinkingQuality: mid
+       Motivation: high
+       PhysicalEnergy: mid
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 21
+          Phase: luteal
+   - <Sleep>:
+        BedTime: 23:30
+        SleepTime: 23:35
+        WakeTime: 6:15
+        Duration: 6,5
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 7:00
+        Name: Inofolic Combi HP, glutamine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 7:15
+        MealDescription: 250ml milk and 2 dates
+        Quantity: small
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time:
+        Bristol: no
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Movement>:
+        Time: 7:45
+        Activity: gym, lower body
+        Duration:
+        Intensity:
+        Summary:
+        Notes: 
+              - lower body strenght and core activation
+              - my core felt really week - lower back pain
+              - other than this felt really strong physically
+              - mentally felt clear
+              - still a bit dizzy after the sickness
+   - <Work>:
+     Time: 10:15
+     ActivityDesc: Online meeting 
+     Duration: 15min
+     Focus: high
+     MindPower: high 
+     Summary: 
+     Notes: 
+   - <Food>:
+      Time: 11:45
+      MealDescription: cooked rice with oats and ginger, 110g boiled eggs, 110g banana
+      Quantity: fair
+      Summary: 
+      Notes: 
+            - wasn't hungry, no appetite in the past 2 days
+            - when I'm happy I don't feel hungry
+  Afternoon:
+   - <SystemState>:
+       Time: 12:30
+       ThinkingQuality: mid 
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time: 13:00
+        ActivityDesc: Uni class
+        Duration: 2,5 hours
+        Focus: mid
+        MindPower: mid
+        Summary:
+        Notes:
+              - talked about the overall system problem in psychology Hungary
+              - was frustrated bc everyone is just talking and doesn't doing anything
+              - I just wanted to tell them fuck off, just do your job the best you can and stop talkinng
+   - <Food>:
+        Time: 16:00
+        MealDescription: omlett with 2 eggs, 100ml almond milk and 30g rice flour, 40g raw cucumber, 2 toast bread, 1 teaspoon of olibve oil
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 16:30
+     ActivityDesc: cathing up with Hana, planning
+     Duration: 2 hours
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+  Evening:
+   - <SystemState>:
+       Time: 20:00
+       ThinkingQuality: high
+       Motivation: high
+       PhysicalEnergy: high
+       BodyBattery: high
+       Rumination: low
+       Summary: 
+       Notes: 
+   - <Food>:
+     Time: 21:45
+     MealDescription: Caesar salad, lemonade
+     Quantity: small
+     Summary: 
+     Notes: 
+           - finished half of it
+           - wasn't hungry ate because everyone did
+           - enjoyed it tough
+   - <Food>:
+     Time: 23:00
+     MealDescription: champagne
+     Quantity: one glass
+     Summary: 
+     Notes: 
+           - hadn't drank alcohol for 2.5 half years
+           - JUST CRAZY
+   - <Food>:
+     Time: 00:15
+     MealDescription: slice of carrot cake
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3, gluitamine
+       Hot Shower:
+       ReadingBook:
+       BedTime: 2:30
+42333_20261202_ Complete:
+  Morning:
+   - <SystemState>:
+       Time: 7:45
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: low 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 22
+          Phase: luteal
+   - <Sleep>:
+        BedTime: 2:30
+        SleepTime: 2:35
+        WakeTime: 7:45
+        Duration: 5
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   -  <Drugs>:
+        Time: 7:20
+        Name: Inofolic Combi HP, glutamine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 8:45
+        MealDescription: omlett with 2 eggs, 100ml almond milk and 30g rice flour, 120g banana, 5g almond
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time:
+        Bristol: no
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 9:30
+     ActivityDesc: planning with Szandi
+     Duration: 70min
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+  Afternoon:
+   - <SystemState>:
+       Time: 13:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: low
+       Summary: 
+       Notes: 
+   - <Food>:
+     Time: 12:20
+     MealDescription: 2 toast bread, 200g canned hering, 35g raw carrot 
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <Work>:
+     Time: 13:00
+     ActivityDesc: Uni class
+     Duration: 2,5 hours
+     Focus: low
+     MindPower: low 
+     Summary: 
+     Notes: 
+   - <Food>:
+        Time: 16:30
+        MealDescription: 1 toast bread, 110g banana, 2 scuare of milk chocolate, 50ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+               - was a bit hungry
+               - it was more about the stress
+   - <Movement>:
+        Time: 17:15
+        Activity: figure skating
+        Duration: 60 min
+        Intensity: mid
+        Summary:
+        Notes:
+  Evening:
+   - <SystemState>:
+       Time: 19:00
+       ThinkingQuality: mind
+       Motivation: low
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Food>:
+     Time: 19:00
+     MealDescription: 4 toast bread, 200g hummus, raw cabbage, 2 boiled eggs
+     Quantity: big
+     Summary: 
+     Notes: 
+            - wanted to finish the whole hummus
+            - uncontrolled
+   - <Work>:
+        Time: 22:§0
+        ActivityDesc: preparing for presentation
+        Duration: 70min
+        Focus: mid
+        MindPower: mid
+        Summary:
+        Notes:
+               - struggle to concentrate
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3, creatine
+       Hot Shower:
+       ReadingBook:
+       BedTime:
+42333_20261203_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 7:15
+       ThinkingQuality: high
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 23
+          Phase: 
+   - <Sleep>:
+        BedTime: 1:30
+        SleepTime: 1:35
+        WakeTime: 7:25
+        Duration: 6 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   -  <Drugs>:
+        Time:
+        Name: Inofolic Combi HP, glutamine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 8:00
+        MealDescription: 100g cooked rice with oats and ginger, 100g boiled eggs, 110g banana, 40ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time:
+        Bristol: no
+        Bloating: yes
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 10:30
+     ActivityDesc: Uni tasks
+     Duration: 70mini
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+            - was locked in
+            - felt amazing after
+  Afternoon:
+   - <SystemState>:
+       Time: 12:30
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Food>:
+     Time: 12:30
+     MealDescription: 250ml cube soup, 20ml tomato sauce, cooked cabbage, 2 boiled eggs, 75g cooked rice noodles
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <Work>:
+        Time: 13:00
+        ActivityDesc: Uni class
+        Duration: 1,5 hours
+        Focus: mid
+        MindPower: mid
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 15:50
+        MealDescription: one cube of cake
+        Quantity: small
+        Summary:
+        Notes:
+   - <Movement>:
+        Time: 15:55
+        Activity: figure skating
+        Duration: 60min
+        Intensity: high
+        Summary:
+        Notes:
+               - felt powerful and strong
+               - very happy and proud of myself
+               - before the training felt a bit weak, this feeling wanished
+  Evening:
+   - <SystemState>:
+       Time: 18:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Movement>:
+     Time: 18:15
+     Activity: walk
+     Duration: 45min
+     Intensity: low
+     Summary: 
+     Notes: 
+   - <Food>:
+     Time: 19:45
+     MealDescription: 2 toast bread, 100g hummusz, raw cabbage, raw carrot, 2 slice of cold cuts, 1 cube of cake, 35g krémes por
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3
+       Hot Shower:
+       ReadingBook:
+       BedTime: 00:00
 
 
   

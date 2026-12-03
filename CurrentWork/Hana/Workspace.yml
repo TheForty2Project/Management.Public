@@ -1,9 +1,5 @@
 +: { Type: Folder, AllowedTypes: [ Task, Folder ] }
 
-#Task Created:
-
-InProgress .Write your thoughts:
-    - Management of your life (yourself, your partner, both of your project of life) - it'll be published our life
 
 
 .OOP andor Items basics:
@@ -106,15 +102,16 @@ Standup Process:
           Summary: Repeat this workflow for each standup meeting.
 
 
-HealthLog: 
-  Done: 
-    - Enum:
-      - Bloating
-      - Abdominal Pain
-      - Flatulence
-  EstTODO:
-    - Add pain type?
-    - Adding Intesnisty of the odor and abdominal symptoms release to Flatulance
-
+Anita & Hana:
+  - Analysis of month of Nov:
+    - What is healthlog
+    - What is TF2P system and what she can use it for
+    - Where to add questions?
+    - how was the video contents explaining some processes
+  - Adding estimate time in the tasks to have more accurate analysis
+  - Explain snippet 
+  - Explain what else she can add on a task like details and workspace property
+  - Exploration of Babysitting
+  - Reading documents like f2yaml
 
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you have to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

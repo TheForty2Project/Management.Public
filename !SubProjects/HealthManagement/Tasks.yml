@@ -21,15 +21,15 @@
             Results:
             Done .20260624: 
             Done .Schedule Week44:
-              +: {CreatedBy: Hana, CreatedAt: 20261102 T 114827, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}
+              +: {CreatedBy: Hana, CreatedAt: 20261102 T 114827, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}
             Done .Schedule Week45:
-              +: {CreatedBy: Hana, CreatedAt: 20261102 T 114919, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}
+              +: {CreatedBy: Hana, CreatedAt: 20261102 T 114919, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}
             Done .Schedule Week46:
-              +: {CreatedBy: Hana, CreatedAt: 20261102 T 132410, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}
+              +: {CreatedBy: Hana, CreatedAt: 20261102 T 132410, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}
               Results: 
                 Schedule applied in google Calendar
             Done .Schedule Week47:
-              +: {CreatedBy: Hana, CreatedAt: 20261102 T 132410, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}
+              +: {CreatedBy: Hana, CreatedAt: 20261102 T 132410, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}
             EstTODO .Schedule Week48:
               +: {CreatedBy: Hana, CreatedAt: 20261102 T 132410, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}
             Note:
@@ -46,7 +46,7 @@
                 Details:             
               Done .Analyse Week45:
                 Type: ExerciseTask
-                +: {CreatedBy: Hana, CreatedAt: 20261102 T 114919, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}
+                +: {CreatedBy: Hana, CreatedAt: 20261102 T 114919, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}
                 Details:
                   - Prepare muscles for threshold running
                   - Incorporate functional exercises
@@ -169,7 +169,7 @@
                         Squats 3 variation 3 set and 10 reps
                         Hangs 5 to 60 sec            
               Done .Analyse Week46:
-                +: {CreatedBy: Hana, CreatedAt: 20261102 T 132410, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 4-High}
+                +: {CreatedBy: Hana, CreatedAt: 20261102 T 132410, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 4-High}
                 Details:
                   - Focus on stability and routine
                   - Focus on sleep and recovery before and after the ex
@@ -235,9 +235,9 @@
     Summary of previous month helath log
     Summary of previous exercise planning and implementation
   Done .Schedule health log recent development meeting with the members: 
-          +: {CreatedBy: Hana, CreatedAt: 20261101 T 151142, By: Hana, Tags: [TLDone, Health], Estimation: , RemTime: , Importance: 5-VeryHigh}
+          +: {CreatedBy: Hana, CreatedAt: 20261101 T 151142, By: Hana, Tags: [TLDone, HealthDone], Estimation: , RemTime: , Importance: 5-VeryHigh}
   Done .Month of Nov - 20261102T12:00-13:00:
-    +: {CreatedBy: Hana, CreatedAt: 20261102 T 120726, By: [Hana, Anita, Bobi], Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}   
+    +: {CreatedBy: Hana, CreatedAt: 20261102 T 120726, By: [Hana, Anita, Bobi], Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}   
     Details: meeting was made. No meeting minutes recorded
   EstTODO .Month of Dec - 20261202T12:00-13:00:
     +: {CreatedBy: Hana, CreatedAt: 20261102 T 120751, By: [Hana, Bobi], Tags: [Health, TL], Estimation:60 , RemTime:60, Importance: 3-Average}   
@@ -276,7 +276,7 @@
               - Drugs:
                   - Both supplements and non-supplements
     Done .Collect initial ideas:
-      +: { CreatedBy: Bobi, CreatedAt: 20260609 T 143822, By: [ Bobi, Hana ], Estimation: 15m, Remaining: 15 }
+      +: { CreatedBy: Bobi, CreatedAt: 20260609 T 143822, Tags: [HealthDone], By: [ Bobi, Hana ], Estimation: 15m, Remaining: 15 }
       Workspace:
         What we want with all this data collection:
           Final goals: Better mood and general physical condition so that we can be jolly happy all the time
@@ -353,11 +353,11 @@
     OnGoing .Showcase health-log to Bobi:
       +: { CreatedBy: Bobi, CreatedAt: 20260727 T 154540 }
       Done .Schedule health-log showcase:
-        +: { CreatedBy: Bobi, CreatedAt: 20260727 T 154612, By: [ Hana ], Tags: [TLDone, Health], Estimation: 10, RemTime: 10, Importance: 3-Average }
+        +: { CreatedBy: Bobi, CreatedAt: 20260727 T 154612, By: [ Hana ], Tags: [TLDone, HealthDone], Estimation: 10, RemTime: 10, Importance: 3-Average }
         Result:
           - Showcase healthLog is on Aug 1
       Done .Prepare for health-log showcase:
-        +: { CreatedBy: Bobi, CreatedAt: 20260727 T 154650, By: [ Hana ], Tags: [TLDone, Health, Private], Estimation: 30, RemTime: 30, Importance: 5-VeryHigh }
+        +: { CreatedBy: Bobi, CreatedAt: 20260727 T 154650, By: [ Hana ], Tags: [TLDone, HealthDone, Private], Estimation: 30, RemTime: 30, Importance: 5-VeryHigh }
         Details:
           - what can you use it for - collect use cases ("I want to have answer to question x so I go and check this and that")
           - how can you improve it - how to do it quicker, what data to use instead of what, queries, scripts, etc.
@@ -762,7 +762,7 @@
             CancelReason: it's not important            
             Status: Cancelled
         Done .Create class for SummaryLog:
-          +: {CreatedBy: Bobi, CreatedAt: 20261017 T 155933, By: [Bobi, Hana], Tags: [TLDone, Health], Estimation: 30, RemTime: 30, Importance: 3-Average}          
+          +: {CreatedBy: Bobi, CreatedAt: 20261017 T 155933, By: [Bobi, Hana], Tags: [TLDone, HealthDone], Estimation: 30, RemTime: 30, Importance: 3-Average}          
           Result:
             class .SummaryMorningLog:
               Inherits: EventLogBase
@@ -797,9 +797,9 @@
           Details:
             Like hornyness, music enjoyment          
         Done .Create snippets for the Items:
-          +: {CreatedBy: Bobi, CreatedAt: 20261017 T 150501, By: Hana, Tags: [TLDone, Health], Estimation: , RemTime: , Importance: 5-VeryHigh}
+          +: {CreatedBy: Bobi, CreatedAt: 20261017 T 150501, By: Hana, Tags: [TLDone, HealthDone], Estimation: , RemTime: , Importance: 5-VeryHigh}
         Done .Move the classes to BusinessClasses.yml:
-          +: {CreatedBy: Bobi, CreatedAt: 20261017 T 151404, By: Hana, Tags: [TLDone, Health], Estimation: 15, RemTime: 15, Importance: 3-Average}
+          +: {CreatedBy: Bobi, CreatedAt: 20261017 T 151404, By: Hana, Tags: [TLDone, HealthDone], Estimation: 15, RemTime: 15, Importance: 3-Average}
           Workspace:
             - Eventlogbase is missing
           
@@ -817,21 +817,21 @@
       Done .Showcase Health Log to Anita:
         +: {CreatedBy: Hana, CreatedAt: 20261017 T 192215, By: Hana}
         Done .Take a video of the showcasing health log:
-          +: {CreatedBy: Hana, CreatedAt: 20261017 T 192345, By: Hana, Tags: [TLDone, Health], Estimation: 20 , RemTime: , Importance: 5-VeryHigh}
+          +: {CreatedBy: Hana, CreatedAt: 20261017 T 192345, By: Hana, Tags: [TLDone, HealthDone], Estimation: 20 , RemTime: , Importance: 5-VeryHigh}
         Done .Schedule meeting with Anita:
           +: {CreatedBy: Hana, CreatedAt: 20261017 T 192425, By: Hana, Tags: [Healht, TLDone], Estimation: 2 , RemTime: , Importance: 5-VeryHigh}
         Done .Prepare for health-log showcase to Anita:
-          +: {CreatedBy: Bobi, CreatedAt: 20261018 T 135412, By: [Hana, Bobi], Tags: [TLDone, Health], Estimation: , RemTime: , Importance: 3-Average}
+          +: {CreatedBy: Bobi, CreatedAt: 20261018 T 135412, By: [Hana, Bobi], Tags: [TLDone, HealthDone], Estimation: , RemTime: , Importance: 3-Average}
           Details:
             - Go through the previous ones
             - How would Anita be doing her part
         Done .Showcase HealthLog to Anita:
-          +: {CreatedBy: Hana, CreatedAt: 20261017 T 192505, By: [Hana, Anita], Tags: [TLDone, Health], Estimation: , RemTime: , Importance: 5-VeryHigh}
+          +: {CreatedBy: Hana, CreatedAt: 20261017 T 192505, By: [Hana, Anita], Tags: [TLDone, HealthDone], Estimation: , RemTime: , Importance: 5-VeryHigh}
           ScheduledAt: 20261019 T 140000
           Details:
             on a call? Ideally here though.
   Done .Move the health related things under the HealthManagement subproject:
-    +: {CreatedBy: Bobi, CreatedAt: 20261110 T 154500, By: Hana, Tags: [Health, TL], Estimation: 20, RemTime: 20, Importance: 4-High}
+    +: {CreatedBy: Bobi, CreatedAt: 20261110 T 154500, By: Hana, Tags: [HealthDone, TL], Estimation: 20, RemTime: 20, Importance: 4-High}
     Details:
       - Duration: 83m
       - TIMEBOXED - so don't perfect the structure! Use digital notes - handwriting is slow, you don't have time!
@@ -840,28 +840,30 @@
     +: {CreatedBy: Bobi, CreatedAt: 20261103 T 140030, By: Hana, Tags: [Health, TL], Estimation: 30, RemTime: 30, Importance: 5-VeryHigh}
     Details:
     Done .Entries inside should be lists (so add a dash in front of them):
+      +: {CreatedBy: Hana, CreatedAt: 20261201 T 132712, By: Hana, Tags: [TLDone, HealthDone], Estimation: , RemTime: , Importance: 3-Average}
+      
     TODO .Add a default value to each property-value where the values are from an enum, detailing the options:
       +: {CreatedBy: Hana, CreatedAt: 20261126 T 203522, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}
       Details:   
         such as: ${1:#Menstrual, Follicular, Ovulatory, Luteal}      
     Done .Add SystemState to each part of the day:
-      +: {CreatedBy: Hana, CreatedAt: 20261114 T 103804, By: Hana, Tags: [Health, TLDone], Estimation: 5, RemTime:5 , Importance: 3-Average}
+      +: {CreatedBy: Hana, CreatedAt: 20261114 T 103804, By: Hana, Tags: [HealthDone, TLDone], Estimation: 5, RemTime:5 , Importance: 3-Average}
       Results:
         SystemState has been added to Morning, Afternoon and evening
   Done .Log Automation:
-            +: {CreatedBy: Hana, CreatedAt: 20261101 T 154603, By: [Hana, Anita, Bobi], Tags: [TLDone, Health], Estimati, Healthon: , RemTime: , Importance: 4-High}
+            +: {CreatedBy: Hana, CreatedAt: 20261101 T 154603, By: [Hana, Anita, Bobi], Tags: [TLDone, HealthDone], Estimati, Healthon: , RemTime: , Importance: 4-High}
             Details: 
               - Create an ID for each member - to be published in the website::
                 Hana:   42242
                 Bobi:   42241
                 Anita:  42333 (to be reviewed)
   Done .Create snippet for the whole log for each member:
-    +: {CreatedBy: Hana, CreatedAt: 20261101 T 154802, By: Hana, Tags: [Health, TLDone], Estimation: , RemTime: , Importance: 5-VeryHigh}
+    +: {CreatedBy: Hana, CreatedAt: 20261101 T 154802, By: Hana, Tags: [HealthDone, TLDone], Estimation: , RemTime: , Importance: 5-VeryHigh}
     Details: 
       - Instead of loading each property eg <Sleep> or timeline category (morning, afternoon, evevning) create the whole log and modification can happen after. 
       - To save time.
   Done .To be reviewed by members:
-    +: {CreatedBy: Hana, CreatedAt: 20261101 T 183559, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 5-VeryHigh}     
+    +: {CreatedBy: Hana, CreatedAt: 20261101 T 183559, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 5-VeryHigh}     
     Result: Reviewed by members
   TODO .Create an an analysis about the effects of consuming various sugars:
     +: { CreatedBy: Bobi, CreatedAt: 20260417 T 122654, By: [ Bobi Hana ], Tags: [ CSVDONE ], Estimation: "60", RemTime: "60" }
@@ -900,7 +902,7 @@
           - if intense runs - knee pain next day?
           - weight reduction - did it help in muscle pain?
   Done .Research kidney-saving protocol:
-    +: { CreatedBy: Bobi, CreatedAt: 20260725 T 204053, By: [ Hana, Bobi ], Tags: [ TLDone, Private, Health ], Estimation:, RemTime:, Importance: 6-Extreme }
+    +: { CreatedBy: Bobi, CreatedAt: 20260725 T 204053, By: [ Hana, Bobi ], Tags: [ TLDone, Private, HealthDone ], Estimation:, RemTime:, Importance: 6-Extreme }
     Details:
       - include:
           - low blood pressure effects
@@ -912,12 +914,12 @@
     Result:
       - see https://chatgpt.com/share/6a65fa1e-7ae8-83eb-9713-c27c89e6130e
   Done .Work out a blood pressure increasing training protocol with ChatGPT:
-    +: { CreatedBy: Bobi, CreatedAt: 20260728 T 163452, By: Hana, Tags: [TLDone, Health, Private ], Estimation: 30, RemTime: 30, Importance: 5-VeryHigh }
+    +: { CreatedBy: Bobi, CreatedAt: 20260728 T 163452, By: Hana, Tags: [TLDone, HealthDone, Private ], Estimation: 30, RemTime: 30, Importance: 5-VeryHigh }
   Done .Schedule lab test and doctor appointments:
     +: { CreatedBy: Hana, CreatedAt: 20260806 T 172328, By: Hana }
 
     Done .Research lab test for both Robert and Hana:
-      +: { CreatedBy: Hana, CreatedAt: 20260806 T 172406, By: Hana, Tags: [TLDone ], Estimation:, RemTime:, Importance: 3-Average }
+      +: { CreatedBy: Hana, CreatedAt: 20260806 T 172406, By: Hana, Tags: [TLDone, HealthDone ], Estimation:, RemTime:, Importance: 3-Average }
       Tests:
         Abdominal tests (includes kidney tests):
           Details:
@@ -933,21 +935,21 @@
             Est Price: 250k-350k per person
     Done .Add it to the budget sheet:
     Done .Schedule Bobi's lipid panel:
-      +: { CreatedBy: Bobi, CreatedAt: 20260824 T 133907, By: Hana, Tags: [ TLDone, Private ], Estimation: 30, RemTime: 0, Importance: 5-VeryHigh }
+      +: { CreatedBy: Bobi, CreatedAt: 20260824 T 133907, By: Hana, Tags: [ TLDone, Private, HealthDone ], Estimation: 30, RemTime: 0, Importance: 5-VeryHigh }
       Details:
         - "Nagy rutin"
         - + TSH
         - anythingelseHanathinksof
         - Confirm it with Bobi
     Done .Research about Hashimoto and LDL and SIBO connection:
-      +: { CreatedBy: Bobi, CreatedAt: 20260827 T 130533, By: Hana, Tags: [ TLDone, Private ], Estimation: 20, RemTime: 20, Importance: 5-VeryHigh }
+      +: { CreatedBy: Bobi, CreatedAt: 20260827 T 130533, By: Hana, Tags: [ TLDone, Private, HealthDone ], Estimation: 20, RemTime: 20, Importance: 5-VeryHigh }
       Details:
         - Can it happen that - e.g. when my immune system is down - this flares up, e.g. I don't have enough thyroid hormones produced quickly enough, reducing energy, digestion, increasing LDL?
         - If so, could thyroid hormone supplementation help? What are the side effects?
       Result:
         - Unlikely that my high ldl is caused by hashimoto - see the latest tests; everything is normal (T3, T4, TSH).
     Done .Find a doctor for Bobi's lipid shit:
-      +: {CreatedBy: Bobi, CreatedAt: 20260824 T 134524, By: [Hana, Bobi], Tags: [Private, TLDone], Estimation: 30, RemTime: 30, Importance: 4-High}
+      +: {CreatedBy: Bobi, CreatedAt: 20260824 T 134524, By: [Hana, Bobi], Tags: [Private, TLDone, HealthDone], Estimation: 30, RemTime: 30, Importance: 4-High}
       DependsOn: -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Schedule lab test and doctor appointments".."Research about Hashimoto and LDL and SIBO connection"<
       Workspace:
         Prof. Dr. Császár Albert - Lipidologus:
@@ -967,7 +969,7 @@
           - Nearest appointment: Sep 15
           - Online Appointment: https://foglaljorvost.hu/endokrinologus/dr-simonyi-gabor/?dc_id=14976
     Done .Schedule Hana's NagyRutin:
-      +: { CreatedBy: Bobi, CreatedAt: 20260825 T 003919, By: Hana, Tags: [Private, TLDone ], Estimation: 20, RemTime: 20, Importance: 5-VeryHigh }
+      +: { CreatedBy: Bobi, CreatedAt: 20260825 T 003919, By: Hana, Tags: [Private, TLDone, HealthDone ], Estimation: 20, RemTime: 20, Importance: 5-VeryHigh }
       Details:
         - egfr most importantly
         - anything else?
@@ -976,25 +978,25 @@
     Done .Kidney functions:
       +: { CreatedBy: Bobi, CreatedAt: 20260825 T 140147 }
       Done .Research and decide about kidney ultrasound:
-        +: { CreatedBy: Bobi, CreatedAt: 20260825 T 140251, By: Hana, Tags: [Private, TLDone ], Estimation: 20, RemTime: 20, Importance: 5-VeryHigh }
+        +: { CreatedBy: Bobi, CreatedAt: 20260825 T 140251, By: Hana, Tags: [Private, TLDone, HealthDone ], Estimation: 20, RemTime: 20, Importance: 5-VeryHigh }
         Workspace:
           - egfr improved in the meantime - to ~65 - but creatinine was still high. Waiting for the cystatin-c
         DependsOn: Cystatin-c results
         Result:
           No need, the cystatin-c shows good condition
       Cancelled .Book the appointment if decided:
-        +: { CreatedBy: Bobi, CreatedAt: 20260825 T 140315, By: Bobi, Tags: [Private, TLDone ], Estimation: 15, RemTime: 15, Importance: 3-Average }
+        +: { CreatedBy: Bobi, CreatedAt: 20260825 T 140315, By: Bobi, Tags: [Private, TLDone, HealthDone ], Estimation: 15, RemTime: 15, Importance: 3-Average }
     Done .Schedule testing afer receiving Sudan Money:
-      +: { CreatedBy: Hana, CreatedAt: 20260825 T 135505, By: Hana, Tags: [Private, TLDone ], Estimation:, RemTime:, Importance: 3-Average }
+      +: { CreatedBy: Hana, CreatedAt: 20260825 T 135505, By: Hana, Tags: [Private, TLDone, HealthDone ], Estimation:, RemTime:, Importance: 3-Average }
       Details:
         - Extra tests for conception (see the google sheet)
         - Abdominal complaints (Hasi panaszok csomag) package (49k)
   Done .Health planning W20260608:
-    +: {CreatedBy: Hana, CreatedAt: 20261118 T 163429, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: 3-Average}
+    +: {CreatedBy: Hana, CreatedAt: 20261118 T 163429, By: Hana, Tags: [TL, HealthDone], Estimation: , RemTime: , Importance: 3-Average}
     Details: 
       Added this item to replace the old one. The data has been lost. From what I remember hralth log processes discussion.
   OnGoing .Create food and activity schedules:
-    +: {CreatedBy: Bobi, CreatedAt: 20261121 T 003441, By: Hana, Tags: [Health, TL], Estimation: , RemTime: , Importance: 3-Average}
+    +: {CreatedBy: Bobi, CreatedAt: 20261121 T 003441, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}
     
     
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

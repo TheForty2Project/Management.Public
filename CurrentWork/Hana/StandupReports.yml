@@ -220,7 +220,7 @@ SR_20260722_Hana:
     - -->CurrentWork\Hana\Personal\..Finances.."Create the requirements"<: [ 10m, "Reading the requirements", 20260722 T 162950 ]
     - -->CurrentWork\Hana\Personal\.."Finances".."Create implementation plan"<: [ 94m, " used past googlesheet, things to buy is in the separatetabs", 20260722 T 164911 ]
   Next:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Admin.."Create a daily process now that we have queries".."After a few days of doing and fine-tuning, move the process to the processes"<
+    - -->Tasks\Management\.."Create a daily process now that we have queries".."After a few days of doing and fine-tuning, move the process to the processes"<
     - -->Tasks\Management\.."General management".."Task Administration"<:
     - -->CurrentWork\Hana\Personal\.."Schedule Bobis Lab"<:
     - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Do health log"<
@@ -237,8 +237,8 @@ SR_20260726_Hana:
   Was:
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 60m, "reviewing 2 reports", 20260723 T 155722 ]
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 60m, "reviewing 2 reports", 20260723 T 155722 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Airbnb things".."Guide about how to press buttons"<: [ 40m, "", 20260724 T 111849 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Personal.."Airbnb things".."Entrance door stickers"<: [ 15m, "", 20260724 T 130150 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Airbnb things".."Guide about how to press buttons"<: [ 40m, "", 20260724 T 111849 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Airbnb things".."Entrance door stickers"<: [ 15m, "", 20260724 T 130150 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create food and activity schedules"<: [ 65m, "", 20260725 T 144535 ]
     - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 10m, "", 20260725 T 145350 ]
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 0m, "", 20260725 T 145407 ]
@@ -257,8 +257,8 @@ SR_20260727_Hana:
     - -->Tasks\PublicRelations\.."Create outreach plan".."Introductory plan for twitch platform"<: [ 35m, "", 20260811 T 193057 ]
 
   Next:
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Outreach.."Work out the DM comparison outreach idea"<
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Admin.."Create a daily process now that we have queries".."Fine tune the process"<
+    - -->Tasks\PublicRelations\.."Work out the DM comparison outreach idea"<
+    - -->Tasks\Management\.."Create a daily process now that we have queries".."Fine tune the process"<
     - -->CurrentWork\Hana\Schedules\.."Schedule and estimate activity for the next 10 days".."Activity schedule 03-13 Aug"<
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Analysis of the month of June and July"<
     - -->CurrentWork\Hana\TasksToBeSorted\.."Learn TypeScript basics".."TS:_ Create TS tutorial tasks"<
@@ -289,7 +289,7 @@ SR_20261009_Hana:
     - ---->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create food and activity schedules"<: [ 25m, "food for Monday", 20260913 T 215547 ]
     - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<: [ 21m, "", 20260914 T 2154 ]
     - -->CurrentWork\Hana\Schedules\.."Schedule and estimate activity for the next 10 days".."Activity schedule 03-13 Aug"<: [ 25m, "", 20260924 T 181601 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702.."create and hold a meeting about Hana-Totas Plan for Robi"<: [ 0m, "", 20260927 T 181947 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."create and hold a meeting about Hana-Totas Plan for Robi"<: [ 0m, "", 20260927 T 181947 ]
     - -->CurrentWork\Hana\TasksToBeSorted\.."collect the lab results into one folder"<: [ 5m, "", 20261002 T 130946 ]
     - -->CurrentWork\Hana\TasksToBeSorted\.."collect the lab results into one folder".."Transfering Hanas lab results to BobiHana repository"<: [ 78m, "", 20261002 T 131454 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Decide about how to handle the updates section on the site"<: [ 15m, "", 20261005 T 140858 ]

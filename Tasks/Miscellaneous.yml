@@ -5,6 +5,11 @@ Id: Misc
   OnGoing .Environment configuration:
     Id: EnvConfig
     Details: SW Installations, configuration, etc.
+    Done .Set up Delli5:
+      +: {CreatedBy: Bobi, CreatedAt: 20260923 T 122450, By: Bobi, Tags: [TLDone], Estimation: 300, RemTime: 0, Importance: 5-VeryHigh}
+    Done .Set up Delli3:
+      +: {CreatedBy: Bobi, CreatedAt: 20260923 T 122417, By: Bobi, Tags: [TLDone], Estimation: 240, RemTime: 120, Importance: 4-High}
+
   OnGoing .Git setups:
     Id: Git
     Blocked .Create a new repository after the cleanups:

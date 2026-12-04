@@ -1,4 +1,4 @@
-+: { Type: Folder, DefaultTypes: [ Task, Folder ] }
++: { Type: Folder, DefaultTypes: [ Task, Folder ], Tags: [CleanupTagsDone]}
 Id: Misc
 
 .IT:
@@ -6,14 +6,14 @@ Id: Misc
     Id: EnvConfig
     Details: SW Installations, configuration, etc.
     Done .Set up Delli5:
-      +: {CreatedBy: Bobi, CreatedAt: 20260923 T 122450, By: Bobi, Tags: [TLDone], Estimation: 300, RemTime: 0, Importance: 5-VeryHigh}
+      +: {CreatedBy: Bobi, CreatedAt: 20260923 T 122450, By: Bobi, Tags: [ToArchive], Estimation: 300, RemTime: 0, Importance: 5-VeryHigh}
     Done .Set up Delli3:
-      +: {CreatedBy: Bobi, CreatedAt: 20260923 T 122417, By: Bobi, Tags: [TLDone], Estimation: 240, RemTime: 120, Importance: 4-High}
+      +: {CreatedBy: Bobi, CreatedAt: 20260923 T 122417, By: Bobi, Tags: [ToArchive], Estimation: 240, RemTime: 120, Importance: 4-High}
 
   OnGoing .Git setups:
     Id: Git
     Blocked .Create a new repository after the cleanups:
-      +: { CreatedBy: Bobi, CreatedAt: 20260420 T 133138, By: Bobi, Tags: [ CSVDONE ], Estimation: "30", RemTime: "30" }
+      +: { CreatedBy: Bobi, CreatedAt: 20260420 T 133138, By: Bobi, Tags: [ToDelete], Estimation: "30", RemTime: "30" }
       DependsOn: -->Tasks\Management\.."OCWSPhase1".."Clean up the files we are publishing"<
 
 .BusinessAnalysis:
@@ -21,71 +21,60 @@ Id: Misc
   Details: Business analysis related - e.g. requirement writing, discussions, etc.
   .F2ToolsExtension:
     Id: F2Tools
-    InProgress .QueryDescription based CSV report generation:
+    Done .QueryDescription based CSV report generation:
       Id: QueryBasedCSV
-      +: { CreatedBy: Bobi, CreatedAt: 20260513 T 004711, By: [ Bobi, Hana ] }
+      +: { CreatedBy: Bobi, CreatedAt: 20260513 T 004711, By: [ Bobi, Hana ], Tags: [ToArchive]}
       Details:
         - Work into: -->Documents\Requirements\F2ToolsExtension\..QueryBasedCSV<
         - Reach the ReadyForDev status (including a review with Hana)
       Done .Create Draft:
         Id: CreateDraft
-        +: {CreatedBy: Bobi, CreatedAt: 20260520 T 161748, By: Bobi, Tags: [CSVTODO], Estimation: 120, RemTime: 0}
+        +: {CreatedBy: Bobi, CreatedAt: 20260520 T 161748, By: Bobi, Tags: [], Estimation: 120, RemTime: 0}
       Done .Review with Hana:
         Id: Review
         +: { CreatedBy: Bobi, CreatedAt: 20260520 T 161808, By: [ Bobi, Hana ], Estimation: 20, RemTime: 10 }
-      OnGoing .Handover and changes during implementation:
+      Cancelled .Handover and changes during implementation:
         Id: Handover
         +: { CreatedBy: Bobi, CreatedAt: 20260527 T 153932, By: [ Bobi, Hana ] }
-    InProgress .F2Link related upgrades:
+        CancelReason: we're using tasks inside -->Tasks\Software\F2ToolsExtension\..BA< for this
+    Done .F2Link related upgrades:
       Id: F2LinkUpgrades
-      +: { CreatedBy: Bobi, CreatedAt: 20260520 T 153759, By: [ Bobi, Hana ], Estimation: 120, RemTime: 20 }
+      +: { CreatedBy: Bobi, CreatedAt: 20260520 T 153759, By: [ Bobi, Hana ], Tags: [ToArchive], Estimation: 120, RemTime: 20 }
       Details:
         - work into -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades<
         - Reach the ReadyForDev status (including a review with Hana)
       Done .Create Draft:
-        +: { CreatedBy: Bobi, CreatedAt: 20260520 T 161748, By: Bobi, Tags: [ CSVTODO ], Estimation: 120, RemTime: 0 }
-      TODO .Review with Hana:
+        +: { CreatedBy: Bobi, CreatedAt: 20260520 T 161748, By: Bobi, Tags: [ ], Estimation: 120, RemTime: 0 }
+      Done .Review with Hana:
         +: { CreatedBy: Bobi, CreatedAt: 20260520 T 161808, By: [ Bobi, Hana ], Tags: [ CSVTODO ], Estimation: 20, RemTime: 20 }
     Done .Text Output support:
       Id: TextOutput
-      +: { CreatedBy: Bobi, CreatedAt: 20260520 T 161853, By: Bobi, Tags: [ CSVTODO ], Estimation:, RemTime: }
+      +: { CreatedBy: Bobi, CreatedAt: 20260520 T 161853, By: Bobi, Tags: [ ToArchive ], Estimation:, RemTime: }
       Details: Work into -->Documents\Requirements\F2ToolsExtension\..TextOutput<
-
-   
-    
-      
    
 .Schedules:
   Done .Schedule Health Analysis (Live):
-    +: { CreatedBy: Hana, CreatedAt: 20260609 T 142824, By: Hana, Tags: [], Estimation: 40m, RemTime: 40m }
+    +: { CreatedBy: Hana, CreatedAt: 20260609 T 142824, By: Hana, Tags: [ToArchive], Estimation: 40m, RemTime: 40m }
     Details: Hana to designed schedule for food, mobility and sleep for both and to share the results with Bobi tomorrow Live
     Results: -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create health-log tracking requirements"<
-  InProgress .Create incentivisation system baseline:
-    +: { CreatedBy: Bobi, CreatedAt: 20260614 T 192842, By: Bobi, Tags: [], Estimation:, RemTime: }
-    Workspace:
-      First idea:
-        # - points 1p = 1 "effectively spent minute on important task":
-        #   - important task: something which we'd likely prioritize as such on a prioritization meeting
-        #   - effectively: concentrating on the Task, not e.g. browsing, talking, chatting or fiddling with some unimportant details of it
-        - incentives:
-            # .DailyDishwashing:
-            #   Details:
-            #     At each checkpoint - e.g. end of the day - the decision is made about the dishwashing scheule:
-            #     - checkpoint meeting can be triggered by any of the participants at or after the scheduled time (currently at standup time)
-            #     - rule ideas:
-            #       - the one collecting less points is the one washing the dishes before going to bed
-            .EnforceImportantTask:
-              Details:
-                - On the threat of a number of dishwashing (one-one day-one week) one needs to perform a Task:
-                    - first n warnings should be issued
-                    - if the Task is still not completed after the warnings, the consequences can be triggered - e.g. next x day dishwashing.:
-                - If a Task is like this, the concrete rules (how many warnings, what is the punishment exactly) should be mentioned in its Comments property
-    TODO .Move the idea from the above workspace to its correct place:
-      +: { CreatedBy: Bobi, CreatedAt: 20260614 T 195929, By: Bobi, Tags: [ CSVTODO ], Estimation:, RemTime: }
-      Details:
-        - maybe processes? yep. But where - that's the task.
 
-    NEXT .Finalize and review it:
-      +: { CreatedBy: Bobi, CreatedAt: 20260609 T 143837, By: [ Hana, Bobi ] }
+InProgress .Create incentivisation system baseline:
+  +: { CreatedBy: Bobi, CreatedAt: 20260614 T 192842, By: Bobi, Tags: [], Estimation:, RemTime: }
+  Workspace:
+    .EnforceImportantTask:
+      Details:
+        - On the threat of a number of dishwashing (one-one day-one week) one needs to perform a Task:
+            - first n warnings should be issued
+            - if the Task is still not completed after the warnings, the consequences can be triggered - e.g. next x day dishwashing.:
+        - If a Task is like this, the concrete rules (how many warnings, what is the punishment exactly) should be mentioned in its Comments property
+  Done .Round2:_ Work out the positive incentivisation case:
+    +: {CreatedBy: Bobi, CreatedAt: 20261204 T 162456, By: Bobi, Tags: [TL], Estimation: , RemTime: , Importance: 3-Average}
+    Result:
+      -->MeetingMinutes\General\..PointsSystemRoundTwo<      
+  EstTODO .Work out the idea and put it into Processes:
+    +: { CreatedBy: Bobi, CreatedAt: 20260614 T 195929, By: [Bobi, Hana], Tags: [TL], Estimation: 30, RemTime: 30}
+    Details:
+      - dishwashing thing - didn't really work, so skip it
+      - positive one - lets try it.
 
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one.  (EOF = End of File)

@@ -620,4 +620,4 @@ SR_NEXT_Bobi:
   Was:
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 8m, "", 20261130 T 151700 ]
   Next:
-    - null
+    - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<

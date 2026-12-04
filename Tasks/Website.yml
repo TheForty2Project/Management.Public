@@ -1793,7 +1793,7 @@ Done .Back to original:
           - test it
     EstTODO .Go through the files mirrored to the site and see what Items should be removed:
       +: {CreatedBy: Bobi, CreatedAt: 20261030 T 151855, By: [Hana, Bobi], Tags: [Before1stPost, TL], Estimation: 120, RemTime: 120, Importance: 4-High}
-      EstTODO .Collect the Items for review:
+      Done .Collect the Items for review:
         +: {CreatedBy: Bobi, CreatedAt: 20261030 T 152004, By: Hana, Estimation: 60}
         Details:
           - TAG ITEMS WITH:
@@ -1804,7 +1804,41 @@ Done .Back to original:
           - DO NOT OVERSPEND
           - Any "super private" things
           - Cleanups required - e.g. move things, reorganization, etc.
-      NEXT .Review it with Bobi:
+        Workspace:
+          .Not touhed\No changes:
+            - Bobi Currentwork
+            - CurrentWork-Hana: 
+            - Finances ->Personal:
+            - Standup Hana
+            - Workspace-Hana
+            - Documents: 
+              - F2yamlspecification
+              - Published articles
+              - Requirement
+              - Website content
+              - Milestone
+              - Process Description
+              - ProcessDevWorkSpace
+              - PublicRelation
+              - Systems
+              - Tasks
+              - MeetingMinutes 
+          .Changes:
+            Personal Hana:
+              Ds
+              Sudan
+              Nervous system
+              Airbnb
+              Failures
+              NegativeEventProtocol for Bobi and Hana
+            Schedules: 
+              -->CurrentWork\Hana\TasksToBeSorted\.."Collect money transferred to Baba, Tuta, Hiba"<
+            OldNeedUpdate:
+              Processes under tasks
+            Not for publishing:
+              Content to be published
+              LearningMaterials?
+      EstTODO .Review it with Bobi:
         +: {CreatedBy: Bobi, CreatedAt: 20261030 T 152019, By: [Bobi, Hana]}        
         Details:
           Including how we should handle private things - separate repo? Separate files + reports in the same repo?

@@ -4314,6 +4314,280 @@ Notes:
        Hot Shower:
        ReadingBook:
        BedTime: 00:00
+42333_20261204_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 6:15
+       ThinkingQuality: low
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 29
+          Phase: supposed to be menstruation
+   - <Sleep>:
+        BedTime: 00:15
+        SleepTime: 00:20
+        WakeTime: 6:15
+        Duration: 6 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 7:00
+        Name: Inofolic Combi HP, glutamine, creatine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 7:15
+        MealDescription: 60g rice porridge, 1 teaspoon of chia seeds, 50ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Movement>:
+        Time: 7:45
+        Activity: gym
+        Duration: 90min
+        Intensity: mid
+        Summary:
+        Notes:
+               - basics core activation
+               - upper body strength
+               - felt weaker
+               - muscle sourness in lower body after yesterday's figure skating
+   - <Food>:
+        Time: 9:45
+        MealDescription: protein shake
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 9:00
+        Bristol: type 2
+        Bloating: yes
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+               - in the gym
+               - I think the warm and easy breakfast and the core activation helped a lot
+   - <Food>:
+        Time: 11:20
+        MealDescription: omlett with 2 eggs, 50ml almond milk, 30g rice flour, 2 toast bread, 50g hummus, 5 cherry tomatoes, 30g tofu
+        Quantity: big
+        Summary:
+        Notes:
+  Afternoon:
+   - <SystemState>:
+       Time: 13:00
+       ThinkingQuality: mid
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: high
+       Summary: 
+       Notes: 
+             - felt really weak and tired
+             - bit disoriented
+   - <Work>:
+        Time: 12:00
+        ActivityDesc: serving people
+        Duration: 7 hours
+        Focus: low
+        MindPower: low
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 16:15
+        MealDescription: 200g protein joghurt, coffee with 70ml almond milk
+        Quantity: fair
+        Summary:
+        Notes:
+  Evening:
+   - <SystemState>:
+       Time: 19:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Movement>:
+        Time: 19:15
+        Activity: walk
+        Duration: 60min
+        Intensity: mid
+        Summary:
+        Notes:
+               - muscle sourness in lower body
+               - barely walked up the stairs
+               - pain the whole time but I needed the walk to clear my head
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3
+       Hot Shower:
+       ReadingBook:
+       BedTime: 1:30
+42333_20261205_Incomplete:
+  Morning:
+   - <SystemState>:
+       Time: 10:00
+       ThinkingQuality: mid
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: mid
+       Summary: 
+       Notes: 
+              - feeling a bit sick again
+              - symptoms of burnout
+              - wanting a week off
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 29
+          Phase: supposed to be menstrual 
+   - <Sleep>:
+        BedTime: 1:30
+        SleepTime: 1:40
+        WakeTime: 8:30
+        Duration: 7 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 8:55
+        Name: Inofolic Combi HP, glutamine, creatine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 9:30
+        MealDescription: rice porridge, 1 teaspoon of chia seeds, 1 cube milk chocolate, 100 g banana, cinnamon, 30ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 10:00
+        Bristol: type 2
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+  Afternoon:
+   - <SystemState>:
+       Time: 12:30
+       ThinkingQuality: mid
+       Motivation: low
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: high
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time: 12:00
+        ActivityDesc: serving people
+        Duration: 6 hours
+        Focus: mid
+        MindPower: mid
+        Summary:
+        Notes:
+              - tense muscles all around my body
+              - barely breathing
+              - shrinking myself
+              - stressed
+              - questioning myself; why I can't get along wiht people, sure it's a problem within me
+   - <Food>:
+        Time: 16:25
+        MealDescription: 100g cooked rice with oats and ginger, 70g boiled egg, 110g banana
+        Quantity: fair
+        Summary:
+        Notes:
+  Evening:
+   - <SystemState>:
+       Time: 18:30
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Food>:
+     Time: 19:30
+     MealDescription: omlett with 2 eggs, 20ml lactose free milk, 30g rice flour, 5 cherry tomatoes, 50ml tomato sauce, 2 cold cuts
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <Food>:
+     Time: 20:00
+     MealDescription: Cerbonara protein oatmeal and a whole package of Lindt Lindor
+     Quantity: very big
+     Summary: 
+     Notes: 
+            - first massive binge in 2 more than 2 months
+            - don't really understan yet what caused it
+            - the only thing I know that there is so much going on right now and I had enough
+            - I know that I'm responsible for this
+            - shame
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs:
+       Hot Shower:
+       ReadingBook:
+       BedTime:
+
+  Notes:
+       - unclear what I want in the future 
+       - no clear vision for the first time in my life 
+       - feeling unmotivated in my studies
+       - feels like I'm wasting my time
+       - feeling like I'm the one who is the only one thinking bigger but at the same time the one who is the dumbest among all of my mates
+       - insecure
+       - body image problems
+       - hard to open up about my past and hard to accept my past 
+       - so many new people and experiences that bring out my insecurity and fear of losing everyone
+       - feels like I'm not actually connecting with people, it's all just a performance
+       - lonliness
+       - financial unpredictability
+       - so many projects and ideas but somehow feels like I'm not enough to manage it
+       - drastic changes in my diet in the past 2 months 
+       - no menstruation in September nor in Nobember
+       - sleep hygiene is below acceptable 
+       - high screen time in the past 2 weeks
+       - cutting contact with my mom and being closer with my dad is a very strange and almost unnatural feeling
+  Solutions: 
+       - write down my original goal
+       - write down my current opportunities, the market and what makes me feel alive
+       - after that make a clear plan, break down into smaller steps so I can see clearly, why I need to study right now
+       - write down in what aspects I'm different from my mates and how does it makes me feel
+       - what I think I'm lacking and they have
+       - improving those skills
+       - consult a psyhologist
+       - write down all the new people in my life and organise them into categories (work-related, uni-related, real friends etc)
+       - after I have the clear categories I'll know how much I need to be invested emotionally (not the same with everyone, it's draining and unnecessary)
+       - research about my diet and symptoms (for example constipation)
+       - consult an endocrinolgist
+       - making sleep a PRIORITY
+       - screen limit
+       - consult a psychologist 
+
+
+
 
 
   

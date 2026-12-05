@@ -198,13 +198,395 @@
       Improvements: 
     Uploads:
       Exercises: https://drive.google.com/drive/folders/12w8ojaSywi9vvmkW2wdQdMOFoniN-nw8?usp=drive_link         
+  .W47 sick:
+  .W48 recovery:
+  Summary:  
+    Hana:
+      - Monday exercise was not performed 
+      - Sleep should be improved 
+      - Face look very tired week 46
+      - Body crash and probalbly sickling after threshold run day 20261105
+      - Week 46 and 47 spent on recovery
+      - Inflammation, poor sleep, and inadequate nutrition, combined with machine-based resistance training, are putting too much stress on my body. (hypothesis)
+.Month of Dec:
+  Notes: 
+  - Think of your body as a system not an isolated part
+  - Include:
+    - Recovery 
+    - Aerobic
+    - Muscle resistance
+    - Functional ex
+    - Sport (Bouldering)
+    - Hikes for recovery
+WeeklyTrainingPlan:
+  Period:
+    StartDate: 2026-12-05
+    EndDate: 2026-12-11
 
-Summary:  
-                  Hana:
-                    - Monday exercise was not performed 
-                    - Sleep should be improved 
-                    - Face look very tired week 46
-                    - Body crash and probalbly sickling after threshold run day 20261105
-                    - Week 46 considered recovery
+  MenstrualCycle:
+    StartDay: 2
+    EndDay: 8
+    Phase: EarlyToMidFollicular
+    Note: Adjust training according to actual menstrual symptoms.
+
+  Objectives:
+    - MitochondrialBiogenesis
+    - AerobicCapacity
+    - MetabolicFlexibility
+    - NeuromuscularCoordination
+    - JointMobility
+    - MuscularStrength
+    - JointStability
+    - AdequateRecovery
+
+
+
+  2026-12-05:
+    Day: Saturday
+    CycleDay: 2
+    Phase: Menstruation
+    TrainingLoad: Light
+    Objectives:
+      - MitochondrialStimulation
+      - CoreStability
+      - Mobility
+
+    Morning:
+      WarmUp:
+        - Walking: 5 min
+      Mobility:
+        - Hip90_90Rotation: 10 reps
+        - HipCARs: 5 reps per side
+        - AnkleDorsiflexion: 10 reps per side
+      Activation:
+        - GluteBridge: 2 x 10
+      Core:
+        - DeadBug: 2 x 10
+        - BirdDog: 2 x 8
+        - SidePlank: 2 x 20 sec
+      Aerobic:
+        Type: Running
+        Intensity: Zone2
+        Duration: 20-25 min
+      CoolDown:
+        - Walking: 5 min
+
+  2026-12-06:
+    Day: Sunday
+    CycleDay: 3
+    Phase: Menstruation
+    TrainingLoad: High
+    Objectives:
+      - AerobicEndurance
+      - FatOxidation
+      - MitochondrialStimulation
+
+    Aerobic:
+      Type: Hiking
+      Duration: 6 hours
+      Intensity: LowToModerate
+      Pace: Conversational
+
+    Nutrition:
+      - AdequateCarbohydrates
+      - Hydration
+      - Electrolytes
+
+    Notes:
+      - Take regular breaks.
+      - Avoid additional strength training.
+      - Consider the hike endurance training rather than recovery.
+
+  2026-12-07:
+    Day: Monday
+    CycleDay: 4
+    Phase: EarlyFollicular
+    TrainingLoad: Light
+    Duration: 30-40 min
+
+    Objectives:
+      - BoulderingPreparation
+      - ScapularStability
+      - RotatorCuffActivation
+      - CoreStability
+      - Proprioception
+
+    Mobility:
+      - ThoracicRotation: 1 x 10 per side
+      - WristMobility: 2 min
+      - Hip90_90Rotation: 1 x 10
+
+    NeuromuscularActivation:
+      - ScapularPushUp: 2 x 10
+      - BandedExternalRotation: 2 x 12
+      - ScapularPullUp: 2 x 5
+      - SupportedHipAirplane: 2 x 5 per leg
+
+    Core:
+      - HollowBodyHold: 2 x 20 sec
+      - PallofPress: 2 x 10 per side
+
+    Notes:
+      - Avoid muscular fatigue.
+      - Avoid maximal pull-ups.
+      - Avoid prolonged dead hangs.
+      - Avoid heavy grip training.
+
+  2026-12-08:
+    Day: Tuesday
+    CycleDay: 5
+    Phase: EarlyFollicular
+    TrainingLoad: ModerateToHigh
+
+    Objectives:
+      - NeuromuscularCoordination
+      - MotorLearning
+      - Proprioception
+      - SpatialAwareness
+      - MitochondrialStimulation
+
+    Morning:
+      WarmUp:
+        - GeneralMovement: 5 min
+
+      Mobility:
+        Duration: 5-8 min
+        Target:
+          - Wrist
+          - Shoulder
+          - ThoracicSpine
+          - Hip
+
+      Activation:
+        Duration: 5 min
+        Target:
+          - ScapularMuscles
+          - RotatorCuff
+
+      Bouldering:
+        WarmUp:
+          - EasyRoutes: 10 min
+
+        MainSession:
+          Duration: 40-60 min
+          Intensity: Moderate
+          Focus:
+            - FootPlacement
+            - Balance
+            - MovementPrecision
+            - EfficientMuscleRecruitment
+
+    Afternoon:
+      Aerobic:
+        Optional: true
+        Type: Running
+        Intensity: Zone2
+        Duration: 15-20 min
+
+    Notes:
+      - Prioritize technique over climbing difficulty.
+      - Separate running and bouldering when possible.
+
+  2026-12-09:
+    Day: Wednesday
+    CycleDay: 6
+    Phase: Follicular
+    TrainingLoad: VeryLight
+
+    Objectives:
+      - MuscularRecovery
+      - NervousSystemRecovery
+      - GlycogenReplenishment
+      - TrainingAdaptation
+
+    ActiveRecovery:
+      - OutdoorWalking: 20-30 min
+      - GentleHipMobility: 5 min
+      - ThoracicAndShoulderMobility: 5 min
+      - DiaphragmaticBreathing: 5 min
+
+    Alternative:
+      Type: CompleteRest
+      Condition: InsufficientRecovery
+
+  2026-12-10:
+    Day: Thursday
+    CycleDay: 7
+    Phase: Follicular
+    TrainingLoad: High
+    Duration: 50-65 min
+
+    Objectives:
+      - NeuromuscularRecruitment
+      - ForceProduction
+      - HipStability
+      - TendonCapacity
+      - LowerBodyStrength
+
+    WarmUp:
+      - WalkingOrCycling: 5 min
+
+    Mobility:
+      - Hip90_90Rotation: 1 x 10
+      - AnkleMobility: 1 x 10
+
+    NeuromuscularActivation:
+      - BandedLateralWalk: 2 x 10
+      - SingleLegGluteBridge: 2 x 8
+
+    Plyometrics:
+      - SquatJump: 2 x 5
+      - LateralBound: 2 x 5 per side
+
+    DynamicStrength:
+      Intensity:
+        RPE: 7
+        RepetitionsInReserve: 3
+
+      Exercises:
+        - Squat: 3 x 8
+        - RomanianDeadlift: 3 x 8
+        - StepUp: 2 x 8 per leg
+        - HipThrust: 2 x 10
+        - TibialisRaise: 2 x 15
+
+    Isometrics:
+      - SingleLegCalfHold: 2 x 30 sec
+      - CopenhagenPlank: 2 x 15 sec per side
+
+    CoolDown:
+      - GentleWalking: 5 min
+
+    Notes:
+      - Avoid training to failure.
+      - Skip plyometrics if calf recovery is insufficient.
+      - Reduce volume if recovery is inadequate.
+
+  2026-12-11:
+    Day: Friday
+    CycleDay: 8
+    Phase: Follicular
+    TrainingLoad: Adaptive
+
+    Objectives:
+      - MitochondrialStimulation
+      - OxidativeCapacity
+      - Recovery
+
+    ConditionalTraining:
+      FullyRecovered:
+        Type: Running
+        Intensity: Zone2
+        Duration: 30-40 min
+
+      MildMuscleSoreness:
+        Type: Cycling
+        Intensity: Zone2
+        Duration: 25-35 min
+
+      HeavyMuscleSoreness:
+        - Walking
+        - GentleMobility
+
+      PoorSleepOrLowEnergy:
+        Type: CompleteRest
+
+WeeklyAerobicVolume:
+  Running:
+    Minimum: 20 min
+    Maximum: 85 min
+
+  Hiking:
+    Planned: 360 min
+
+  TotalAerobicActivity:
+    Minimum: 380 min
+    Maximum: 445 min
+
+  Notes:
+    - Not all hiking time will be within Zone2.
+    - Additional HIIT is not necessary this week.
+
+DailyReadinessAssessment:
+  Parameters:
+    BodyBattery: null
+    SleepQuality: null
+    PhysicalEnergy: null
+    MotorCoordination: null
+    MuscleSoreness: null
+    MenstrualSymptoms: null
+    RestingHeartRate: null
+    HeartRateVariability: null
+
+  DecisionRules:
+    Green:
+      Conditions:
+        - AdequateSleep
+        - NormalMotorCoordination
+        - AdequatePhysicalEnergy
+        - MildOrNoMenstrualSymptoms
+      Action: ProceedWithPlannedTraining
+
+    Yellow:
+      Conditions:
+        - PoorSleep
+        - BodyBatteryBelow50
+        - ModerateFatigue
+        - ModerateMenstrualSymptoms
+        - HeavyMuscleSoreness
+      Action:
+        - ReduceTrainingVolumeBy30To50Percent
+        - ReduceIntensity
+        - ReassessDuringWarmUp
+
+    Red:
+      Conditions:
+        - ImpairedMotorCoordination
+        - SevereWeakness
+        - Dizziness
+        - SevereMenstrualSymptoms
+      Action:
+        - AvoidExercise
+        - PrioritizeRecovery
+        - SeekMedicalAssessmentWhenIndicated
+
+  Note:
+    Readiness thresholds are practical guidelines,
+    not clinically validated measurements.
+
+NutritionAndRecovery:
+  Priorities:
+    - AdequateEnergyIntake
+    - AdequateProtein
+    - AdequateCarbohydrates
+    - HealthyFats
+    - IronRichFoods
+    - VitaminC
+    - Hydration
+    - Electrolytes
+    - SufficientSleep
+
+  Avoid:
+    - ExcessiveCalorieRestriction
+    - ProlongedFastingBeforeDemandingExercise
+    - ExcessiveTrainingVolume
+    - TrainingToFailure
+    - ExerciseDuringImpairedMotorCoordination
+
+WeeklyEvaluation:
+  Status: Planned
+
+  Outcomes:
+    AerobicCapacity: null
+    PhysicalEnergy: null
+    MotorCoordination: null
+    Mobility: null
+    Strength: null
+    SleepQuality: null
+    RecoveryQuality: null
+    MenstrualSymptoms: null
+
+  Observations: null
+  AdjustmentsForNextWeek: null
 
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

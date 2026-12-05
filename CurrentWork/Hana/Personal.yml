@@ -1,9 +1,9 @@
 +: {Type: Folder, DefaultTypes: [Folder, Task, Bug]}
 # Finances:
 .Finances:      
-  +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162400, By: Bobi}
+  +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162400, By: Bobi, Tags: Reviewed}
   Done .Create the requirements:
-    +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162811, By: [Bobi, Hana], Tags: [Private, TLDone], Estimation: 30, RemTime: 30, Importance: 3-Average}
+    +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162811, By: [Bobi, Hana], Tags: [Private, TLDone, Archive], Estimation: 30, RemTime: 30, Importance: 3-Average}
     Workspace:
       UCs:
         - Can (and when can) we buy something?
@@ -15,7 +15,7 @@
         - Analysis of past spent: 3-Average
         - Forecast: 3-Average
   Done .Create implementation plan:
-    +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162843, By: [Bobi, Hana], Tags: [Private, TLDone], Estimation: , RemTime: , Importance: 3-Average}
+    +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162843, By: [Bobi, Hana], Tags: [Private, TLDone, Arhive], Estimation: , RemTime: , Importance: 3-Average}
     Workspace:
       - Current assets:
           - a separate tab
@@ -32,7 +32,7 @@
       - need to merge past expenses
       - Things to buy has a separate tab
   Done .Implement it:
-    +: {CreatedBy: Bobi, CreatedAt: 20260718 T 151048}   
+    +: {CreatedBy: Bobi, CreatedAt: 20260718 T 151048, Tags: Archive}   
     Details:
       Location: https://docs.google.com/spreadsheets/d/1fj5P1hBfTbZudjPE_JYLQ1arp-aIuFRqAXV8oukriEA/edit?usp=sharing  
     Done .Baseline:
@@ -47,7 +47,7 @@
         - CSV has been imported
         - TBD with BObi
   Done .Schedule showcase, showcase and get feedback:
-    +: {CreatedBy: Bobi, CreatedAt: 20260725 T 143656}
+    +: {CreatedBy: Bobi, CreatedAt: 20260725 T 143656, Tags: Archive}
     Done . Schedule Finances to 20260801:
       +: {CreatedBy: Hana, CreatedAt: 20260728 T 151830, By: Hana, Tags: [Private, TLDone], Estimation: 4 , RemTime: 4 , Importance: 3-Average}
       Comments:
@@ -57,11 +57,11 @@
     Done . have the meeting and finalize the possible structure:
       +: {CreatedBy: Hana, CreatedAt: 20260730 T 135914, By: Hana, Tags: [Private, TLDone], Estimation: 15, RemTime: 15, Importance: 3-Average}        
   Cancelled .Action the feedbacks:
-    +: {CreatedBy: Bobi, CreatedAt: 20260725 T 143656, By: [Hana], Tags: [Private, TLDone], Estimation: 20, RemTime: 20, Importance: 3-Average}
+    +: {CreatedBy: Bobi, CreatedAt: 20260725 T 143656, By: [Hana], Tags: [Private, TLDone, Archive], Estimation: 20, RemTime: 20, Importance: 3-Average}
   Cancelled .Schedule a Task about updating Finances every Saturday:
-    +: {CreatedBy: Bobi, CreatedAt: 20260726 T 144655, By: [Hana], Tags: [Private, TLDone], Estimation: 10, RemTime: 10, Importance: 2-Low}
+    +: {CreatedBy: Bobi, CreatedAt: 20260726 T 144655, By: [Hana], Tags: [Private, TLDone, Archive], Estimation: 10, RemTime: 10, Importance: 2-Low}
   Done .Review finance week46:
-    +: {CreatedBy: Hana, CreatedAt: 20261108 T 152553, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: 4-High}
+    +: {CreatedBy: Hana, CreatedAt: 20261108 T 152553, By: Hana, Tags: [TL, Archive], Estimation: , RemTime: , Importance: 4-High}
     Details:
       Expected Expenses:
         - Grocery: 3000 * 7
@@ -84,13 +84,13 @@
     Done .To be reviewed by Bobi:
       +: {CreatedBy: Hana, CreatedAt: 20261108 T 213841, By: Hana, Tags: [TL, Private], Estimation: 10 , RemTime:10 , Importance: 3-Average}      
   Done .Review finances 20260620:
-    +: {CreatedBy: Hana, CreatedAt: 20260620 T 213319, By: Hana, Tags: [CSVTODO], Estimation: 0m, RemTime: 0m}
+    +: {CreatedBy: Hana, CreatedAt: 20260620 T 213319, By: Hana, Tags: [CSVTODO, Archive], Estimation: 0m, RemTime: 0m}
     Done .Schedule meeting for Finance:
-      +: {CreatedBy: Hana, CreatedAt: 20260622 T 214158, By: Hana, Tags: [CSVTODO], Estimation: 0m, RemTime: 0m}
+      +: {CreatedBy: Hana, CreatedAt: 20260622 T 214158, By: Hana, Tags: [CSVTODO, Archive], Estimation: 0m, RemTime: 0m}
     Done .Review Bobi Tax issue:
-      +: {CreatedBy: Hana, CreatedAt: 20260620 T 213406, By: Hana, Tags: [CSVTODO], Estimation: 0m, RemTime: 0m}
+      +: {CreatedBy: Hana, CreatedAt: 20260620 T 213406, By: Hana, Tags: [CSVTODO, Archive], Estimation: 0m, RemTime: 0m}
   Done .Check and pay the current utility bills 20261110:
-    +: {CreatedBy: Bobi, CreatedAt: 20261110 T 144421, By: [Hana, Bobi], Tags: [Private, TL], Estimation: 20, RemTime: 20, Importance: 6-Extreme}
+    +: {CreatedBy: Bobi, CreatedAt: 20261110 T 144421, By: [Hana, Bobi], Tags: [Private, TL, Archive], Estimation: 20, RemTime: 20, Importance: 6-Extreme}
     Details:
       - Including noting down the accesses and passwords
       - Electricity
@@ -98,19 +98,19 @@
       - Internet
       - Health tax
   Done .Investigate about common cost:
-    +: {CreatedBy: Bobi, CreatedAt: 20261110 T 145012, By: [Bobi], Tags: [Private, TL], Estimation: 15, RemTime: 15, Importance: 5-VeryHigh}
+    +: {CreatedBy: Bobi, CreatedAt: 20261110 T 145012, By: [Bobi], Tags: [Private, TL, Archive], Estimation: 15, RemTime: 15, Importance: 5-VeryHigh}
     Result:
       anyu will send the account number
     
 
 
 #Health:
-EstTODO .Call the doctor for another set of cholesterol pills:
-  +: {CreatedBy: Bobi, CreatedAt: 20261110 T 144612, By: Bobi, Tags: [Private, TL], Estimation: , RemTime: , Importance: 6-Extreme}
-OnHold .Schedule Bobis Lab:
+Done .Call the doctor for another set of cholesterol pills:
+  +: {CreatedBy: Bobi, CreatedAt: 20261110 T 144612, By: Bobi, Tags: [Private, TL, Archive], Estimation: , RemTime: , Importance: 6-Extreme}
+Done .Schedule Bobis Lab:
   +: {CreatedBy: Hana, CreatedAt: 20260718 T 160444, By: Hana}  
   Done .Blood and urine:
-    +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132809, By: [Hana], Tags: [Private, TLDone], Estimation: 15 , RemTime: 15, Importance: 4-High}
+    +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132809, By: [Hana], Tags: [Private, TLDone, Archive], Estimation: 15 , RemTime: 15, Importance: 4-High}
     Details:    
       - \"nagy rutin" (includes iron + cbc)
       - thyroid (TSH + usual + my special anti thyroid immune cells something)
@@ -121,22 +121,22 @@ OnHold .Schedule Bobis Lab:
       - DNA fragmentation
       - count
     Cancelled .Research first:
-      +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132838, By: [Hana], Tags: [Private, TL], Estimation: 20, RemTime: 20, Importance: 2-Low}
+      +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132838, By: [Hana], Tags: [Private, TL, Archive], Estimation: 20, RemTime: 20, Importance: 2-Low}
       Details:
         - check what can be done if the results are bad
         - what are the options (price)
     Cancelled .Do it:
-      +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132838, By: [Hana], Tags: [Private, TL], Estimation: 20, RemTime: 20, Importance: 2-Low}
+      +: {CreatedBy: Bobi, CreatedAt: 20260720 T 132838, By: [Hana], Tags: [Private, TL, Archive], Estimation: 20, RemTime: 20, Importance: 2-Low}
   Cancelled .Genetics test:
     +: {CreatedBy: Bobi, CreatedAt: 20260720 T 133156, By: [Hana]}
     Details:
     Cancelled .Research genetics test:
-      +: {CreatedBy: Bobi, CreatedAt: 20260720 T 133156, By: [Hana], Tags: [Private, TL], Estimation: 25, RemTime: 25, Importance: 2-Low}
+      +: {CreatedBy: Bobi, CreatedAt: 20260720 T 133156, By: [Hana], Tags: [Private, TL, Archive], Estimation: 25, RemTime: 25, Importance: 2-Low}
       Details:
         - check what we need - so what genes we should include
         - what are the options (price)
   Done .Schedule lipid panel:
-    +: {CreatedBy: Bobi, CreatedAt: 20261030 T 151029, By: [Hana], Tags: [Private, TLDone], Estimation: 15, RemTime: 15, Importance: 5-VeryHigh}
+    +: {CreatedBy: Bobi, CreatedAt: 20261030 T 151029, By: [Hana], Tags: [Private, TLDone, Archive], Estimation: 15, RemTime: 15, Importance: 5-VeryHigh}
     
 #Ds:
 OnGoing .Create a process to handle Salad:
@@ -224,10 +224,12 @@ OnGoing .Family problem Solving:
 
 #Nervous system:
 Hana to be controlled thoughts: 
-  - Fear of Robi:
-  - Don't know how to cooperate:  
-    - Give an example
-Done .Create explanation to Agi about the nervous system: 
+  Tags: Archive
+  Content:
+    - Fear of Robi:
+    - Don't know how to cooperate:  
+      - Give an example
+  Done .Create explanation to Agi about the nervous system:   
 
 
 #Airbnb:
@@ -326,54 +328,57 @@ Done .Reply to Changli:
         - No life-changing decisions.
         - No important work decisions while triggered.
 
-20261123_Fight_Relapse:
-  Details and Facts to be sorted and categorized:
-    .Before 20261121:
-      - plenty of burp from Robis side 
-      - Hana reduce food with the help of Robi before sleeping 
-      - the habit of studying magyarul nyelv is forming before sleeping. 
-      - Robi Kratom intake might be higher 
-      - Pancake, pudding and soft drinks are the diet of Robi
-      - work after midnight because its peaceful can last till 03:40
-      - Sex was regular, but somehow we both were weak
-      - Morning for Robi was difficult. Except for 20261121
-      
-    .20261123 fight:
-      Morning at 11:
-        - Hana used knife and destroyed the computer desk
-        - Hana was not able to control the strong emotions. I am not sure if it's anger. 
-        - Robi melt down and drank 
-        - Hana couldn't control the scene took the bottle and smashed it on the couch ( it didnt break)
-        - Robi cried (he reached his vulnerable state) and went for a walk. 
-        - 
+.20261123_Fight_Relapse:
+  Tags: [SuperPrivate]
+  Content: 
+    Details and Facts to be sorted and categorized:
+    
+      .Before 20261121:
+        - plenty of burp from Robis side 
+        - Hana reduce food with the help of Robi before sleeping 
+        - the habit of studying magyarul nyelv is forming before sleeping. 
+        - Robi Kratom intake might be higher 
+        - Pancake, pudding and soft drinks are the diet of Robi
+        - work after midnight because its peaceful can last till 03:40
+        - Sex was regular, but somehow we both were weak
+        - Morning for Robi was difficult. Except for 20261121
+        
+      .20261123 fight:
+        Morning at 11:
+          - Hana used knife and destroyed the computer desk
+          - Hana was not able to control the strong emotions. I am not sure if it's anger. 
+          - Robi melt down and drank 
+          - Hana couldn't control the scene took the bottle and smashed it on the couch ( it didnt break)
+          - Robi cried (he reached his vulnerable state) and went for a walk. 
+          - 
 
-    .Plan 20261124:
-      - listen to 39 min on the voice recoder:
-      - Diet: 
-        - make the cake
-        - soup is important 
+      .Plan 20261124:
+        - listen to 39 min on the voice recoder:
+        - Diet: 
+          - make the cake
+          - soup is important 
 
-      - Drug: 
-        - plan for 2 days:
-        - Kind, Amount and time
-        - supplements should be recorded for brain and body health (recovery period)
-      - Sex: 
-        - Contact Bruna 
-        - Ask for Hashims ex contact
-        - Get to know decent sex group in Budapest. someone with empathy and decent thought processes
-        - One of the foundamental reasons why we go to gym is to enjoy our pleasures. Healthy body ( right muscles (more mitochondira and immune cells), right control of breathing and control of routine) is a requirement for longevity therefore happiness in this life. 
-      - Record the events in health logs. try to remember as much as you can 
-      - Analysis of past 2 weeks
-      - listen to the records please
-      - Anite:
-        - write down a complimentary letter for follwing te rules and cntuing her work despite her struggles in life. the share with her the reovery plan with health logs og the past 3 days as much as i can remember
-      - Morning:
-        Routine Hana:
-        - Wake up 
-        - water 
-        - Green tea, stretches even we are tired. isten to your body =. your core. 
-        - stretches
-        - clean the room with listening to the hungarian class
+        - Drug: 
+          - plan for 2 days:
+          - Kind, Amount and time
+          - supplements should be recorded for brain and body health (recovery period)
+        - Sex: 
+          - Contact Bruna 
+          - Ask for Hashims ex contact
+          - Get to know decent sex group in Budapest. someone with empathy and decent thought processes
+          - One of the foundamental reasons why we go to gym is to enjoy our pleasures. Healthy body ( right muscles (more mitochondira and immune cells), right control of breathing and control of routine) is a requirement for longevity therefore happiness in this life. 
+        - Record the events in health logs. try to remember as much as you can 
+        - Analysis of past 2 weeks
+        - listen to the records please
+        - Anite:
+          - write down a complimentary letter for follwing te rules and cntuing her work despite her struggles in life. the share with her the reovery plan with health logs og the past 3 days as much as i can remember
+        - Morning:
+          Routine Hana:
+          - Wake up 
+          - water 
+          - Green tea, stretches even we are tired. isten to your body =. your core. 
+          - stretches
+          - clean the room with listening to the hungarian class
         
 
 

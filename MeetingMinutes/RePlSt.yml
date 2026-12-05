@@ -1,10 +1,34 @@
 +: {Type: Folder, DefaultTypes: [Folder, MeetingMinutes]}
 
+.Planning20260328:
+  Participants: [Bobi, Hana]
+  StartTime: 20260328 T 1505
+  EndTime: 20260328 T 1630
+  Result:
+    Tasks to be created:
+      In management:
+        -->Tasks\Management\.."General management".."Task list reports (CSV)".."Creation".."Create OCWSPhase1 task list reports"<:  
+        -->Tasks\Management\.."OCWSPhase1".."Merge the Tasks (I was working on) with the original set"<:
+        -->Tasks\Management\.."OCWSPhase1".."Provide estimations"<:
+
+.Planning20260428:
+  Participants: [Bobi, Hana]    
+  StartTime: 20260428 T 1240
+  EndTime: 20260428 T 1344
+  Details:
+    Task is $@-->Tasks\Management\.."Big replanning after OCWSPhase1"<@$    
+  Result:
+    Tasks created:
+      - -->Tasks\Management\.."Plan the next Milestones"<
+      - -->Tasks\Management\..CreateSchedules<       
+      - -->Tasks\Management\.."Create 'daily administration' schedule for Hana"<                
+      - -->Tasks\PublicRelations\.."Create outreach plan"<      
+
 .RePlSt20260826:
   Participants: [Bobi, Hana]
   StartTime: 20260826 143042
   EndTime: 
-  WorkSpace:
+  Result:
     Retro:
       Went wrong:
         Bobi:
@@ -29,8 +53,7 @@
         - Plain food to remedy Bloating
         - Health log should be scheduled and monitored every day:
           - Let's have a process for it - who does what how        
-        - Running should be only if body battery is high enough:
-  Result:
+        - Running should be only if body battery is high enough:  
     Tasks:
       -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<
 
@@ -98,7 +121,7 @@
   Notes:
     - This was just started; we copied the previous stuff, added a few points but abandoned
 
-RePlSt20260930:
+.RePlSt20260930:
   Participants: [Bobi, Hana]
   StartTime: 20260930 T 181742
   Workspace:
@@ -112,7 +135,7 @@ RePlSt20260930:
   Notes:
     - Bobi: At the moment I just created this; let's see if we continue.
 
-RePlSt20261007:
+.RePlSt20261007:
   Participants: [Bobi, Hana]
   StartTime: 20261007 T 133500
   Workspace:
@@ -127,7 +150,7 @@ RePlSt20261007:
       How to improve the negatives:
         - We need to log the mood and important events food and drugs 
 
-RePlSt20261116:
+.RePlSt20261116:
   Participants: [Bobi, Hana]
   StartTime: 20261116 T 134842
   EndTime: 20261116 T 145542
@@ -139,7 +162,7 @@ RePlSt20261116:
       - Some instructions about how to organize and create classes for the Exercise reports:
           see the BusinessClases.yml for new content about it  
 
-RePlSt20261126:
+.RePlSt20261126:
   Participants: [Bobi, Hana]
   StartTime: 20261126 T 1503
   EndTime: 
@@ -228,7 +251,7 @@ RePlSt20261126:
           - can't take without locking it immediately        
     Standup - so next tasks and shit:
     
-RePlSt20261129:
+.RePlSt20261129:
   Participants: [Bobi, Hana]
   StartTime: 20261129 T 2015
   EndTime: 

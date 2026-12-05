@@ -1609,7 +1609,7 @@ OnGoing .Item administration:
     Severity: 1-VeryLow
     Details:
       On these links (note that "Workspace.Tasks" do not exists under the planning meeting):
-        - -->MeetingMinutes\Plannings\..MeetingNotes..Planning20260428.Workspace.Tasks<        
+        - -->MeetingMinutes\RePlSt\..Planning20260428.Workspace.Tasks<        
 
   Rejected .Unable to follow links where a summary part ends with dot:
     +: {CreatedBy: Bobi, CreatedAt: 20260521 T 145730, By: Bobi, Tags: [Dev, F2Tools], Estimation:, RemTime:}

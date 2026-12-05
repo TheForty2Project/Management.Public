@@ -286,7 +286,7 @@ SR_20260615_Bobi:
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create health-log tracking requirements".."Collect initial ideas"<: [ 90m, "", 20260614 T 190014 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."QueryDescription based CSV report generation".MaintenanceTasks.."Create Implementation plan for Basic Query Execution"<: [ 90m, "Including various refactorings", 20260615 T 014159 ]
     - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 10m, "", 20260615 T 185145 ]
-    - -->Tasks\Miscellaneous\..Schedules.."Create incentivisation system baseline"<: [ 45m, "", 20260614 T 205347 ]
+    - -->Tasks\Miscellaneous\.."Create incentivisation system baseline"<: [ 45m, "", 20260614 T 205347 ]
   Next:
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<:
     - Reply to the Airbnb review
@@ -622,6 +622,7 @@ SR_NEXT_Bobi:
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 8m, "", 20261130 T 151700 ]
     - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)".."Move the Tasks from the ToBeSorted to their correct place"<: [ 102m, "", 20261202 T 153932 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Can't replace IdLinks to the top level Item (the file itself)"<: [ 30m, "", 20261201 ]
-    - -->Tasks\Software\F2ToolsExtension\..Bugs.."Items are not processed from newly added files or removed from deleted ones"<: [ 60m, "", 20261201 ]    
+    - -->Tasks\Software\F2ToolsExtension\..Bugs.."Items are not processed from newly added files or removed from deleted ones"<: [ 60m, "", 20261201 ]
+    - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<: [ 34m, "", 20261204 T 163142 ]
   Next:
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<

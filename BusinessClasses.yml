@@ -375,6 +375,15 @@ class .StandupNextEntry:
         Example:
           -->Tasks\Management\..Administration<: [30m, "plan and start it"]
 
+class .MeetingMinutes:
+  Inherits: StandardItem
+  Properties:
+    User[] .Participants:
+    DateTime .StartTime:
+    DateTime .EndTime:
+    string .Content:
+    
+
 class .StandupMeetingMinutes:    
   Inherits: StandardItem
   Properties:

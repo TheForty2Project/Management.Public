@@ -72,7 +72,7 @@ OnGoing .General management:
       InProgress .Planning 20260328:
         +: {CreatedBy: Bobi, CreatedAt: 20260328 T 163750, By: [Hana, Bobi], Tags: , Estimation:, RemTime:}
         Details:
-            See at -->MeetingMinutes\Plannings\..MeetingNotes..Planning20260328<          
+            See at -->MeetingMinutes\RePlSt\..Planning20260328<          
         Done .Hold the meeting:
           +: {CreatedBy: Bobi, CreatedAt: 20260328 T 163733, By: [Hana, Bobi], Tags: , Estimation:, RemTime:}
         Done .Process the results:
@@ -519,7 +519,7 @@ Done .Big replanning after OCWSPhase1:
       - Ideally:
         - There are nice graphs (burndown, scope creep, velocity/period, etc.)
   Result:
-    First part: see at $@-->MeetingMinutes\Plannings\..MeetingNotes..Planning20260428<@$
+    First part: see at $@-->MeetingMinutes\RePlSt\..Planning20260428<@$
   Done .Clean up and move the Tasks in the Workspace of this Task:
     +: {CreatedBy: Bobi, CreatedAt: 20260425 T 130852, By: Hana, Tags: [CSVDONE], Estimation:, RemTime:}
     Details:

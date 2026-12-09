@@ -4438,7 +4438,7 @@ Notes:
        Hot Shower:
        ReadingBook:
        BedTime: 1:30
-42333_20261205_Incomplete:
+42333_20261205_Complete:
   Morning:
    - <SystemState>:
        Time: 10:00
@@ -4543,10 +4543,19 @@ Notes:
             - the only thing I know that there is so much going on right now and I had enough
             - I know that I'm responsible for this
             - shame
+   - <Digestion>:
+     Time: 20:50
+     Bristol: type 3
+     Bloating: yes
+     AbdominalPain: no 
+     Flatulence: no
+     Belching: no
+     Summary: 
+     Notes: 
    - <SleepHygiene>:
        Preparing Next Day Task:
        Smoke:
-       Drugs:
+       Drugs: Clucophage XR, D3, glutamine, creatine
        Hot Shower:
        ReadingBook:
        BedTime:
@@ -4585,6 +4594,615 @@ Notes:
        - making sleep a PRIORITY
        - screen limit
        - consult a psychologist 
+42333_20261206_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 8:30
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: low 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+             - felt weak and inflamed
+             - probably the sugar I consumed the day before
+   - <MenstrualCycle>:
+        Cycle: 
+          Day: 30
+          Phase: supposed to be menstrual
+   - <Sleep>:
+        BedTime: 00:55
+        SleepTime: 1:00
+        WakeTime: 8:30
+        Duration: 7,5 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 8:40
+        Name: Inofolic Combi HP, glutamine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 9:00
+        MealDescription: Cerbonara protein oatmeal, 1 teaspoon of chia seeds, 50ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 10:30
+        Bristol: type 2
+        Bloating: yes
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+  Afternoon:
+   - <SystemState>:
+       Time: 12:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time: 12:00
+        ActivityDesc: serving people
+        Duration: 8 hours
+        Focus: high
+        MindPower: high
+        Summary:
+        Notes:
+              - felt good because the arrogant collegue wasn't there
+              - yapped with collegues
+              - no stress
+   - <Food>:
+        Time: 11:50
+        MealDescription: tuna and egg sandwich
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Movement>:
+        Time: 12:00
+        Activity: serving people
+        Duration: total duration around 3 hours
+        Intensity: high
+        Summary:
+        Notes:
+   - <Food>:
+      Time: 16:20
+      MealDescription: 4 surimi, raw celery, cappuccino with oat milk
+      Quantity: small
+      Summary: 
+      Notes: 
+  Evening:
+   - <SystemState>:
+       Time: 20:00
+       ThinkingQuality: high
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Movement>:
+     Time: 20:30
+     Activity: walk
+     Duration: 30min
+     Intensity: mid
+     Summary: 
+     Notes: 
+           - intense pain in my legs 
+           - muscle sourness from figure skating
+           - my assumption: after a longer break an intense training is too much for my legs muscles, especially for my claves and Achilles
+   - <Food>:
+     Time: 21:30
+     MealDescription: 1/2 cube soup with cooked cabbage, 50g tofu, 50g cooked rice noodles, 20ml tomato sauce
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <Food>:
+     Time: 22:10
+     MealDescription: 4 Kinder Delice, 6 Kinder Tronky, 1 Balaton Zebra bar, 1 Sportszelet, 1 kókuszrúd
+     Quantity: big
+     Summary: 
+     Notes: 
+            - massive binge
+            - I think it could be the aftermath of my work (constant stress Friday-Saturday)
+            - stress because of my upcoming exam
+            - procrastinated - extra stress
+            - I gave too much power to that arrogant person while this whole situation is not about me, it's her own frustration
+            - I needed 3-4 days to pass by so I could reflect on this more objectively and from this perspective I can't understand why it had this big impact on me
+            - problem: in the situation my emotions took over and my basics cognitive functions (like emotional regulation) dissappear
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3, glutamine, creatine
+       Hot Shower: cold shower
+       ReadingBook:
+       BedTime: 1:45
+42333_20261207_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 9:30
+       ThinkingQuality: low
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: low
+       Summary: 
+       Notes: 
+              - very unmotivated
+              - dizzy
+              - inflamed
+              - but I had a great sleep
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 31
+          Phase: supposed to be menstrual
+   - <Sleep>:
+        BedTime: 1:45
+        SleepTime: 1:50
+        WakeTime: 9:30
+        Duration: 7,5 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 10:00
+        Name: Inofolic Combi HP, glutamine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 10:15
+        MealDescription: 100g cooked rice with oats, 2 boiled eggs, 30g krémes por, 50ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 10:30
+        Bristol: type 3
+        Bloating: yes
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 11:00
+     ActivityDesc: studying
+     Duration: 2,5 hours
+     Focus: low
+     MindPower: low 
+     Summary: 
+     Notes: 
+            - very hard to concentrate
+  Afternoon:
+   - <SystemState>:
+       Time: 14:00
+       ThinkingQuality: low
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: high
+       Summary: 
+       Notes: 
+   -  <Work>:
+        Time: 14:00
+        ActivityDesc: studying
+        Duration: 3 hours
+        Focus: low
+        MindPower: low
+        Summary:
+        Notes:
+               - feeling incomepetnt
+   - <Food>:
+     Time: 14:50
+     MealDescription: 2 boxed of biscuits (around 450g)
+     Quantity: very big
+     Summary: 
+     Notes: 
+            - basically inhaled them
+   - <Work>:
+     Time: 17:30
+     ActivityDesc: studying
+     Duration: 2 hours
+     Focus: mid
+     MindPower: mid 
+     Summary: 
+     Notes: 
+            - felt better, I don't know why
+            - maybe because Szandi was there and we had some great conversations
+  Evening:
+   - <SystemState>:
+       Time: 19:30
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Work>:
+     Time: 20:50
+     ActivityDesc: reflecting on my past days
+     Duration: 30min
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+            - relived the stress
+            - I felt that it's unbearable and I want to get rid of it
+            - but at the same time I felt that I want to solve it alone because it's my life, my responsibility
+   - <Food>:
+     Time: 21:00
+     MealDescription: cookies
+     Quantity: big
+     Summary: 
+     Notes: 
+            - needed to surpress the stress with something again
+   - <Movement>:
+     Time: 21:30
+     Activity: run
+     Duration: 45 min
+     Intensity: mid
+     Summary: 
+     Notes: 
+            - felt great during and after
+            - the cold felt amazing
+            - ran a bit faster than my easy pace - felt that the stress and excess energy is leaving my body
+   - <Digestion>:
+     Time: 22:40
+     Bristol: type 3
+     Bloating: no
+     AbdominalPain: no 
+     Flatulence: no
+     Belching: no
+   - <MenstrualCycle>:
+     Cycle:
+       Day: 1
+       Phase: menstrual
+     Bleeding:
+       Flow: 
+       Color: dark brown
+       Clots: 
+     Symptoms:
+       Cramps: 
+       BreastTenderness: 
+       Bloating: no
+       Headache: no
+       Fatigue: no
+     notes: got home and felt that it "arrived"
+     Summary: 
+     Notes: 
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3, glutamine, creatine
+       Hot Shower: cold shower
+       ReadingBook:
+       BedTime:
+42333_20261208_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 8:45
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 2
+          Phase: menstrual
+   - <Sleep>:
+        BedTime: 1:30
+        SleepTime: 1:35
+        WakeTime: 8:45
+        Duration: 7 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 9:00
+        Name: Inofolic Combi HP, glutamine, creatine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 9:15
+        MealDescription: 80g cooked rice, 110g boiled eggs, 35g krémes por, 5 almonds, 50ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 9:35
+        Bristol: type 3
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 10:00
+     ActivityDesc: reviewing what I studied yesterday
+     Duration: 1 hour
+     Focus: mid
+     MindPower: mid 
+     Summary: 
+     Notes: 
+   - <Movement>:
+        Time: 11:30
+        Activity: gym, lower body and basics core activation
+        Duration: 70min
+        Intensity: mid
+        Summary:
+        Notes:
+              - felt amazing
+              - still had some muslce sourness
+              - was genuely happy and felt like I can handle my problems, felt competent
+   - <Food>:
+     Time: 13:00
+     MealDescription: protein shake
+     Quantity: fair
+     Summary: 
+     Notes: 
+  Afternoon:
+   - <SystemState>:
+       Time: 14:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: loq
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time: 14:00
+        ActivityDesc: studying
+        Duration: 3 hours
+        Focus: mid
+        MindPower: mid
+        Summary:
+        Notes:
+               - still hard to focus but better than yesterday
+               - the topics was boring but necessary to understand for a psychologist
+   -  <Food>:
+        Time: 15:00
+        MealDescription: 1/2 cube soup, cooked cabbage, 50g cooked tofu, 50g cooked rice noodles, 2 surimi, raw celery
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 17:00
+     ActivityDesc: studying
+     Duration: 2 hours
+     Focus: mid
+     MindPower: mid
+     Summary: 
+     Notes: 
+            - started to feel competent as I learned and remembered more and more
+  Evening:
+   - <SystemState>:
+       Time: 19:30
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: low 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes:
+   - <Food>:
+     Time: 20:00
+     MealDescription: 200g canned hering, 2 toast bread, 5 cherry tomatoes
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <Movement>:
+     Time: 21:00
+     Activity: ice skating
+     Duration: 3 hours
+     Intensity: mid
+     Summary: 
+     Notes: 
+            - was there with Uni friends
+            - felt amazing to connect with them in a new level
+            - felt amazing to do sports together
+            - was very happy that they've really curious about my figure skating past
+   - <Food>:
+     Time: 23:30
+     MealDescription: raw celery, raw cherry tomatoes, raw zucchini with spices, 1 toast bread
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <Work>:
+     Time: 00:30
+     ActivityDesc: reviewing what I studied 
+     Duration: 20min
+     Focus: mid
+     MindPower: mid 
+     Summary: 
+     Notes: 
+   - <Work>:
+     Time: 00:50
+     ActivityDesc: reading about the oral examination topics
+     Duration: 45min
+     Focus: mid
+     MindPower: mid 
+     Summary: 
+     Notes: 
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3, glutamine, creatine
+       Hot Shower: cold shower
+       ReadingBook:
+       BedTime: 2:00
+42333_20261209_Incomplete:
+  Morning:
+   - <SystemState>:
+       Time: 5:00
+       ThinkingQuality: low
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: high
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 3
+          Phase: menstrual
+   - <Sleep>:
+        BedTime: 2:00
+        SleepTime: 2:05
+        WakeTime: 5:00
+        Duration: 3 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 5:30
+     ActivityDesc: reviewing what I studied
+     Duration: 1 hour
+     Focus: mid
+     MindPower: mid 
+     Summary: 
+     Notes: 
+   - <Work>:
+     Time: 6:30
+     ActivityDesc: oral examination topics
+     Duration: 1 hours
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+   - <Drugs>:
+        Time: 5:05
+        Name: Inofolic Combi HP, glutamine, creatine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 7:45
+        MealDescription: 80g cooked rice with oats and ginger, 110g boiled eggs, 45g krémes por, 50ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 8:00
+        Bristol: type 3
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 9:00
+     ActivityDesc: written exam
+     Duration: 20min
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+   - <Work>:
+     Time: 10:20
+     ActivityDesc: oral examm
+     Duration: 25min
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+           - felt really stressed during
+           - red, puffy and burning face, shaking hands, tense muscles around my neck
+   - <Work>:
+     Time: 11:00
+     ActivityDesc: health logs
+     Duration: 50min
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+   - <Food>:
+     Time: 11:00
+     MealDescription: latte with almond milk
+     Quantity: small
+     Summary: 
+     Notes: 
+  Afternoon:
+   - <SystemState>:
+       Time: 1152
+       ThinkingQuality: 
+       Motivation: 
+       PhysicalEnergy: 
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time:
+        ActivityDesc:
+        Duration:
+        Focus:
+        MindPower:
+        Summary:
+        Notes:
+   - <Food>:
+        Time:
+        MealDescription:
+        Quantity:
+        Summary:
+        Notes:
+   - <Movement>:
+        Time:
+        Activity:
+        Duration:
+        Intensity:
+        Summary:
+        Notes:
+  Evening:
+   - <SystemState>:
+       Time: 1152
+       ThinkingQuality: 
+       Motivation: 
+       PhysicalEnergy: 
+       BodyBattery: 
+       Rumination: 
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time:
+        ActivityDesc:
+        Duration:
+        Focus:
+        MindPower:
+        Summary:
+        Notes:
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs:
+       Hot Shower:
+       ReadingBook:
+       BedTime:
 
 
 

@@ -5053,7 +5053,7 @@ Notes:
        Hot Shower: cold shower
        ReadingBook:
        BedTime: 2:00
-42333_20261209_Incomplete:
+42333_20261209_Complete:
   Morning:
    - <SystemState>:
        Time: 5:00
@@ -5149,58 +5149,316 @@ Notes:
      Notes: 
   Afternoon:
    - <SystemState>:
-       Time: 1152
-       ThinkingQuality: 
-       Motivation: 
-       PhysicalEnergy: 
-       BodyBattery: 
-       Rumination: 
+       Time: 13:00
+       ThinkingQuality: mid
+       Motivation: high
+       PhysicalEnergy: mid
+       BodyBattery: mid
+       Rumination: mid
        Summary: 
        Notes: 
+   - <Food>:
+        Time: 12:45
+        MealDescription: 1/2 cube soup, 50g cooked rice noodles, cooked cabbage, 40g cooked tofu
+        Quantity: fair
+        Summary:
+        Notes:
    - <Work>:
-        Time:
-        ActivityDesc:
-        Duration:
-        Focus:
-        MindPower:
+        Time: 13:00
+        ActivityDesc: Uni class
+        Duration: 2,5 hours
+        Focus: high
+        MindPower: high
         Summary:
         Notes:
    - <Food>:
-        Time:
-        MealDescription:
-        Quantity:
+     Time: 14:30
+     MealDescription: 2 chocolate bonbons
+     Quantity: small
+     Summary: 
+     Notes: 
+            - was a gift from the professor
+            - it created a wholesome atmosphere
+   - <Movement>:
+        Time: 16:45
+        Activity: walk
+        Duration: 45 min
+        Intensity: mid
+        Summary:
+        Notes:
+   - <Food>:
+     Time: 18:10
+     MealDescription: raw celery, 5 cherry tomatoes, 50g cucumber, 80g hummus, 1 toast bread
+     Quantity: fair
+     Summary: 
+     Notes: 
+  Evening:
+   - <SystemState>:
+       Time: 18:40
+       ThinkingQuality: high
+       Motivation: high
+       PhysicalEnergy: high
+       BodyBattery: high
+       Rumination: low
+       Summary: 
+       Notes: 
+              - relief after the exam
+   - <Movement>:
+     Time: 18:40
+     Activity: cleaning my apartment
+     Duration: 90min
+     Intensity: mid
+     Summary: 
+     Notes: 
+   - <Food>:
+     Time: 21:20
+     MealDescription: 40g rice, 125g canned sardines in tomato sauce, omlett with one egg, 40ml almond milk and 20g rice flour, a handful of baby spinach, 1 tablespoon hummus
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3
+       Hot Shower: cold shower
+       ReadingBook:
+       BedTime: 00:00
+42333_20261210_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 8:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: low
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 3
+          Phase: menstrual 
+   - <Sleep>:
+        BedTime: 0:55
+        SleepTime: 1:00
+        WakeTime: 8:00
+        Duration: 7 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 8:45
+        Name: Inofolic Combi HP, glutamine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+     Time: 8:55
+     MealDescription: 80g cooked rice with ginger, 110g boiled eggs, 110g banana
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <Digestion>:
+        Time: 9:05
+        Bristol: type 3
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 10:00
+     ActivityDesc: Uni class 
+     Duration: 90 min
+     Focus: mid
+     MindPower: mid 
+     Summary: 
+     Notes: 
+   - <Food>:
+        Time: 12:30
+        MealDescription: latte with almond milk, chicken wrap (Cube coffee)
+        Quantity: fair
+        Summary:
+        Notes:
+  Afternoon:
+   - <SystemState>:
+       Time: 13:30
+       ThinkingQuality: high
+       Motivation: high
+       PhysicalEnergy: high
+       BodyBattery: high
+       Rumination: low
+       Summary: 
+       Notes: 
+             - nice catch up with my dear friend
+   - <Movement>:
+        Time: 13:30
+        Activity: walk
+        Duration: 45min
+        Intensity: mid
+        Summary:
+        Notes:
+   - <Work>:
+        Time: 14:45
+        ActivityDesc: managing finances in project 333
+        Duration: 70min
+        Focus: high
+        MindPower: high
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 17:15
+        MealDescription: rice porridge, 1 teaspoon chia seeds
+        Quantity: fair
         Summary:
         Notes:
    - <Movement>:
+     Time: 18:00
+     Activity: threshold run
+     Duration: 45min
+     Intensity: high
+     Summary: 
+     Notes: 
+            - first 20 min felt energised
+            - last 25 mins felt tired but pushed through 
+  Evening:
+   - <SystemState>:
+       Time: 19:30
+       ThinkingQuality: mid
+       Motivation: high
+       PhysicalEnergy: mid
+       BodyBattery: mid
+       Rumination: low
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time: 21:30
+        ActivityDesc: reels for social media
+        Duration: 90 min
+        Focus: high
+        MindPower: high
+        Summary:
+        Notes:
+   - <Food>:
+     Time: 22:00
+     MealDescription: omlett with 2 eggs, 30ml almond milk, 20g rice flour, raw cucumber, raw celery, cherry tomatoes, 2 tablespoon of hummus
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: Glucophage XR, D3, creatine
+       Hot Shower: cold shower
+       ReadingBook:
+       BedTime: 1:05
+42333_20261211_Incomplete:
+  Morning:
+   - <SystemState>:
+       Time: 6:05
+       ThinkingQuality: low
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: high
+       Summary: 
+       Notes: 
+              - tired and unmotivated for work
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 4
+          Phase: mentsrual 
+   - <Sleep>:
+        BedTime: 1:05
+        SleepTime: 1:15
+        WakeTime: 6:00
+        Duration: 4,5 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 7:00
+        Name: Inofolic Combi HP, glutamine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 7:30
+        MealDescription: 80g cooked rice with oats and ginger, 110g boiled eggs, 110g banana, 50ml almond milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
         Time:
-        Activity:
-        Duration:
-        Intensity:
+        Bristol: no
+        Bloating: yes
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Movement>:
+        Time: 8:15
+        Activity: walk
+        Duration: high
+        Intensity: 20 mins
+        Summary:
+        Notes:
+               - late for work
+   - <Work>:
+     Time: 8:30
+     ActivityDesc: cleaning and serving people
+     Duration: 10 hours
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+           - got very tired
+  Afternoon:
+   - <SystemState>:
+       Time: 12:30
+       ThinkingQuality: high
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Food>:
+        Time: 12:30
+        MealDescription: baby spinach, raw cucumber, 7 cherry tomatoes, 110g boiled eggs, 45g cooked rice
+        Quantity: fair
         Summary:
         Notes:
   Evening:
    - <SystemState>:
-       Time: 1152
-       ThinkingQuality: 
-       Motivation: 
-       PhysicalEnergy: 
-       BodyBattery: 
-       Rumination: 
+       Time: 18:30
+       ThinkingQuality: low
+       Motivation: high
+       PhysicalEnergy: low
+       BodyBattery: low
+       Rumination: mid
        Summary: 
        Notes: 
-   - <Work>:
-        Time:
-        ActivityDesc:
-        Duration:
-        Focus:
-        MindPower:
-        Summary:
-        Notes:
+              - really tired
+              - muscle sourness in my claves
+   - <Food>:
+     Time: 21:00
+     MealDescription: 3 Nutella biscuits, BioTech USA Zero Bar
+     Quantity: mid
+     Summary: 
+     Notes: 
+            - too sugary
    - <SleepHygiene>:
        Preparing Next Day Task:
        Smoke:
-       Drugs:
-       Hot Shower:
+       Drugs: Glucophage XR, D3, creatine
+       Hot Shower: cold shower
        ReadingBook:
        BedTime:
 

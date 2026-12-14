@@ -1780,7 +1780,7 @@ Done .Back to original:
           - Website content  
       Done .Review it with Bobi:
         +: {CreatedBy: Hana, CreatedAt: 20261111 T 140455, By: [Hana, Bobi], Tags: [TLDone, Before1stPost], Estimation: , RemTime: , Importance: 3-Average}
-      EstTODO .Add to app.js, test, deploy:
+      Done .Add to app.js, test, deploy:
         Id: AddToAppJs
         +: {CreatedBy: Bobi, CreatedAt: 20261115 T 151552, By: [Bobi], Tags: [Before1stPost, TL], Estimation: 30, RemTime: 30, Importance: 4-High}
         Details:

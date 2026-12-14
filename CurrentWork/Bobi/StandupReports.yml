@@ -624,5 +624,6 @@ SR_NEXT_Bobi:
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Can't replace IdLinks to the top level Item (the file itself)"<: [ 30m, "", 20261201 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Items are not processed from newly added files or removed from deleted ones"<: [ 60m, "", 20261201 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<: [ 34m, "", 20261204 T 163142 ]
+    - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include".."Add to app.js, test, deploy"<: [ 40m, "", 20261214 T 020241 ]
   Next:
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<

@@ -1750,7 +1750,7 @@ Done .Back to original:
               - check the updates (and optionally, the files which got update - do they still look ok, are there any issues?)
           5: commit and sync the changes in theforty2project.org repo by using the previously opened commit dialog AFTER PRESSING F5
     InProgress .Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include:
-      +: {CreatedBy: Bobi, CreatedAt: 20261005 T 213431, By: [Hana], Tags: [Before1stPost, TL], Estimation: 60, RemTime: 60, Importance: 4-High}
+      +: {CreatedBy: Bobi, CreatedAt: 20261005 T 213431, By: [Hana, Bobi]}
       Details:
         Steps:
           - go through the repository and find any files which should be on the site - but are not yet  
@@ -1792,7 +1792,7 @@ Done .Back to original:
           - deploy it live
           - test it
     EstTODO .Go through the files mirrored to the site and see what Items should be removed:
-      +: {CreatedBy: Bobi, CreatedAt: 20261030 T 151855, By: [Hana, Bobi], Tags: [Before1stPost, TL], Estimation: 120, RemTime: 120, Importance: 4-High}
+      +: {CreatedBy: Bobi, CreatedAt: 20261030 T 151855, By: [Hana, Bobi], Tags: [Before1stPost, TL], Estimation: 120, RemTime: 0, Importance: 4-High}
       Done .Collect the Items for review:
         +: {CreatedBy: Bobi, CreatedAt: 20261030 T 152004, By: Hana, Estimation: 60}
         Details:
@@ -1839,7 +1839,7 @@ Done .Back to original:
               Content to be published
               LearningMaterials?
       EstTODO .Review it with Bobi:
-        +: {CreatedBy: Bobi, CreatedAt: 20261030 T 152019, By: [Bobi, Hana]}        
+        +: {CreatedBy: Bobi, CreatedAt: 20261030 T 152019, By: [Bobi, Hana]}
         Details:
           Including how we should handle private things - separate repo? Separate files + reports in the same repo?
       NEXT .Finalize:

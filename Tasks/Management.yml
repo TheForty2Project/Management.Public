@@ -450,7 +450,7 @@ InProgress .Have the (development) Tasks worked out (on which I'm planning to wo
     - Cleanups of previous changes (Requirement sync, moving tasks from here to their correct places)
     - Write Requirements for new features and estimate each
   Done .Move the Tasks from the ToBeSorted to their correct place:
-    +: {CreatedBy: Bobi, CreatedAt: 20260826 T 141536, By: Bobi, Tags: [Before1stPost, TL], Estimation: 60, RemTime: 60, Importance: 4-High}
+    +: {CreatedBy: Bobi, CreatedAt: 20260826 T 141536, By: Bobi, Tags: [Before1stPost, TLDone], Estimation: 60, RemTime: 60, Importance: 4-High}
   EstTODO .Requirement sync:
     +: {CreatedBy: Bobi, CreatedAt: 20261202 T 193536, By: Bobi, Tags: [Before1stPost, TL], Estimation: 90, RemTime: 90, Importance: 3-Average}
   TODO .Write new Requirements:

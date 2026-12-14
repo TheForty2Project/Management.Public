@@ -1698,6 +1698,10 @@ OnGoing .Item administration:
 
   Fixed .Items are not processed from newly added files or removed from deleted ones:
     +: {CreatedBy: Bobi, CreatedAt: 20261202 T 160232, By: Bobi}
+
+  Fixed .CSV columns are aligned to the right and not to the left:
+    +: {CreatedBy: Bobi, CreatedAt: 20261214 T 002843, By: Bobi}
+    
     
 
     

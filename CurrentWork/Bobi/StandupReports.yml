@@ -396,8 +396,8 @@ SR_20260720_Bobi:
     - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."Where finish"<: [ 0m, "", 20260703 T 221321 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks..Refactorings.."DefaultTypes support through Folder"<: [ 9m, "", 20260706 T 022353 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings"..OrderBy<: [ 40m, "", 20260706 T 023405 ]
-    - -->Tasks\Management\.."Collect what we want to do before we post".."Collect what we want to do before we post"<: [ 57m, "", 20260706 T 142849 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..TaskAdmin.."Finish the F2FinanceHelper draft requirement"<: [ 39m, "", 20260710 T 191951 ]
+    - -->Tasks\Management\.."Collect what we want to do before we post"<: [ 57m, "", 20260706 T 142849 ]
+    - -->Tasks\Software\F2FinanceHelper\..BA.."Finish the F2FinanceHelper draft requirement"<: [ 39m, "", 20260710 T 191951 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."CSV header".."Summary line"<: [ 25m, "", 20260713 T 141123 ]
     - -->Tasks\PublicRelations\.."Work out the DM comparison outreach idea".."Work out the script/screenplay"<: [ 92m, "", 20260714 T 134943 ]
   Next:
@@ -437,23 +437,23 @@ SR_20260825_Bobi:
     - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)"<: [ 120m, "", 20260807 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Publication to marketplace".."V3.0.1".."Package and publish"<: [ 30m, "Including cleanups", 20260808 T 201133 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Unknown prefixes"<: [ 10m, "", 20260810 T 161052 ]
-    - -->CurrentWork\Bobi\TasksToBeSorted\..TasksToBeSorted20260702..Items.."F2Link as key"<: [ 30m, "", 20260810 T 161158 ]
+    - -->Tasks\Software\F2ToolsExtension\..Tasks.."Refactorings".."F2Link as key"<: [ 30m, "", 20260810 T 161158 ]
     - -->Tasks\Management\.."Have the (development) Tasks worked out (on which I'm planning to work on)"<: [ 92m, "Requirement creation for new functionalities", 20260814 T 001235 ]
   Next:
 
 
 SR_20260826_Bobi:
   Was:
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Cleanup TL tasks"<: [ 90m, "", 20260825 T 140534 ]
+    - -->Tasks\Archive\Management\.."Cleanup TL tasks"<: [ 90m, "", 20260825 T 140534 ]
     - -->CurrentWork\Hana\Personal\.."Buy Earplugs for the Airbnb guests"<: [ 20m, "", 20260825 T 200704 ]
-    - -->Tasks\Software\F2ToolsExtension\.."Task administration"<: [ 40m, "", 20260825 T 202021 ]
+    - -->Tasks\Software\F2ToolsExtension\.."Item administration"<: [ 40m, "", 20260825 T 202021 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Report needs to be generated twice for the changes to be taken into account"<: [ 29m, "", 20260825 T 203008 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."The file name part in F2Link does not get generated for certain Items"<: [ 30m, "", 20260825 T 203008 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."F2Link contains 'ERROR' if the top level key does not start with a dot"<: [ 20m, "", 20260825 T 203008 ]
   Next:
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."F2Link contains 'ERROR' if the top level key does not start with a dot"<: [ 20m, "Finishing what I started", 20260825 T 203008 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."Publication to marketplace".."Package and add to repo V3.1.1"<
-    - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<
+    - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Create daily health log recording process"<
     - -->Tasks\Management\.."Create Dev tasks report"<
     - -->Tasks\Management\.."Have a value/effort rating system and apply it on the Requirements + Tasks"<
 
@@ -470,16 +470,16 @@ SR_20260903_Bobi:
 SR_20261020_Bobi:
   Was:
     - -->Tasks\Management\.."Have a value/effort rating system and apply it on the Requirements + Tasks"<: [ 20m, "", 20260905 T 231710 ]
-    - -->Tasks\ToBeSorted\..Tasks20260922.."Reprioritize the Tasks".."Tag the Done ones with TLDone"<: [ 40m, "", 20260922 T 203419 ]
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Driving licence".."Prepare for GP".."Fill in the forms"<: [ 20m, "", 20260923 T 143029 ]
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Driving licence".."Prepare for GP".."Find lab results"<: [ 20m, "", 20260923 T 143049 ]
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Driving licence".."Prepare for GP"<: [ 40m, "", 20260923 T 202220 ]
+    - -->Tasks\Archive\Management\.."Reprioritize the Tasks".."Tag the Done ones with TLDone"<: [ 40m, "", 20260922 T 203419 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Driving licence".."Prepare for GP".."Fill in the forms"<: [ 20m, "", 20260923 T 143029 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Driving licence".."Prepare for GP".."Find lab results"<: [ 20m, "", 20260923 T 143049 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Driving licence".."Prepare for GP"<: [ 40m, "", 20260923 T 202220 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".MaintenanceTasks.."Create subtasks"<: [ 44m, "", 20261004 T 202036 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Decide about how to handle the updates section on the site"<: [ 15m, "", 20261005 T 140858 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Implement it on the site"<: [ 15m, "", 20261005 T 141235 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Create the site update process and do it once"<: [ 45m, "", 20261005 T 203223 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Schedule the execution of it"<: [ 3m, "", 20261009 T 135932 ]
-    - -->Tasks\ToBeSorted\..Tasks20260922.."Reprioritize the Tasks".."Do the reprioritization baseline"<: [ 53m, "", 20261009 T 140218 ]
+    - -->Tasks\Archive\Management\.."Reprioritize the Tasks".."Do the reprioritization baseline"<: [ 53m, "", 20261009 T 140218 ]
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links"<: [ 30m, "", 20261016 T 011230 ]
 
   Next:
@@ -493,7 +493,7 @@ SR_20261020_Bobi:
 
 SR_20261021_Bobi:
   Was:
-    - -->Tasks\Software\F2ToolsExtension\.."Task administration"<: [ 14m, "", 20261021 T 135455 ]
+    - -->Tasks\Software\F2ToolsExtension\.."Item administration"<: [ 14m, "", 20261021 T 135455 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks..QueryBasedCSV.."CSV Remainings".."QueryDescription parsing from CSV header"<: [ 103m, "", 20261021 T 135900 ]
     - buy: proteinco email, dextrose, straps
   Next:
@@ -625,5 +625,7 @@ SR_NEXT_Bobi:
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Items are not processed from newly added files or removed from deleted ones"<: [ 60m, "", 20261201 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<: [ 34m, "", 20261204 T 163142 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include".."Add to app.js, test, deploy"<: [ 40m, "", 20261214 T 020241 ]
+    - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 27m, "", 20261214 T 161343 ]
+    - -->Tasks\Management\.."General management".."Task Administration"<: [ 20m, "Moving items; fixing links", 20261215 T 015236 ]
   Next:
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<

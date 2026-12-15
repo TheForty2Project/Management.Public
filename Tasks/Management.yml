@@ -17,7 +17,7 @@ OnGoing .General management:
           Fix a bunch, collect tasks and see what strategy we should be using
       Done .Finish the rest:
         +: {CreatedBy: Bobi, CreatedAt: 20261112 T 125837, By: [Hana, Bobi], Tags: [TLDone, Before1stPost], Estimation: 60, RemTime: 60, Importance: 4-High}
-        DependsOn: -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"<  
+        DependsOn: -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"<      
   OnGoing .RePlSt:
     +: {CreatedBy: Bobi, CreatedAt: 20260826 T 143337, By: Bobi}
     OnGoing .Prepare:

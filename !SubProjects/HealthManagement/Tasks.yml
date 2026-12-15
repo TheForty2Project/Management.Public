@@ -10,6 +10,17 @@
         - You can fill the data at any time, make sure it's complete before sleeping period   
   OnGoing .Do Health Log Review:
     +: {CreatedBy: Hana, CreatedAt: 20261102 T 121508, By: [Bobi, Anita], Tags: [Health, TL], Estimation: 5 , RemTime: 5, Importance: 4-High}      
+  Done .Create daily health log recording process:
+    +: {CreatedBy: Bobi, CreatedAt: 20260826 T 150146, By: [Bobi, Hana], Tags: [TLDone], Estimation: 15, RemTime: 15, Importance: 5-VeryHigh}
+    Details:
+      - Find a location
+      - Find a _very_easy_ way to record things - like only the most important shit, exceptional things, taking <5 mins!!!
+      - Find a time for recording and verifying
+    Workspace:
+      - Health Log file
+      - check health log
+      - takes 20 mins or less
+
 .WeeklyMovement:
   Details: -->!SubProjects\HealthManagement\Documents\Movement\..Movement..Weekly.Details<
   Ongoing .Weekly:
@@ -240,7 +251,7 @@
     +: {CreatedBy: Hana, CreatedAt: 20261102 T 120726, By: [Hana, Anita, Bobi], Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}   
     Details: meeting was made. No meeting minutes recorded
   EstTODO .Month of Dec - 20261202T12:00-13:00:
-    +: {CreatedBy: Hana, CreatedAt: 20261102 T 120751, By: [Hana, Bobi], Tags: [Health, TL], Estimation:60 , RemTime:60, Importance: 3-Average}   
+    +: {CreatedBy: Hana, CreatedAt: 20261102 T 120751, By: [Hana, Bobi], Tags: [Health, TL], Estimation: 60 , RemTime: 60, Importance: 3-Average}   
 .GeneralHealthTasks:
   EstTODO .Fix the structure and create classes for ExerciseReport folder:
     +: {CreatedBy: Bobi, CreatedAt: 20261116 T 144814, By: [Hana, Bobi], Tags: [Health, TL], Estimation: 60, RemTime: 60, Importance: 3-Average}
@@ -847,7 +858,7 @@
       Details:   
         such as: ${1:#Menstrual, Follicular, Ovulatory, Luteal}      
     Done .Add SystemState to each part of the day:
-      +: {CreatedBy: Hana, CreatedAt: 20261114 T 103804, By: Hana, Tags: [HealthDone, TLDone], Estimation: 5, RemTime:5 , Importance: 3-Average}
+      +: {CreatedBy: Hana, CreatedAt: 20261114 T 103804, By: Hana, Tags: [HealthDone, TLDone], Estimation: 5, RemTime: 5 , Importance: 3-Average}
       Results:
         SystemState has been added to Morning, Afternoon and evening
   Done .Log Automation:

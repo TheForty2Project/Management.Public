@@ -1,0 +1,18 @@
++: {Type: Folder, DefaultTypes: [Folder, Task]}
+
+Done .Cleanup TL tasks:
+  +: {CreatedBy: Bobi, CreatedAt: 20260825 T 125235, By: Bobi, Tags: [TLDone], Estimation: 30, RemTime: 0, Importance: 6-Extreme}    
+Done .Reprioritize the Tasks:
+  +: {CreatedBy: Bobi, CreatedAt: 20260922 T 203301}
+  Done .Tag the Done ones with TLDone:
+    +: {CreatedBy: Bobi, CreatedAt: 20260922 T 203345, By: Bobi, Tags: [TLDone], Estimation: 20, RemTime: 20, Importance: 5-VeryHigh}
+  Done .Do the reprioritization baseline:
+    +: {CreatedBy: Bobi, CreatedAt: 20260923 T 005021, By: [Bobi, Hana], Tags: [TLDone], Estimation: 15, RemTime: 15, Importance: 6-Extreme}
+    Details:
+      Timeboxed!
+      If need more time, create a new task for it
+    Done .Reprioritization of Before1stPostTasks:
+  Done .Cleanup of all the tasks:
+    +: {CreatedBy: Bobi, CreatedAt: 20261012 T 135130, By: Bobi, Tags: [TLDone], Estimation: , RemTime: , Importance: 3-Average}          
+
+<EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File

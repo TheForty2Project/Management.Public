@@ -55,7 +55,7 @@
           - Let's have a process for it - who does what how        
         - Running should be only if body battery is high enough:  
     Tasks:
-      -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<
+      -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Create daily health log recording process"<
 
 .RePlSt20260903:
   Participants: [Hana]
@@ -325,6 +325,81 @@
             - can't take without locking it immediately        
       Standup - so next tasks and shit:
     
+.RePlSt20261214:
+  Participants: [Bobi, Hana]
+  StartTime: 20261214 T 1616
+  EndTime: 
+  Content: 
+    Tasks:
+      TODO .Create a calendar event for the next replst:
+        +: {CreatedBy: Bobi, CreatedAt: 20261214 T 161645, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: 3-Average}        
+        Details:
+          delete this task afterwards
+    Notes:
+      Next RePlSt should be:
+        - after 3 proper work days
+        - ideally: 20261217
+        - Hana to create a calendar event for it.
+      Retro:
+        - Important points about the previous period (29-13):
+            Successes:
+              - Kratom:
+                - From Sunday (6th) until 14th only 2.8g (instead of 3*2*8g = 48g)                
+              - Other Ds:
+                - no "every night W" from 9th; one night on the 12th
+                - c put away
+                - Velo 2/day (Bobi), 1/day (Hana); no big cravings so we might be able to completely eliminate it soon
+              - Got Szabi's computer so that we have the ability to start gaming
+              - Health (mind+body) improving steadily for both of us from the 10th              
+              - Exercise: gym + run + bouldering started from Sunday (13th)
+              - Found Bozen - one of the first someone who could answer the question "what does it mean that a statement is logical"
+            Failures:
+              - Almost no work in this period
+              - Went very down with health (mind + body) both of us              
+            General body state:
+              - Both: deteriorating until the 9th, steadily improving since then
+            Learnings:
+              - nothing really... 
+      Planning:
+        Schedule for the next 3 days:
+          Menu:
+            Tuesday:
+              Bobi: Chicken thighs
+              Hana: Chicken thighs
+            Wednesday:
+              TBD (we don't have the energy to plan it now)
+            Thursday:
+              TBD (we don't have the energy to plan it now)
+          Exercise:
+            Tuesday:
+              Recovery day:
+              - Hana: Dandar
+              - Bobi: Dandar
+            Wednesday:
+              - TBD (we don't have the energy to plan it now)
+            Thursday:
+              - TBD (we don't have the energy to plan it now)
+          Ds:
+            1 dose of w
+          DailyRoutine:
+            - Bobi:
+              - wakes up at 10
+              - morning routine until 13:00
+              - work (admin + meetings; with Hana) until 15:30
+              - eat + in the gym by 17:30
+              - eat at 20:00
+              - walk + things (chores, e.g. ) for 1.5 hrs
+              - work (alone) from 9:30pm until 1:30am
+              - some playing included somewhere in the gaps
+            - Hana:
+              - wakes up at 8:30          
+        Plus:
+          health log taking 2 times a day:
+            - while Bobi is having his breakfast
+            - before night w - Hana can't roll without having this
+          box locking:
+            - can't take without locking it immediately        
+      Standup - so next tasks and shit:
     
       
     

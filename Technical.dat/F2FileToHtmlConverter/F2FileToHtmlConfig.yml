@@ -44,14 +44,14 @@ Files:
   TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\Documents\Requirements
 - SourceFilePath:                                                          ..\..\MeetingMinutes\General.yml 
   TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\MeetingMinutes  
-- SourceFilePath:                                                          ..\..\MeetingMinutes\Plannings.yml 
-  TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\MeetingMinutes
+# - SourceFilePath:                                                          ..\..\MeetingMinutes\Plannings.yml 
+#   TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\MeetingMinutes
 - SourceFilePath:                                                          ..\..\MeetingMinutes\RePlSt.yml 
   TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\MeetingMinutes  
-- SourceFilePath:                                                          ..\..\MeetingMinutes\StandupReports.yml 
-  TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\MeetingMinutes
-- SourceFilePath:                                                          ..\..\MeetingMinutes\Retrospectives.yml 
-  TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\MeetingMinutes
+# - SourceFilePath:                                                          ..\..\MeetingMinutes\StandupReports.yml 
+#   TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\MeetingMinutes
+# - SourceFilePath:                                                          ..\..\MeetingMinutes\Retrospectives.yml 
+#   TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\MeetingMinutes
 # - SourceFilePath:                                                          ..\..\Reports\Archive\OCWSPhase1.csv
 #   TargetFolderPath: ..\..\..\theforty2project.org\content\Read\DeepDive\TheAbyss\Reports\Archive  
 - SourceFilePath:                                                          ..\..\Reports\Archive\TaskListDoneTasks.csv
@@ -181,6 +181,7 @@ IgnoreF2LinkPaths:
 - Tasks\Archive\PublicRelations
 - Tasks\Archive
 - Documents\ContentToBePublished
+- "!SubProjects\\HanaBobiPersonal"
 
 IgnoreF2Links:
 - -->Documents\F2YamlSpecification\BachusNaurForms\<
@@ -281,6 +282,6 @@ IgnoreF2Links:
 - -->..MyItem.ItemListProperty..Blah(1)<
 - -->Documents\F2YamlSpecification\F2Yaml\.."F2Tool MVP rules"<
 - -->Documents\F2YamlSpecification\F2Yaml\.".F2Tool MVP rules"<
-- -->MeetingMinutes\Plannings\..MeetingNotes..Planning20260428.Workspace.Tasks<
+- -->MeetingMinutes\RePlSt\..Planning20260428.Workspace.Tasks<
 - -->Tasks\Software\F2ToolsExtension\..Tasks..ReplaceLinks.MaintenanceTasks.."Taskify and estimate".CreatedBy<
 - -->Root.Projects.Barba.MyTask<

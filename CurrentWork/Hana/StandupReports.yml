@@ -266,28 +266,28 @@ SR_20260727_Hana:
 SR_20260826_Hana:
   Was:
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create health-log tracking requirements"<: [ 36m, "", 20260825 T 140541 ]
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Create baseline (daily/weekly) schedule as of 20260824".."Create rough schedule"<: [ 25m, "", 20260825 T 203505 ]
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Create baseline (daily/weekly) schedule as of 20260824".."Create baseline requirement for the schedules"< [ 66m, "", 20260825 T 203505 ]
+    - -->Tasks\Miscellaneous\..Schedules.."Create baseline (daily/weekly) schedule as of 20260824".."Create rough schedule"<: [ 25m, "", 20260825 T 203505 ]
+    - -->Tasks\Miscellaneous\..Schedules.."Create baseline (daily/weekly) schedule as of 20260824".."Create baseline requirement for the schedules"< [ 66m, "", 20260825 T 203505 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Schedule lab test and doctor appointments".."Schedule Bobi's lipid panel"<: [ 30m, "", 20260826 T 193855 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Schedule lab test and doctor appointments".."Schedule Hana's NagyRutin"<: [ 6m, "", 20260827 T 130923 ]
-    - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<: [ 30m, "", 20260827 T 141744 ]
+    - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Create daily health log recording process"<: [ 30m, "", 20260827 T 141744 ]
   Next:
 
-    - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Move the below NegativeEventProtocol to its correct place".."Create rules baseline"<
+    - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Create daily health log recording process"<
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Move the below NegativeEventProtocol to its correct place".."Create rules baseline"<
 
 SR_20261009_Hana:
   Was:
     - -->Tasks\Management\..General..RePlSt..Participate<: [ 42m, "", 20260826 T 143604 ]
-    - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<: [ 20m, "", 20260827 T 194132 ]
-    - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<: [ 5m, "", 20260828 T 194132 ]
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Move the below NegativeEventProtocol to its correct place".."Create rules baseline"<: [ 30m, "", 20260829 T 092912 ]
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Create baseline (daily/weekly) schedule as of 20260824".."Create rough schedule"<: [ 30m, "", 20260902 T 141208 ]
-    - -->Tasks\ToBeSorted\..Tasks20260824.."Move the below NegativeEventProtocol to its correct place".."Create rules baseline"<: [ 35m, "", 20260902 T 141220 ]
+    - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Create daily health log recording process"<: [ 20m, "", 20260827 T 194132 ]
+    - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Create daily health log recording process"<: [ 5m, "", 20260828 T 194132 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Move the below NegativeEventProtocol to its correct place".."Create rules baseline"<: [ 30m, "", 20260829 T 092912 ]
+    - -->Tasks\Miscellaneous\..Schedules.."Create baseline (daily/weekly) schedule as of 20260824".."Create rough schedule"<: [ 30m, "", 20260902 T 141208 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Move the below NegativeEventProtocol to its correct place".."Create rules baseline"<: [ 35m, "", 20260902 T 141220 ]
     - -->!SubProjects\HealthManagement\Tasks\..WeeklyMovement.."Weekly"..Exercise.."Muscle Strength".."Analyse weekly exercise Data"<: [ 0m, "", 20260905 T 180807 ]
-    - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<: [ 20m, "", 20260914 T 2154 ]
+    - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Create daily health log recording process"<: [ 20m, "", 20260914 T 2154 ]
     - ---->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create food and activity schedules"<: [ 25m, "food for Monday", 20260913 T 215547 ]
-    - -->Tasks\ToBeSorted\..Tasks20260826.."Create daily health log recording process"<: [ 21m, "", 20260914 T 2154 ]
+    - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Create daily health log recording process"<: [ 21m, "", 20260914 T 2154 ]
     - -->CurrentWork\Hana\Schedules\.."Schedule and estimate activity for the next 10 days".."Activity schedule 03-13 Aug"<: [ 25m, "", 20260924 T 181601 ]
     - -->!SubProjects\HanaBobiPersonal\Personal\.."create and hold a meeting about Hana-Totas Plan for Robi"<: [ 0m, "", 20260927 T 181947 ]
     - -->CurrentWork\Hana\TasksToBeSorted\.."collect the lab results into one folder"<: [ 5m, "", 20261002 T 130946 ]
@@ -406,7 +406,7 @@ SR_20261125_Hana:
   Next:
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Update the hos vs code snippets".."Add a default value to each property-value where the values are from an enum, detailing the options"<
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed"<
-    - -->CurrentWork\Hana\Personal\..Finances..""Check and pay the current utility bills 20261110""<
+    - -->CurrentWork\Hana\Personal\..Finances.."Check and pay the current utility bills 20261110"<
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 15m, "Changing the Health tags to HealthDone for Done tasks" ]
 
   AOIB:

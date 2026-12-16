@@ -104,6 +104,11 @@ OnGoing .Buy things:
     +: {CreatedBy: Bobi, CreatedAt: 20261110 T 145012, By: [Bobi], Tags: [Private, TL, Archive], Estimation: 15, RemTime: 15, Importance: 5-VeryHigh}
     Result:
       anyu will send the account number
+  EstTODO .Collect money transferred to Baba, Tuta, Hiba:
+    +: {CreatedBy: Bobi, CreatedAt: 20260731 T 195708, By: Bobi, Tags: [Private, SuperPrivate, TL], Estimation: 60, RemTime: 60, Importance: 2-Low}
+    Details:
+      - What we talked about Friday (20260731)
+      - How much money Hiba got from mama and how much you got - including university payment, drug rehab, anythingelse
 
 
 EstTODO .Set up the myRaiffeisen app on the Pixel:

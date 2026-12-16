@@ -5815,7 +5815,7 @@ Notes:
        Hot Shower:
        ReadingBook:
        BedTime: 23:30
-42333_20261215_Incomplete:
+42333_20261215_Complete:
   Morning:
    - <SystemState>:
        Time: 9:00
@@ -5829,7 +5829,7 @@ Notes:
    - <MenstrualCycle>:
         Cycle:
           Day: 7
-          Phase: ovulation 
+          Phase: follicular 
    - <Sleep>:
         BedTime: 23:30
         SleepTime: 23:35
@@ -5853,70 +5853,193 @@ Notes:
         Summary:
         Notes:
    - <Digestion>:
-        Time:
-        Bristol:
-        Bloating:
-        AbdominalPain:
-        Flatulence:
-        Belching:
+        Time: 
+        Bristol: no
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Work>:
+        Time: 11:00
+        ActivityDesc: Uni tasks and health logs
+        Duration: 70 min
+        Focus: high
+        MindPower: high
         Summary:
         Notes:
   Afternoon:
    - <SystemState>:
-       Time: 1047
-       ThinkingQuality: 
-       Motivation: 
-       PhysicalEnergy: 
-       BodyBattery: 
-       Rumination: 
+       Time: 13:00
+       ThinkingQuality: high
+       Motivation: high
+       PhysicalEnergy: high
+       BodyBattery: high
+       Rumination: low
        Summary: 
        Notes: 
-   - <Work>:
-        Time:
-        ActivityDesc:
-        Duration:
-        Focus:
-        MindPower:
+   - <Food>:
+        Time: 13:00
+        MealDescription: one apple, one banana, gingerbread cookie, coffee with lactosefree milk
+        Quantity: fair
         Summary:
         Notes:
    - <Food>:
-        Time:
-        MealDescription:
-        Quantity:
-        Summary:
-        Notes:
+     Time: 15:30
+     MealDescription: sweet-sour chicken, cooked rice, raw mango, cantaloupe and ananas
+     Quantity: big
+     Summary: 
+     Notes: 
+           - craved this meal for months
+           - felt amazing
    - <Movement>:
-        Time:
-        Activity:
-        Duration:
-        Intensity:
+        Time: 16:30
+        Activity: walk
+        Duration: 3,5 hours
+        Intensity: mid
         Summary:
         Notes:
   Evening:
-   - <SystemState>:
-       Time: 1047
-       ThinkingQuality: 
-       Motivation: 
-       PhysicalEnergy: 
-       BodyBattery: 
-       Rumination: 
+   - <SystemStatet:
+       Time: 21:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
        Summary: 
        Notes: 
-   - <Work>:
-        Time:
-        ActivityDesc:
-        Duration:
-        Focus:
-        MindPower:
-        Summary:
-        Notes:
+   - <Food>:
+     Time: 22:00
+     MealDescription: mandarin, gingerbread cookie, cake with poppy seeds
+     Quantity: fair
+     Summary: 
+     Notes: 
    - <SleepHygiene>:
        Preparing Next Day Task:
        Smoke:
-       Drugs:
+       Drugs: D3
        Hot Shower:
        ReadingBook:
-       BedTime:
+       BedTime: 23:30
+42333_20261216_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 8:30
+       ThinkingQuality: high
+       Motivation: high
+       PhysicalEnergy: high
+       BodyBattery: high
+       Rumination: low
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 8
+          Phase: follicular 
+   - <Sleep>:
+        BedTime: 23:50
+        SleepTime: 00:00
+        WakeTime: 8:14
+        Duration: 8 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+               - woke up once around 4am
+               - the lady woke me up accidentaly 
+   - <Drugs>:
+        Time: 8:40
+        Name: Inofolic Combi HP, glutamine
+        Dosage: 5g
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 10:20
+        MealDescription: 2 toast bread, omlett with 2 eggs and lactose free milk, 2 layers of lactose free butter, 1 mortodella, 1 cold cut, cherry tomato, baby spinach, carrot, honey, banana
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 11:45
+        Bristol: type 2
+        Bloating: yes
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+   - <Movement>:
+        Time: 12:00
+        Activity: walk
+        Duration: 50min
+        Intensity: low
+        Summary:
+        Notes:
+  Afternoon:
+   - <SystemState>:
+       Time: 14:00
+       ThinkingQuality: high
+       Motivation: high
+       PhysicalEnergy: high
+       BodyBattery: high
+       Rumination: low
+       Summary: 
+       Notes: 
+   - <Food>:
+        Time: 13:20
+        MealDescription: coffee with lactose free milk, gingerbread cookie, rice chocolate
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Food>:
+     Time: 16:20
+     MealDescription: cooked pasta, marinated and slow cooked beef, fermented cucumbers, raw carrot
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <Digestion>:
+     Time: 16:50
+     Bristol: type 3
+     Bloating: yes
+     AbdominalPain: no 
+     Flatulence: no
+     Belching: no
+     Summary: 
+     Notes: 
+  Evening:
+   - <SystemState>:
+       Time: 18:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Movement>:
+     Time: 18:15
+     Activity: walk
+     Duration: 2 hours
+     Intensity: mid
+     Summary: 
+     Notes: 
+   - <Food>:
+     Time: 22:00
+     MealDescription: apple, mandarin, gingerbread cookie
+     Quantity: fair
+     Summary: 
+     Notes: 
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: D3
+       Hot Shower:
+       ReadingBook:
+       BedTime: 00:00
+  
 
 
 

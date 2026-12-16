@@ -411,9 +411,9 @@ SR_20260726_Bobi:
   Was:
     - -->Tasks\PublicRelations\.."Work out the DM comparison outreach idea"<: [ 30m, "", 20260720 T 190715 ]
     - -->!SubProjects\HanaBobiPersonal\Personal\.."Check the registration around gas picture meter"<: [ 13m, "", 20260722 T 152423 ]
-    - -->CurrentWork\Hana\Personal\..Finances.."Create the requirements"<: [ 26m, "", 20260722 T 155247 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Create the requirements"<: [ 26m, "", 20260722 T 155247 ]
     - -->!SubProjects\HanaBobiPersonal\Personal\.."Follow up on my question about protein"<: [ 4m, "", 20260722 T 160043 ]
-    - -->CurrentWork\Hana\Personal\..Finances.."Create implementation plan"<: [ 15m, "", 20260722 T 162036 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Create implementation plan"<: [ 15m, "", 20260722 T 162036 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates"<: [ 5m, "", 20260722 T 163137 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."After a command - e.g. start timer on task - the cursor goes to the output window"<: [ 10m, "", 20260723 T 020644 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Error:_ This command only works with YAML files"<: [ 15m, "", 20260723 T 020958 ]
@@ -445,7 +445,7 @@ SR_20260825_Bobi:
 SR_20260826_Bobi:
   Was:
     - -->Tasks\Archive\Management\.."Cleanup TL tasks"<: [ 90m, "", 20260825 T 140534 ]
-    - -->CurrentWork\Hana\Personal\.."Buy Earplugs for the Airbnb guests"<: [ 20m, "", 20260825 T 200704 ]
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Buy Earplugs for the Airbnb guests"<: [ 20m, "", 20260825 T 200704 ]
     - -->Tasks\Software\F2ToolsExtension\.."Item administration"<: [ 40m, "", 20260825 T 202021 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."Report needs to be generated twice for the changes to be taken into account"<: [ 29m, "", 20260825 T 203008 ]
     - -->Tasks\Software\F2ToolsExtension\..Bugs.."The file name part in F2Link does not get generated for certain Items"<: [ 30m, "", 20260825 T 203008 ]
@@ -533,7 +533,7 @@ SR_20261112_Bobi:
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links".."Cant find anchor for valid links"<: [ 25m, "", 20261109 T 175547 ]
     - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter.."Development".."SecondPhase".."Detect and convert f2yaml links".."Have an ignore list about f2links which should not be processed"<: [ 60m, "", 20261110 T 140730 ]
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 42m, "", 20261110 T 142552 ]
-    - -->CurrentWork\Hana\Personal\..Finances.."Review finance week46"<: [ 10m, "", 20261110 T 145241 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Review finance week46"<: [ 10m, "", 20261110 T 145241 ]
     - -->Tasks\Management\.."Replan work method and schedules 20261110"<: [ 75m, "", 20261110 T 151809 ]
     - -->Tasks\Management\.."General management".."RePlSt".."Prepare"<: [ 15m, "", 20261110 T 191243 ]
     - -->Tasks\Software\F2ToolsExtension\..Tasks.."QueryDescription based CSV report generation".."Implement IdHierarchy"<: [ 14m, "", 20261111 T 012558 ]

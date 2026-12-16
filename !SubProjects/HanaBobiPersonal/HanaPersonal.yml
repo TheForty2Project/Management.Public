@@ -1,108 +1,4 @@
 +: {Type: Folder, DefaultTypes: [Folder, Task, Bug]}
-# Finances:
-.Finances:      
-  +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162400, By: Bobi, Tags: Reviewed}
-  Done .Create the requirements:
-    +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162811, By: [Bobi, Hana], Tags: [Private, TLDone, Archive], Estimation: 30, RemTime: 30, Importance: 3-Average}
-    Workspace:
-      UCs:
-        - Can (and when can) we buy something?
-        - Expected amount of money left by x date
-        - What are the stuff categories we're spending on - and can we optimize/reduce?
-      Requirements and their priorities:
-        - Things to buy list, ordered by importance: 5-VeryHigh
-        - Current assets (money total we have at the time of creating it): 4-High
-        - Analysis of past spent: 3-Average
-        - Forecast: 3-Average
-  Done .Create implementation plan:
-    +: {CreatedBy: Bobi, CreatedAt: 20260717 T 162843, By: [Bobi, Hana], Tags: [Private, TLDone, Arhive], Estimation: , RemTime: , Importance: 3-Average}
-    Workspace:
-      - Current assets:
-          - a separate tab
-          - one "entry" for each date it's done
-      - Past spent should be done by importing CSV exports:
-          from:
-          - Raiffeisen
-          - Revolut (Hana, Bobi)
-          by a script (ideally):
-      - There should be a separate tab for the things to buy     
-    Result:
-      - Used past google sheet
-      - current assets (income) has its separate tab laong wiht the expenses
-      - need to merge past expenses
-      - Things to buy has a separate tab
-  Done .Implement it:
-    +: {CreatedBy: Bobi, CreatedAt: 20260718 T 151048, Tags: Archive}   
-    Details:
-      Location: https://docs.google.com/spreadsheets/d/1fj5P1hBfTbZudjPE_JYLQ1arp-aIuFRqAXV8oukriEA/edit?usp=sharing  
-    Done .Baseline:
-      +: {CreatedBy: Bobi, CreatedAt: 20260725 T 201809, By: [Hana], Tags: [Private, TLDone], Estimation: 60, RemTime: 0}
-    Done .CSV imports and analysis:
-      +: {CreatedBy: Bobi, CreatedAt: 20260725 T 201549, By: [Hana, Bobi], Tags: [Private, TLDone], Estimation: 120, RemTime: 120, Importance: 3-Average}
-      Details:
-        - have some idea
-        - discuss it with Bobi
-        - implement
-      Result: 
-        - CSV has been imported
-        - TBD with BObi
-  Done .Schedule showcase, showcase and get feedback:
-    +: {CreatedBy: Bobi, CreatedAt: 20260725 T 143656, Tags: Archive}
-    Done . Schedule Finances to 20260801:
-      +: {CreatedBy: Hana, CreatedAt: 20260728 T 151830, By: Hana, Tags: [Private, TLDone], Estimation: 4 , RemTime: 4 , Importance: 3-Average}
-      Comments:
-        - [Bobi, 20260825, "The meeting didn't happen"]
-    Done . Schedule Finances showcase:
-      +: {CreatedBy: Bobi, CreatedAt: 20260825 T 141110, By: Hana, Tags: [Private, TLDone], Estimation: 4, RemTime: 4, Importance: 3-Average}      
-    Done . have the meeting and finalize the possible structure:
-      +: {CreatedBy: Hana, CreatedAt: 20260730 T 135914, By: Hana, Tags: [Private, TLDone], Estimation: 15, RemTime: 15, Importance: 3-Average}        
-  Cancelled .Action the feedbacks:
-    +: {CreatedBy: Bobi, CreatedAt: 20260725 T 143656, By: [Hana], Tags: [Private, TLDone, Archive], Estimation: 20, RemTime: 20, Importance: 3-Average}
-  Cancelled .Schedule a Task about updating Finances every Saturday:
-    +: {CreatedBy: Bobi, CreatedAt: 20260726 T 144655, By: [Hana], Tags: [Private, TLDone, Archive], Estimation: 10, RemTime: 10, Importance: 2-Low}
-  Done .Review finance week46:
-    +: {CreatedBy: Hana, CreatedAt: 20261108 T 152553, By: Hana, Tags: [TL, Archive], Estimation: , RemTime: , Importance: 4-High}
-    Details:
-      Expected Expenses:
-        - Grocery: 3000 * 7
-        - Krav Maga: 5000 * 2
-        - Bouldering: 8000
-        - Szeged: 10000
-        - Washing: 3600
-        - Boxing gloves: 15000
-        - groin protector: 4000
-        - Sharpening blade: 3000
-        - Bag: 3000
-        - Others: 10000
-        - Utilities:
-        - Internet:
-        - Health tax:
-        - Total: 87608 + last 3
-      Expected income:
-        - Airbnb: 
-          -  149000
-    Done .To be reviewed by Bobi:
-      +: {CreatedBy: Hana, CreatedAt: 20261108 T 213841, By: Hana, Tags: [TL, Private], Estimation: 10 , RemTime:10 , Importance: 3-Average}      
-  Done .Review finances 20260620:
-    +: {CreatedBy: Hana, CreatedAt: 20260620 T 213319, By: Hana, Tags: [CSVTODO, Archive], Estimation: 0m, RemTime: 0m}
-    Done .Schedule meeting for Finance:
-      +: {CreatedBy: Hana, CreatedAt: 20260622 T 214158, By: Hana, Tags: [CSVTODO, Archive], Estimation: 0m, RemTime: 0m}
-    Done .Review Bobi Tax issue:
-      +: {CreatedBy: Hana, CreatedAt: 20260620 T 213406, By: Hana, Tags: [CSVTODO, Archive], Estimation: 0m, RemTime: 0m}
-  Done .Check and pay the current utility bills 20261110:
-    +: {CreatedBy: Bobi, CreatedAt: 20261110 T 144421, By: [Hana, Bobi], Tags: [Private, TL, Archive], Estimation: 20, RemTime: 20, Importance: 6-Extreme}
-    Details:
-      - Including noting down the accesses and passwords
-      - Electricity
-      - Gas
-      - Internet
-      - Health tax
-  Done .Investigate about common cost:
-    +: {CreatedBy: Bobi, CreatedAt: 20261110 T 145012, By: [Bobi], Tags: [Private, TL, Archive], Estimation: 15, RemTime: 15, Importance: 5-VeryHigh}
-    Result:
-      anyu will send the account number
-    
-
 
 #Health:
 Done .Call the doctor for another set of cholesterol pills:
@@ -380,5 +276,63 @@ Done .Reply to Changli:
           - stretches
           - clean the room with listening to the hungarian class
         
+20261206_Recovery:
+  Goals: 
+    - Get rid of Kratom use
+    - increase mobility ( so we are not dependednt on substances)
+    - replace the bad thoughts with C temporarily
+    - prepare our self to work healthily 
+  Sunday: 
+    - Substances used: Cocaine before and after activity and Cannabis while activity and after sleep
+    - Meltdown: None
+    - Exercise used: hiking, trekking, and trail run
+    - Diet: I dont think it was enough. But sugars were prvided from choco to softdrinks
+    - Sleep: Check Garmin
+  Monday: 
+    - Substances used: Kratom 1.5 g, cannabis before sleep
+    - Meltdown: Yes Robi
+    - Exercise used: n\a Hana. Wak Robi
+    - Diet: I dont remember
+    - Sleep: Check Garmin
+  Tuesday:
+    - Substances used: Cocaine 
+    - Meltdown: None
+    - Exercise used: 
+    - Diet: I dont think it was enough. But sugars were prvided from choco to softdrinks
+    - Sleep: Check Garmin
+  Wednesday:
+    - Substances used: Cocaine and Cannabis
+    - MeltDown: None
+    - Major news: Ds are out of the house, new entertainment exit (big PC)
+    - Exercise used: 6 km walk and add weight to RObi walking
+    - Diet: 
+    - Sleep: Check Garmin
+  Thursday: 
+    - Substances used: None
+    - MeltDown: None
+    - Exercise used: 3 km walk and add weight to Robi walking
+    - Diet: 
+      - Breakfast: Regular morning food ( oats, rice and mushroom) and ( robi breakfast)
+      - Lunch: 15:00 rice, canned fish and soup
+    - Sleep: Check Garmin
+    - event: 
+      - gym after lunch 17:30
+      - Robi was not able to continue
+      - Robi meltdown about Hanas dream about Szabi and gym conversation about flirting with other guys (Hana mistake- dont talk about men when the partner is in a bad condition or in a recovery day)
+      - Robi asked for K
+      - Hana mentioned C is better Messaged for C no reply
+      - Hana asked after Kratom we should go for a walk
+      - K 1.3g was given
+      - Robi calmed down 
 
-
+TODO .write down the event of last day of Bozhen Novak and Amaia:
+  Details:
+    Thoughts/memories of the events 20261205: 
+    - Talking about the myeline sheath when we researched about the same topic days before:
+    - Self taught in programming and other life skills (to be filled and described):
+    - Partner that agrees with Robi in his judgment of Bozhen personality:
+    - Bozhen not scared of drugs:
+    - The answer to the what are the average IQs in spain and Ukraine:
+    - History of Bozhen, upbringing, social life, his target audiences, interests , physical symptoms, healthy body, Very rare partner.
+    - The answer of Patrner on why she chose biochemistry and her conclusion about the university in her last year in college. 
+    - 

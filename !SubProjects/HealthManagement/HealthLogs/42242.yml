@@ -6171,7 +6171,7 @@ Month of Nov:
         <Work>: 
           Time: 18:30
           ActivityDesc: 
-            - -->CurrentWork\Hana\Personal\..Finances.."Check and pay the current utility bills 20261110"<
+            - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Check and pay the current utility bills 20261110"<
             - -->Tasks\Website\..Improvements..UpdatesSection..""Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include""<
           Duration: 1.5 h
           Focus: 1

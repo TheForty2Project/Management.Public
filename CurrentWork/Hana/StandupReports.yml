@@ -113,7 +113,7 @@ SR_20260608_Hana:
 
   Next:
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Health planning W20260608"<
-    - -->CurrentWork\Hana\Personal\.."Family problem Solving"<
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Family problem Solving"<
     - update my standup report
     - Record the bug of Standup:
         - 
@@ -173,15 +173,15 @@ SR_20260621_Hana:
     - -->!SubProjects\HealthManagement\Tasks\..WeeklyMovement.."Weekly"..Exercise.."Muscle Strength".."Analyse weekly exercise Data"<: [ 15m, "", 20260620 T 232541 ]
     - -->Tasks\Management\.."Create process description for Standup, Retrospective and Planning"<: [ 60m, "in my workspace", 20260621 T 105953 ]
     - -->!SubProjects\HealthManagement\Tasks\..WeeklyMovement.."Weekly"..Exercise.."Muscle Strength".."Analyse weekly exercise Data"<: [ 60m, "", 20260621 T 130532 ]
-    - -->CurrentWork\Hana\Personal\.."Family problem Solving".."Collect the milestones of Sudan selling opportunity"< [ 120m, "Including Totas call", 20260621 T 130532 ]
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Family problem Solving".."Collect the milestones of Sudan selling opportunity"< [ 120m, "Including Totas call", 20260621 T 130532 ]
 
   Next:
-    - -->CurrentWork\Hana\Personal\.."Review finances 20260620"<:
-    - -->CurrentWork\Hana\Personal\.."Family problem Solving".."Collect the milestones of Sudan selling opportunity"<
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Review finances 20260620"<:
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Family problem Solving".."Collect the milestones of Sudan selling opportunity"<
     - -->!SubProjects\HealthManagement\Tasks\..WeeklyMovement.."Weekly"..Exercise.."Muscle Strength".."Analyse weekly exercise Data"<
   AOIB:
     - -->Tasks\Management\.."General management".."Schedule meetings".."Schedule RePlSt within the week"<
-    - -->CurrentWork\Hana\Personal\.."Review finances 20260620".."Schedule meeting for Finance"<
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Review finances 20260620".."Schedule meeting for Finance"<
 SR_20260622_Hana:
   Was:
     - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 9m, "", 20260622 T 212745 ]
@@ -196,7 +196,7 @@ SR_20260622_Hana:
 
   Next:
 
-    - -->CurrentWork\Hana\Personal\.."Review finances 20260620".."Schedule meeting for Finance"<
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Review finances 20260620".."Schedule meeting for Finance"<
     - -->Tasks\Management\.."General management".."Remind and follow up with participants".."Remind Bobi and myself about the streaming"<
     - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Do health log"<
     - -->!SubProjects\HealthManagement\Tasks\..WeeklyMovement.."Weekly"..Exercise.."Muscle Strength".."Analyse weekly exercise Data"<
@@ -217,12 +217,12 @@ SR_20260722_Hana:
     - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Do health log"<: [ 36m, "", 20260706 T 140133 ]
     - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Do health log"<: [ 1328m, "", 20260714 T 140133 ]
     - -->Tasks\Website\..Improvements.."Fix spelling mistakes by feeding the content to some LLM agent"<: [ 0m, "", 20260714 T 151323 ]
-    - -->CurrentWork\Hana\Personal\..Finances.."Create the requirements"<: [ 10m, "Reading the requirements", 20260722 T 162950 ]
-    - -->CurrentWork\Hana\Personal\.."Finances".."Create implementation plan"<: [ 94m, " used past googlesheet, things to buy is in the separatetabs", 20260722 T 164911 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Create the requirements"<: [ 10m, "Reading the requirements", 20260722 T 162950 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Create implementation plan"<: [ 94m, " used past googlesheet, things to buy is in the separatetabs", 20260722 T 164911 ]
   Next:
     - -->Tasks\Management\.."Create a daily process now that we have queries".."After a few days of doing and fine-tuning, move the process to the processes"<
     - -->Tasks\Management\.."General management".."Task Administration"<:
-    - -->CurrentWork\Hana\Personal\.."Schedule Bobis Lab"<:
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Schedule Bobis Lab"<:
     - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Do health log"<
     - Schedule meeting about talking about failures and successes and what is next
 
@@ -231,7 +231,7 @@ SR_20260722_Hana:
         - Can we change the name from Health Log to Human Operating Log?
         - Can we categorize the items to hours? It seemed it is easier to track via time instead of categories
     - Gas Meter reminder:
-        #For Bobis standup: - -->CurrentWork\Hana\Personal\.."Schedule Bobis Lab"<: [ 5m, "", 20260722 T 153457 ]
+        #For Bobis standup: - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Schedule Bobis Lab"<: [ 5m, "", 20260722 T 153457 ]
 
 SR_20260726_Hana:
   Was:
@@ -249,7 +249,7 @@ SR_20260726_Hana:
 SR_20260727_Hana:
   Was:
     - -->CurrentWork\Hana\TasksToBeSorted\.."Process the below into outreach ideas"<: [ 32m, "", 20260727 T 160849 ]
-    - -->CurrentWork\Hana\Personal\..Finances.."Implement it".."CSV imports and analysis"<: [ 40m, "", 20260728 T 162838 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Implement it".."CSV imports and analysis"<: [ 40m, "", 20260728 T 162838 ]
     - -->Tasks\Management\.."General management".."Reports".."Update reports periodically"<: [ 1809m, "", 20260730 T 135429 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Create food and activity schedules"<: [ 0m, "", 20260731 T 200354 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Research kidney-saving protocol"<: [ 7m, "", 20260806 T 171333 ]
@@ -360,11 +360,11 @@ SR_20261112_Hana:
   Was:
     - -->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Do health log"<: [ 10m, "", 20261108 T 104302 ]
     - -->!SubProjects\HealthManagement\Tasks\..WeeklyMovement.."Weekly"..Exercise.."Muscle Strength".."Analyse weekly exercise Data"<: [ 131m, "", 20261108 T 105344 ]
-    - -->CurrentWork\Hana\Personal\.."Review finance week46"<: [ 60m, "", 20261108 T 154741 ]
+    - -->!SubProjects\HanaBobiPersonal\HanaPersonal\.."Review finance week46"<: [ 60m, "", 20261108 T 154741 ]
     - -->Tasks\Management\.."Scheduling meeting about general workflow analysis for week 46"<: [ 120m, "", 20261110 T 141414 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Move the health related things under the HealthManagement subproject"<: [ 15m, "", 20261110 T 201219 ]
     - --->!SubProjects\HealthManagement\Tasks\..DailyHealthLogDataEntry.."Do health log"<: [ 24m, "", 20261111 T 120800 ]
-    - -->CurrentWork\Hana\Personal\..Finances.."Check and pay the current utility bills 20261110"<: [ 28m, "", 20261111 T 141710 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Check and pay the current utility bills 20261110"<: [ 28m, "", 20261111 T 141710 ]
     - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 5m, "", 20261112 T 123735 ]
     - -->Tasks\Management\.."General management".."Standup related".."Standup"<: [ 36m, "", 20261112 T 123747 ]
     - -->Tasks\Website\..Improvements..UpdatesSection.."Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include"<: [ 20m, "", 20261111 ]
@@ -406,13 +406,13 @@ SR_20261125_Hana:
   Next:
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Update the hos vs code snippets".."Add a default value to each property-value where the values are from an enum, detailing the options"<
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed"<
-    - -->CurrentWork\Hana\Personal\..Finances.."Check and pay the current utility bills 20261110"<
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Check and pay the current utility bills 20261110"<
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 15m, "Changing the Health tags to HealthDone for Done tasks" ]
 
   AOIB:
 SR_NEXT_Hana:
   Was:
-    - -->CurrentWork\Hana\Personal\..Finances.."Check and pay the current utility bills 20261110"<: [ 5m, " I dont think the payment went through, need to check again on Monday", 20261128 T 155146 ]
+    - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Check and pay the current utility bills 20261110"<: [ 5m, " I dont think the payment went through, need to check again on Monday", 20261128 T 155146 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Update the hos vs code snippets".."Add a default value to each property-value where the values are from an enum, detailing the options"<: [ 120m, "", 20261130 T 185152 ]
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 10m, "Changing the Health tags to HealthDone for Done tasks", 20261201 T 132015 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed"<: [ 88m, "", 20261201 T 141109 ]

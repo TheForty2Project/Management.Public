@@ -1750,7 +1750,7 @@ Done .Back to original:
               - check the updates (and optionally, the files which got update - do they still look ok, are there any issues?)
           5: commit and sync the changes in theforty2project.org repo by using the previously opened commit dialog AFTER PRESSING F5
     InProgress .Go through the current files in the repository and update the f2filetohtmlconfig and app.js with any new ones to include:
-      +: {CreatedBy: Bobi, CreatedAt: 20261005 T 213431, By: [Hana], Tags: [Before1stPost, TL], Estimation: 60, RemTime: 60, Importance: 4-High}
+      +: {CreatedBy: Bobi, CreatedAt: 20261005 T 213431, By: [Hana, Bobi]}
       Details:
         Steps:
           - go through the repository and find any files which should be on the site - but are not yet  
@@ -1780,7 +1780,7 @@ Done .Back to original:
           - Website content  
       Done .Review it with Bobi:
         +: {CreatedBy: Hana, CreatedAt: 20261111 T 140455, By: [Hana, Bobi], Tags: [TLDone, Before1stPost], Estimation: , RemTime: , Importance: 3-Average}
-      EstTODO .Add to app.js, test, deploy:
+      Done .Add to app.js, test, deploy:
         Id: AddToAppJs
         +: {CreatedBy: Bobi, CreatedAt: 20261115 T 151552, By: [Bobi], Tags: [Before1stPost, TL], Estimation: 30, RemTime: 30, Importance: 4-High}
         Details:
@@ -1792,8 +1792,8 @@ Done .Back to original:
           - deploy it live
           - test it
     EstTODO .Go through the files mirrored to the site and see what Items should be removed:
-      +: {CreatedBy: Bobi, CreatedAt: 20261030 T 151855, By: [Hana, Bobi], Tags: [Before1stPost, TL], Estimation: 120, RemTime: 120, Importance: 4-High}
-      EstTODO .Collect the Items for review:
+      +: {CreatedBy: Bobi, CreatedAt: 20261030 T 151855, By: [Hana, Bobi], Tags: [Before1stPost, TL], Estimation: 120, RemTime: 0, Importance: 4-High}
+      Done .Collect the Items for review:
         +: {CreatedBy: Bobi, CreatedAt: 20261030 T 152004, By: Hana, Estimation: 60}
         Details:
           - TAG ITEMS WITH:
@@ -1804,8 +1804,42 @@ Done .Back to original:
           - DO NOT OVERSPEND
           - Any "super private" things
           - Cleanups required - e.g. move things, reorganization, etc.
-      NEXT .Review it with Bobi:
-        +: {CreatedBy: Bobi, CreatedAt: 20261030 T 152019, By: [Bobi, Hana]}        
+        Workspace:
+          .Not touhed\No changes:
+            - Bobi Currentwork
+            - CurrentWork-Hana: 
+            - Finances ->Personal:
+            - Standup Hana
+            - Workspace-Hana
+            - Documents: 
+              - F2yamlspecification
+              - Published articles
+              - Requirement
+              - Website content
+              - Milestone
+              - Process Description
+              - ProcessDevWorkSpace
+              - PublicRelation
+              - Systems
+              - Tasks
+              - MeetingMinutes 
+          .Changes:
+            Personal Hana:
+              Ds
+              Sudan
+              Nervous system
+              Airbnb
+              Failures
+              NegativeEventProtocol for Bobi and Hana
+            Schedules: 
+              -->CurrentWork\Hana\TasksToBeSorted\.."Collect money transferred to Baba, Tuta, Hiba"<
+            OldNeedUpdate:
+              Processes under tasks
+            Not for publishing:
+              Content to be published
+              LearningMaterials?
+      EstTODO .Review it with Bobi:
+        +: {CreatedBy: Bobi, CreatedAt: 20261030 T 152019, By: [Bobi, Hana]}
         Details:
           Including how we should handle private things - separate repo? Separate files + reports in the same repo?
       NEXT .Finalize:

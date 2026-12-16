@@ -100,4 +100,23 @@
     SkipFoldersAndFiles: false
     SkipUnder: [-->Tasks\Archive\<, -->CurrentWork\Bobi\TestMaterial\<]
 
+.ItemsToBeMoved:
+  Type: QueryDescription
+  Summary: 
+  Select: [IDLINK as IdLink, DependsOn, IDHIERARCHY(4) as Description, Tags]
+  From: 
+    - -->CurrentWork\Bobi\<
+    - -->CurrentWork\Hana\<
+    - -->Tasks<
+    - -->!SubProjects\<
+  OutputFile: Reports\ItemsToBeMoved.csv
+  OrderBy: [Tags, Importance desc, Status desc, By, RemTime]
+  Where:     
+    TaggedBy: [SuperPrivate]
+    LeavesOnly: false
+    SkipFoldersAndFiles: false
+    SkipUnder: [-->Tasks\Archive\<, -->CurrentWork\Bobi\TestMaterial\ReportGenTest\<]
+
+
+
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one.  (EOF = End of File)

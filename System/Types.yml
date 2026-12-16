@@ -13,7 +13,6 @@ class .Item:
     Entitlement[] .Entitlements:
     bool .IsDeleted:
       Summary: for soft-deleting an Item. #Note that it is still under consideration whether we need this; 80% we do.
-  <--TODO Clean up the flags - so hardcoded, etc. - and add them to the ItemTypes-:
 
 class .Entitlement:
   Summary:
@@ -79,7 +78,7 @@ class .StandardItem:
   #Inherits: Item //Commented out as this is by default
   ClassDesciptionFlags: [Abstract]
   Properties:
-    IdString .Id: #Note that the content of this will be automatically generated IF left empty by The F2Tool
+    IdString .Id: #Note that the content of this will be automatically generated IF left empty
       Mandatory: true
     string .Summary: 
     string .Notes:

@@ -196,13 +196,6 @@ Summary:
   Details:
     - for creating small or (supposedly) temporary processes
     - note: log hours here not needing a separate task
-  TODO .Logging of issues and their workarounds:
-    Id: IssuesAndWorkarounds
-    CreatedBy: Gaurav
-    By: Gaurav
-    Details:
-      - A lots of small and big problems happens with the project and the participants.
-      - Logging should be done to make sure we can prevent the problem from happening again and in case it happens again we would already have a solution.
   TODO .Password Management:
     +: {CreatedBy: Bobi, CreatedAt: 20260409 T 135136, By: [Bobi,Hana], Tags: [CSVDONE], Estimation: "30", RemTime: "30"}
     Id: PwdManagement

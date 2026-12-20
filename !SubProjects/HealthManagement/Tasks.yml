@@ -1008,6 +1008,10 @@
       Added this item to replace the old one. The data has been lost. From what I remember hralth log processes discussion.
   OnGoing .Create food and activity schedules:
     +: {CreatedBy: Bobi, CreatedAt: 20261121 T 003441, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}
+  TODO .Read the posible integration method for HOS to AI:
+    +: {CreatedBy: Hana, CreatedAt: 20261220 T 212837, By: Bobi, Tags: [TL, Health], Estimation: , RemTime: , Importance: 4-High}
+    Details: 
+      - Source: https://chatgpt.com/share/6b283aec-7d0c-83eb-9d47-5b4a0841727d
     
     
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

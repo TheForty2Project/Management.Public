@@ -8,8 +8,7 @@ class .Task:
   Inherits: StandardItem
   Properties:
     TaskStatusEnum .Status:
-        Mandatory: true
-    string .Details:
+        Mandatory: true    
     #- string <-Workspace-:
     string .Estimation:
       Summary: 
@@ -187,7 +186,7 @@ class .TestCase:
 class .Requirement:
   Inherits: StandardItem
   Properties:
-    string .Details:
+    #string .Details: #commented out because this is now part of StandardItem
     Requirement[] .Parts:
       IsDefault: true
     Requirement[] .RequiresRequirement:
@@ -277,7 +276,7 @@ enum .RequirementStatusEnum:
 class .Area:
   Summary: Describes an Area in which the project needs to progress - such as F2Tool capability level, number of members or resources, process development level
   Inherits: StandardItem
-  string .Details:
+  #string .Details: #commented out because this is now part of StandardItem
   Area[] .SubAreas:
     IsDefault: true
   Milestone[] .Milestones:
@@ -287,7 +286,7 @@ class .UseCase:
   Properties:
     UseCaseStatusEnum .UCStatus:
       Summary: Signaling the maturity of the UC
-    User[] .Actors:
+    IdString[] .Actors:
       Summary: The actors performing the actions in the UC
     string .Given:
       Summary: The conditions we expect to be true - like user is logged in, has rights, etc.
@@ -397,7 +396,7 @@ class .Article:
   Inherits: StandardItem
   Properties:
     string .Title:
-    string .Details:
+    #string .Details: #commented out because this is now part of StandardItem
     string .Content:
     Article[] .Parts:
       IsDefault: true

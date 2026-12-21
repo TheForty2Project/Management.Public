@@ -103,7 +103,7 @@
 .ItemsToBeMoved:
   Type: QueryDescription
   Summary: 
-  Select: [IDLINK as IdLink, DependsOn, IDHIERARCHY(4) as Description, Tags]
+  Select: [IDLINK as IdLink, DependsOn, IDHIERARCHY(3) as Description, Tags]
   From: 
     - -->CurrentWork\Bobi\<
     - -->CurrentWork\Hana\<

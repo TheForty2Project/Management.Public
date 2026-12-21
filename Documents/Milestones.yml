@@ -20,23 +20,23 @@
       - No "I want to work" support yet for the public
     Type: Milestone
     Tasks:
-    - -->Tasks\Website\..Improvements.."Convert the F2Links on the site to html ones"<
-    - -->Tasks\Website\..Improvements..RecordingAboutHistory<
-    - -->Tasks\Website\..Improvements..CreateYamls..LearnToDiveSyntax<
-    - -->Tasks\Website\..Improvements..CreateYamls..TheAbyss<
-    - -->Tasks\Website\..Improvements..MakeYamlsDownloadable.."As a Github repo"<
-    - -->Tasks\Website\..Improvements..FoldAll<
-    - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates"<
-    - -->Tasks\Website\..Improvements..CreateRoadmap<
-    - -->Tasks\Website\..Improvements..ShadowsSite..RevisePages<
-    - -->Tasks\Website\..Improvements.."Update the colors to the current VS Code color scheme"<
-    - -->Tasks\Website\..Improvements.."Embed something from Twitch"<
-    - -->Tasks\Website\..Improvements.."Fix spelling mistakes by feeding the content to some LLM agent"<
-    - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase..EmptyLines..Implement<
-    - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase.."Detect and convert urls"<
-    - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase.."Update the colors to the current VS Code theme"<
-    - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase.."Detect and convert f2yaml links"<
-    - -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase.."Add 'Commit message'-like feature"<
+    - Done .-->Tasks\Website\..Improvements.."Convert the F2Links on the site to html ones"<:
+    - InProgress .-->Tasks\Website\..Improvements..RecordingAboutHistory<:
+    - InProgress .-->Tasks\Website\..Improvements..CreateYamls..LearnToDiveSyntax<:
+    - EstTODO .-->Tasks\Website\..Improvements..CreateYamls..TheAbyss<:
+    - OnHold .-->Tasks\Website\..Improvements..MakeYamlsDownloadable.."As a Github repo"<:
+    - EstTODO .-->Tasks\Website\..Improvements..FoldAll<:
+    - InProgress .-->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates"<:
+    - EstTODO .-->Tasks\Website\..Improvements..CreateRoadmap<:
+    - EstTODO .-->Tasks\Website\..Improvements..ShadowsSite..RevisePages<:
+    - EstTODO .-->Tasks\Website\..Improvements.."Update the colors to the current VS Code color scheme"<
+    - OnHold .-->Tasks\Website\..Improvements.."Embed something from Twitch"<
+    - Cancelled .-->Tasks\Website\..Improvements.."Fix spelling mistakes by feeding the content to some LLM agent"<
+    - InProgress .-->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase..EmptyLines..Implement<
+    - EstTODO .-->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase.."Detect and convert urls"<
+    - EstTODO -->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase.."Update the colors to the current VS Code theme"<
+    - Done .-->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase.."Detect and convert f2yaml links"<
+    - OnHold .-->Tasks\Software\F2FileToHtmlConverter\..F2FileToHtmlConverter..Dev..SecondPhase.."Add 'Commit message'-like feature"<
 
   Drafting .F2BarbaManagement MVP:
     Id: MstF2BarbaMgmtMVP
@@ -60,7 +60,7 @@
         Requirements about the F2ToolsExtension development      
       Parts:
         #Features
-        - -->Documents\Requirements\F2ToolsExtension\..QueryBasedCSV<
+        - InDev .-->Documents\Requirements\F2ToolsExtension\..QueryBasedCSV<
         - -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..ReplaceLinks<
         - -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..LocalLink<
         - -->Documents\Requirements\F2ToolsExtension\..F2LinkUpgrades..FilePathLink<

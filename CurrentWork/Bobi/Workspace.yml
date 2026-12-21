@@ -10,4 +10,17 @@
     TaggedBy: [TL]
 
 
+PlanningMeetingPrep20261220:
+  +: {CreatedBy: Bobi, CreatedAt: 20261220 T 003848, By: Bobi}  
+  Type: Article
+  Workspace:
+    Milestones:
+      -->!SubProjects\HealthManagement\Tasks..GeneralHealthTasks.."Read the posible integration method for HOS to AI"<
+
+    So we're doing:
+      - computed decision-making
+      - fair share cooperation
+
+
+
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you have to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

@@ -78,12 +78,18 @@ class .StandardItem:
   #Inherits: Item //Commented out as this is by default
   ClassDesciptionFlags: [Abstract]
   Properties:
-    IdString .Id: #Note that the content of this will be automatically generated IF left empty
+    IdString .Id: #Note that the content of this is planned to be automatically generated from the Summary IF left empty
       Mandatory: true
-    string .Summary: 
+    string .Summary:
+      Summary: A short(er than Details) summary about the Item.
+      Details: This often appears in the header part of the Item and in F2Links, so while there's no length limit, it is considered good practice to keep it short (less, than 10 words)
+    string .Details:
     string .Notes:
       Summary:
-        any notes from anyone (regarding the Task, how to do it, etc.; please note that the "Workspace" property is to be used for scribblings while doing the task). Please mention your username in it if you're not the owner of the task
+        any notes from anyone (regarding the Task, how to do it, etc.;
+      Details:
+        Note that the "Workspace" property is to be used for scribblings while doing the task). 
+        Please mention your username in it if you're not the owner of the Item
     Comment[] .Comments:
       Summary:
         - a "chat" thread - up until we have some chat functionality.

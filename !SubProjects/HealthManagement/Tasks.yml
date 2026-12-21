@@ -1008,10 +1008,31 @@
       Added this item to replace the old one. The data has been lost. From what I remember hralth log processes discussion.
   OnGoing .Create food and activity schedules:
     +: {CreatedBy: Bobi, CreatedAt: 20261121 T 003441, By: Hana, Tags: [HealthDone, TL], Estimation: , RemTime: , Importance: 3-Average}
-  TODO .Read the posible integration method for HOS to AI:
+  Done .Read the posible integration method for HOS to AI:
     +: {CreatedBy: Hana, CreatedAt: 20261220 T 212837, By: Bobi, Tags: [TL, Health], Estimation: , RemTime: , Importance: 4-High}
     Details: 
       - Source: https://chatgpt.com/share/6b283aec-7d0c-83eb-9d47-5b4a0841727d
+    Result:
+      Seems very promising:
+        - cheap (or "free")
+        - easy to build
+        - we'd have an AI integration PoC as well for general use - so we could record Tasks, etc.
+        - we'd have an app sitting on the cloud on which we can build some non-local environment - first steps towards getting away from github
+      Further things to explore:
+        - can it be used to record Tasks, Requirements, ClassDescriptions (most probably yes but need to confirm + the details)
+  EstTODO .Explore and plan the HOS to AI - or, the more general approach with general Items - solution:
+    +: {CreatedBy: Bobi, CreatedAt: 20261221 T 011924, By: Bobi, Tags: [TL], Estimation: 180, RemTime: 180, Importance: 6-Extreme}
+    Details:
+      - Goal is to have a ballpark estimation about the options:
+        - just HOS
+        - general Item creation
+        - (maybe) gitless, Item based behavior - but this might be too much for this Task      
+    Comments:
+      - Bobi: |
+          - The estimated time for this Task is very ballpark
+          - Importance is extreme because this might change our plans about the public
+    
+      
     
     
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

@@ -416,7 +416,14 @@ SR_NEXT_Hana:
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."Update the hos vs code snippets".."Add a default value to each property-value where the values are from an enum, detailing the options"<: [ 120m, "", 20261130 T 185152 ]
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 10m, "Changing the Health tags to HealthDone for Done tasks", 20261201 T 132015 ]
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed"<: [ 88m, "", 20261201 T 141109 ]
+    - -->Tasks\Management\.."General management".."Standup related".."Preparation for participants"<: [ 10m, "", 20261222 T 191708 ]
+    - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Research and buy psylocibin"<: [ 21m, "", 20261222 T 192644 ]
+    - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."organize the HOS files under the project HOS folder in chatgpt"<: [ 0m, "", 20261222 T 195253 ]
   Next:
-    -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Driving licence".."Action the plan"<
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Research and buy psylocibin"<
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."CC replacement"<
+    - -->!SubProjects\HanaBobiPersonal\Personal\.."Call the zsaluzia for replairing the external blind in the big room"<
 
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)

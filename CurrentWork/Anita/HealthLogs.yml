@@ -6489,7 +6489,7 @@ Notes:
          Hot Shower:
          ReadingBook:
          BedTime: 23:40
-42333_20261221_Incomplete:
+42333_20261221_Complete:
   Morning:
    - <SystemState>:
        Time: 5:15
@@ -6531,55 +6531,160 @@ Notes:
         MindPower: high
         Summary:
         Notes:
-   - <Food>:
-        Time:
-        MealDescription:
-        Quantity:
+   - <Digestion>:
+        Time: 9:50
+        Bristol: type 4
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
         Summary:
         Notes:
-   - <Digestion>:
-        Time:
-        Bristol:
-        Bloating:
-        AbdominalPain:
-        Flatulence:
-        Belching:
+   - <Food>:
+        Time: 10:30
+        MealDescription: croissant, ham and cheese sandwich, almond milk latte
+        Quantity: fair
         Summary:
         Notes:
   Afternoon:
    - <SystemState>:
-       Time: 0909
-       ThinkingQuality: 
-       Motivation: 
-       PhysicalEnergy: 
-       BodyBattery: 
-       Rumination: 
+       Time: 12:30
+       ThinkingQuality: high
+       Motivation: high
+       PhysicalEnergy: high
+       BodyBattery: high
+       Rumination: low
        Summary: 
        Notes: 
    - <Work>:
-        Time:
-        ActivityDesc:
-        Duration:
-        Focus:
-        MindPower:
-        Summary:
-        Notes:
-   - <Food>:
-        Time:
-        MealDescription:
-        Quantity:
+        Time: 10:45
+        ActivityDesc: project dr
+        Duration: 4 hours
+        Focus: high
+        MindPower: high
         Summary:
         Notes:
    - <Movement>:
-        Time:
-        Activity:
-        Duration:
-        Intensity:
+        Time: 14:50
+        Activity: walk
+        Duration: 50min
+        Intensity: mid
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 15:45
+        MealDescription: 40g raw cucumber, 50ml milk for coffee, 2 sausage roll
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Work>:
+     Time: 17:30
+     ActivityDesc: coaching figure skating
+     Duration: 70 min
+     Focus: high
+     MindPower: high
+     Summary: 
+     Notes: 
+            - flow
+  Evening:
+   - <SystemState>:
+       Time: 19:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: low 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time: 1:30
+        ActivityDesc: project dr
+        Duration: 60 min
+        Focus: low
+        MindPower: low
+        Summary:
+        Notes:
+               - barely keeping my eyes open
+               - wanted to finish it for good
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: D3
+       Hot Shower:
+       ReadingBook:
+       BedTime: 3:15
+42333_20261222_Complete:
+  Morning:
+   - <SystemState>:
+       Time: 11:50
+       ThinkingQuality: low
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: high
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 13
+          Phase: luteal
+   - <Sleep>:
+        BedTime: 3:15
+        SleepTime: 3:20
+        WakeTime: 11:50
+        Duration: 8 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   - <Drugs>:
+        Time: 12:40
+        Name: Inofolic Combi HP
+        Dosage:
+        Unit:
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 13:00
+        MealDescription: 50ml almond milk for coffee, cooked rice with oats, 110g boiled eggs, 130g banana
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 13:30
+        Bristol: type 3
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+  Afternoon:
+   - <SystemState>:
+       Time: 14:00
+       ThinkingQuality: low
+       Motivation: low
+       PhysicalEnergy: low 
+       BodyBattery: low
+       Rumination: high 
+       Summary: 
+       Notes: 
+   - <Food>:
+        Time: 17:15
+        MealDescription: soup with 50g cooked rice noodles, raw cherry tomatoes
+        Quantity: small
+        Summary:
+        Notes:
+   - <Movement>:
+        Time: 18:00
+        Activity: walk
+        Duration: 120 min
+        Intensity: low
         Summary:
         Notes:
   Evening:
    - <SystemState>:
-       Time: 0909
+       Time: 1805
        ThinkingQuality: 
        Motivation: 
        PhysicalEnergy: 
@@ -6587,21 +6692,133 @@ Notes:
        Rumination: 
        Summary: 
        Notes: 
-   - <Work>:
-        Time:
-        ActivityDesc:
-        Duration:
-        Focus:
-        MindPower:
-        Summary:
-        Notes:
+   - <Food>:
+     Time: 21:00
+     MealDescription: entire block of Milka Oreo chocolate and 6 túrórudi
+     Quantity: very big
+     Summary: 
+     Notes: 
+            - felt sick
+            -  but realized I eat bc I feel lonely 
+            - learned that I'm the one in charge to change this internally
+            - feel safe and happy within my own body in my own company
+            - not relaying on others
    - <SleepHygiene>:
        Preparing Next Day Task:
        Smoke:
-       Drugs:
+       Drugs: D3, creatine
        Hot Shower:
        ReadingBook:
-       BedTime:
+       BedTime: 3:45
+42333_20261223_Incomplete:
+  Morning:
+   - <SystemState>:
+       Time: 9:00
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes: 
+   - <MenstrualCycle>:
+        Cycle:
+          Day: 14
+          Phase: luteal
+   - <Sleep>:
+        BedTime: 3:45
+        SleepTime: 3:55
+        WakeTime: 8:30
+        Duration: 4,5 hours
+        SleepScore:
+        BodyBatteryGained:
+        Summary:
+        Notes:
+   -  <Drugs>:
+        Time: 9:15
+        Name: Inofolic Combi HP
+        Dosage:
+        Unit:
+        Summary:
+        Notes:
+   - <Movement>:
+        Time: 9:30
+        Activity: cleaning my apartmant
+        Duration: 70 min
+        Intensity: mid
+        Summary:
+        Notes:
+   - <Food>:
+        Time: 10:45
+        MealDescription: rice porridge, 150g banana, 50ml rice milk for coffee
+        Quantity: fair
+        Summary:
+        Notes:
+   - <Digestion>:
+        Time: 11:00
+        Bristol: type 3
+        Bloating: no
+        AbdominalPain: no
+        Flatulence: no
+        Belching: no
+        Summary:
+        Notes:
+              - was surprised that there were no bloating after all the sugar
+  Afternoon:
+   - <SystemState>:
+       Time: 12:30
+       ThinkingQuality: mid
+       Motivation: mid
+       PhysicalEnergy: mid 
+       BodyBattery: mid
+       Rumination: mid
+       Summary: 
+       Notes:
+   - <Food>:
+        Time: 14:00
+        MealDescription: BioTechUSA Zero Bar
+        Quantity: small
+        Summary:
+        Notes:
+   - <Work>:
+        Time: 16:30
+        ActivityDesc: project dr
+        Duration: 70 min
+        Focus: high
+        MindPower: high
+        Summary:
+        Notes:
+  Evening:
+   - <SystemState>:
+       Time: 18:00
+       ThinkingQuality: mid
+       Motivation: high
+       PhysicalEnergy: mid
+       BodyBattery: mid
+       Rumination: low
+       Summary: 
+       Notes: 
+   - <Work>:
+        Time: 18:00
+        ActivityDesc: health logs
+        Duration: 20 min
+        Focus: high
+        MindPower: high
+        Summary:
+        Notes:
+   - <Food>:
+     Time: 1817
+     MealDescription: 
+     Quantity: 
+     Summary: 
+     Notes: 
+   - <SleepHygiene>:
+       Preparing Next Day Task:
+       Smoke:
+       Drugs: D3
+       Hot Shower:
+       ReadingBook:
+       BedTime: 00:00
   
 
 

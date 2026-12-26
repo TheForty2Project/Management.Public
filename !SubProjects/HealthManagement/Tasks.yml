@@ -1020,19 +1020,43 @@
         - we'd have an app sitting on the cloud on which we can build some non-local environment - first steps towards getting away from github
       Further things to explore:
         - can it be used to record Tasks, Requirements, ClassDescriptions (most probably yes but need to confirm + the details)
-  EstTODO .Explore and plan the HOS to AI - or, the more general approach with general Items - solution:
+  InProgress .Explore and plan the HOS to AI - or, the more general approach with general Items - solution:
     +: {CreatedBy: Bobi, CreatedAt: 20261221 T 011924, By: Bobi, Tags: [TL], Estimation: 180, RemTime: 180, Importance: 6-Extreme}
     Details:
       - Goal is to have a ballpark estimation about the options:
         - just HOS
         - general Item creation
-        - (maybe) gitless, Item based behavior - but this might be too much for this Task      
+        - (maybe) gitless, Item based behavior - but this might be too much for this Task    
     Comments:
       - Bobi: |
           - The estimated time for this Task is very ballpark
           - Importance is extreme because this might change our plans about the public
+    Workspace:
+      Points:
+        - I want to write Requirements, UseCases, Tasks
+        - What's the ideal way of development:
+          - Codex through VS Code? Does it somehow have access to the thread in Chatgpt.com?
+          
+      What I want:
+        - Build it by using AI mostly
+        - Proper way?
+          - UseCases and Requirements first?
+          - Or, PoC first - so it should work "somehow" and then we'll then do it properly?
+          -                 
+        - Approach would be incremental:
+          - at first a minimal solution (or just PoC) with which we can see how the basic health-log recording through MCP could work          
+          - then extending the solution to be able to record not just HealthLog entries, but other other data structures ("Items") as well. These "Items" are like objects as in OOP, described by a "ClassDescription", allowing the user to change what properties they have - at first containing only properties (propertyId - value pairs) though, methods would come later. The values can be scalars (including strings), references to another Item or a list of the previous.          
+        - I'd like to make the first steps towards the development of the minimal/PoC solution. I have Codex integrated into VS Code, but I'm not sure if this is the ideal solution. I'm an experienced developer and project manager (30+ years) and I like to approach things in an Agile way, first creating UseCases, Requirements, then Tasks and then implementing the Tasks - but nothing is set in stone so e.g.Requirements can be updated during development. What setup, context, etc would you recommend?
+
+
+        - I'd like to have Requirements, UseCases and 
+
+      Summary:
+      - Purpose of  health log taking is to identify cause and causation of events and symptoms - so what events caused what condition (or lack of them) - and therefore to be able to develop and improve the rules we need to follow to be able to live a happier (= better mood longer and more frequently) life.
+      - Important knowledge is that "good mood" is a mind therefore a brain (including the part in the guts) condition, which is heavily affected by the physical condition of the body - and not just how healthy the brain itself as a computing unit is, but the "signaling" conditions meaning what the various receptors are detecting and how it propagates through the brain (or, what does the mind as a computing unit compute from the information it receives)
+        
     
       
     
     
-<EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)
+<EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File) 

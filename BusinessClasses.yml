@@ -8,8 +8,7 @@ class .Task:
   Inherits: StandardItem
   Properties:
     TaskStatusEnum .Status:
-        Mandatory: true    
-    #- string <-Workspace-:
+        Mandatory: true        
     string .Estimation:
       Summary: 
         - the estimated time needed to complete the task, optionally the scenario description as well (so estimated when, by whom, for what case)          
@@ -47,7 +46,7 @@ class .Task:
       #
       #MyTask:
       #  SubTasks:
-      #    Apple:
+      #    - Apple:
       #
       #Then it can be written this way:
       #
@@ -62,13 +61,14 @@ class .Task:
       Summary:
         a list of Statuses, containing the Status history of this Task.
       Notes:
-        Temporary. Mostly for being able to know what was the status before a Task became "Blocked".
+        Temporary. Mostly for being able to know what the status was before a Task became "Blocked".
         Should be removed when the same can be accomplished using event log - for which first we need the event log and a full F2Tool based functionality.
     string .Workspace:
       Summary:
         One can put any "work in progress" scribblings, notes, incomplete results here.
       Notes:
         Replacing the <-Workspace- "extension property" as at the moment these types of properties will be supported in much later phases only (if at all)
+    
         
 class .WorkLog:
   Properties:

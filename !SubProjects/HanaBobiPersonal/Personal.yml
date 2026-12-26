@@ -441,6 +441,9 @@ InProgress .Driving licence:
       - Conditional: go to the eye doctor
       - Book an appointment with the MD (Ferenc ter 1)
       - Do it.
+  TODO .Action the plan:
+    +: {CreatedBy: Hana, CreatedAt: 20261222 T 192151, By: Bobi, Tags: [TL], Estimation: , RemTime: , Importance: 3-Average}
+    
   Done .Print the eyesight paper and test:
     +: {CreatedBy: Bobi, CreatedAt: 20260831 T 154858, By: Bobi, Tags: [Private, TLDone], Estimation: 30, RemTime: 30, Importance: 4-High}
     Details:
@@ -590,6 +593,8 @@ InProgress .Research and buy psylocibin:
       - Mostly safe, safer than a grow kit.
       - Grow kit _might_ be problematic
       - Details: https://chatgpt.com/share/6a95f4db-2b78-83eb-aa69-7c0f3d2969e3
+      - Grow kit are prohibited by law in Hungary- check chatgpt 
+      - Need other sources
   EstTODO .Psyloc:_ Try to find spores and buy if found:
     +: {CreatedBy: Bobi, CreatedAt: 20260922 T 232335, By: Hana, Tags: [Private, TL], Estimation: 20, RemTime: 20, Importance: 5-VeryHigh}
     Details:
@@ -604,7 +609,13 @@ OnHold .Hana domains blocking on phone:
       https://chatgpt.com/share/6ab2fd99-49dc-83eb-8399-daf68037d6b3
   OnHold .Talk Phone domain blocking through with Hana and implement:
     +: {CreatedBy: Bobi, CreatedAt: 20260923 T 001318, By: [Hana, Bobi], Tags: [Private], Estimation: 10, RemTime: 10, Importance: 4-High}
-
-
+TODO .CC replacement: 
+  +: {CreatedBy: Hana, CreatedAt: 20261222 T 192332, By: Bobi, Tags: [TL, Private], Estimation: , RemTime: , Importance: 3-Average}
+  Details: 
+    - Hana lost the CC
+    - call for replacement
+TODO .Call the zsaluzia for replairing the external blind in the big room:
+  +: {CreatedBy: Hana, CreatedAt: 20261222 T 192511, By: Hana, Tags: [TL, Private], Estimation: , RemTime: , Importance: 3-Average}
+  
 
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you had to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one.  (EOF = End of File)

@@ -410,6 +410,8 @@ SR_20261125_Hana:
     - -->Tasks\Management\.."General management".."Task Administration"<: [ 15m, "Changing the Health tags to HealthDone for Done tasks" ]
 
   AOIB:
+
+
 SR_NEXT_Hana:
   Was:
     - -->!SubProjects\HanaBobiPersonal\Personal\..Finances.."Check and pay the current utility bills 20261110"<: [ 5m, " I dont think the payment went through, need to check again on Monday", 20261128 T 155146 ]
@@ -420,6 +422,7 @@ SR_NEXT_Hana:
     - -->Tasks\Website\..Improvements.."Create Updates section containing the commit-message-like updates".."Go through the files mirrored to the site and see what Items should be removed".."Review it with Bobi"<
     - -->!SubProjects\HanaBobiPersonal\Personal\.."Research and buy psylocibin"<: [ 21m, "", 20261222 T 192644 ]
     - -->!SubProjects\HealthManagement\Tasks\..GeneralHealthTasks.."organize the HOS files under the project HOS folder in chatgpt"<: [ 0m, "", 20261222 T 195253 ]
+    - -->Tasks\Management\.."General management".."RePlSt".."Participate"<: [ 46m, "", 20261229 T 134827 ]
   Next:
     - -->!SubProjects\HanaBobiPersonal\Personal\.."Driving licence".."Action the plan"<
     - -->!SubProjects\HanaBobiPersonal\Personal\.."Research and buy psylocibin"<

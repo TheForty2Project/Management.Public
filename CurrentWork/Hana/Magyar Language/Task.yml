@@ -1,0 +1,17 @@
++: { Type: Folder, AllowedTypes: [ Task, Folder ] }
+
+Done .Structure language lesson:
+  +: {CreatedBy: Hana, CreatedAt: 20261229 T 140148, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: }
+  Workspace:
+    Long term learning system:
+      - Lesson date and duration
+      - Topics covered
+      - Vocabulary acquired
+      - Grammar understood
+      - Recurring mistakes
+      - Areas requiring improvement
+      - Weekly learning objectives
+      - Progress towards the citizenship exam
+    
+
+<EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you have to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)    

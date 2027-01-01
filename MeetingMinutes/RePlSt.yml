@@ -401,6 +401,110 @@
             - can't take without locking it immediately        
       Standup - so next tasks and shit:
     
-      
+.RePlSt20261229:
+  Participants: [Bobi, Hana]
+  StartTime: 20261214 T 1616
+  Content:
+    Tasks:
+      TODO .Create a calendar event for the next replst:
+        +: {CreatedBy: Bobi, CreatedAt: 20261229 T 135112, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: }
+        Details:
+          delete this task afterwards
+      TODO .Create a vision about the training subproject:
+        +: {CreatedBy: Hana, CreatedAt: 20261229 T 135653, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: }
+      Done .Ask Agi about how it could work that we (or at least Hana) works from their office:
+        +: {CreatedBy: Hana, CreatedAt: 20261229 T 135721, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: }
+      Done .Structure language lesson:
+        +: {CreatedBy: Hana, CreatedAt: 20261229 T 140148, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: }
+      TODO .Task admin 20261229:
+        +: {CreatedBy: Bobi, CreatedAt: 20261229 T 140303, By: Hana, Tags: [TL], Estimation: , RemTime: , Importance: 3-Average}
+        Details:
+          Move the above; estimate + prioritize them if possible; check their properties, add details, etc.
+          Clean up TaskListTasks.csv (Done ones should be TLDone, go through the "Hana" ones and see if their prio is correct, etc.)
+    Notes:
+      Next RePlSt should be: 20270102
+      Retro:
+        RandomPoints:
+          - We should prepare for RePlSt individually before the actual replst
+        Successes:
+          - Ds: 
+            - no w, c
+            - Velo down to 1-3/day
+          - Hana: Reaching 80+ in sleep score for 5/7 days past period 
+        Failures:
+          - Ds: 
+            - k: Robi binged; fights due to Robi asking for
+          - Eating very heavy food - kind of unknowingly/partially knowingly (fruit cake) - which probably killed us for a few days
+          - Heavy fights
+      Planning:
+        - Should we include the Before1stPostTasks?:
+          - probably yes
+          - maybe a revision
+          - use ChatGPT for it
+        - 
+        
+      Retro:
+        - Important points about the previous period (29-13):
+            Successes:
+              - Kratom:
+                - From Sunday (6th) until 14th only 2.8g (instead of 3*2*8g = 48g)                
+              - Other Ds:
+                - no "every night W" from 9th; one night on the 12th
+                - c put away
+                - Velo 2/day (Bobi), 1/day (Hana); no big cravings so we might be able to completely eliminate it soon
+              - Got Szabi's computer so that we have the ability to start gaming
+              - Health (mind+body) improving steadily for both of us from the 10th              
+              - Exercise: gym + run + bouldering started from Sunday (13th)
+              - Found Bozen - one of the first someone who could answer the question "what does it mean that a statement is logical"
+            Failures:
+              - Almost no work in this period
+              - Went very down with health (mind + body) both of us 
+              - After Kratom ingestion (Hana) mental breakdown and emotional roller coaster. smoked the last Kief and took 3 melatonin and slept it off. 
+              - No emotional regulation after Kratom for Hana             
+            General body state:
+              - Both: deteriorating until the 9th, steadily improving since then
+            Learnings:
+              - nothing really... 
+      Planning:
+        Schedule for the next 3 days:
+          Menu:
+            Tuesday:
+              Bobi: Chicken thighs
+              Hana: Chicken thighs
+            Wednesday:
+              TBD (we don't have the energy to plan it now)
+            Thursday:
+              TBD (we don't have the energy to plan it now)
+          Exercise:
+            Tuesday:
+              Recovery day:
+              - Hana: Dandar
+              - Bobi: Dandar
+            Wednesday:
+              - TBD (we don't have the energy to plan it now)
+            Thursday:
+              - TBD (we don't have the energy to plan it now)
+          Ds:
+            1 dose of w
+          DailyRoutine:
+            - Bobi:
+              - wakes up at 10
+              - morning routine until 13:00
+              - work (admin + meetings; with Hana) until 15:30
+              - eat + in the gym by 17:30
+              - eat at 20:00
+              - walk + things (chores, e.g. ) for 1.5 hrs
+              - work (alone) from 9:30pm until 1:30am
+              - some playing included somewhere in the gaps
+            - Hana:
+              - wakes up at 8:30          
+        Plus:
+          health log taking 2 times a day:
+            - while Bobi is having his breakfast
+            - before night w - Hana can't roll without having this
+          box locking:
+            - can't take without locking it immediately        
+      Standup - so next tasks and shit:
+
     
 <EOF>: #Write above and do not delete this line please; without this, in VS Code editor if every Item is folded and you want to add something after the last one, you have to unfold the last one, navigate to the end of it, add a line and then go back and fold the (former) last one. (EOF = End of File)
